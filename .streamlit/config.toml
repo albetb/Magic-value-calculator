@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#4db8e8"
+backgroundColor = "#0c0f14"
+secondaryBackgroundColor = "#10151b"
+textColor = "#e6e9ee"
+font = "sans serif"
+
+# Space Grotesk and Inter are pulled in by the Google Fonts @import at the top
+# of STATIC_CSS (mvc/ui/theme.py); config.toml cannot load custom web fonts.

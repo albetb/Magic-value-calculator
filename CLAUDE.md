@@ -17,20 +17,53 @@ python -m streamlit run app.py     # serves on http://localhost:8501
 
 `python app.py` does **not** work — Streamlit's runtime must own the process, otherwise every `st.*` call is a no-op with a bare-mode warning.
 
-There is no test suite, linter, or CI. Verification means running the app and evaluating a real set end-to-end.
+## Tests
+
+```bash
+python -m unittest discover -s tests -t .     # ~70 tests, ~5s, no network
+python -m unittest tests.test_valuation       # one module
+```
+
+Stdlib `unittest`, so there is **nothing to install** — that keeps `requirements.txt` honest. `pytest tests/` also works if you prefer it. There is no linter or CI, so this suite is the whole safety net.
+
+**Writing tests is encouraged — please add to them.** The bar is low: if you fix a bug, leave behind the test that would have caught it. Tests here are cheap (the suite is hermetic and runs in seconds) and the app makes claims about people's money, so a regression is not a cosmetic problem. Prefer asserting on *behaviour a user would notice* — a verdict, a disclosure, a rendered figure — over internal shape.
+
+- **`tests/test_valuation.py`** — the golden snapshot plus the model's rules. `_stable_seed()` makes results deterministic, so every evaluation path over a frozen fixture must reproduce **byte for byte**. This is the strongest guard in the repo: it makes an accidental change to the maths impossible to merge quietly.
+- **`tests/test_rendering.py`** — the two load-bearing safety rules: low confidence never renders as a buy signal, and everything from Scryfall is escaped or refused. Plus the CommonMark hazard (see UI conventions).
+- **`tests/test_app_smoke.py`** — drives the real app end-to-end via `streamlit.testing.v1.AppTest` (ships with Streamlit). Hermetic: both Scryfall fetches are patched to serve fixtures, so it never hits the network or a rate limit.
+- **`tests/fixtures/`** — a frozen Bloomburrow set + the full set list, slimmed to the fields `normalize_card()` reads. Frozen deliberately: it makes the newest set stable and the tests deterministic.
+
+Regenerate with `tests/tools/refresh_fixtures.py` (schema changes, **not** price drift) and `tests/tools/refresh_golden.py`. **Never refresh the golden just to turn a red test green** — read the diff first. Every changed number there is a change in what the app tells a user to do with their money; that test failing is the feature.
+
+Three traps worth knowing before you add tests:
+
+- **Assert on `at.markdown`, not `at.metric`.** The result surfaces are hand-written HTML (see UI conventions), so `at.metric`, `at.title` and the result `at.dataframe` are all empty by design. Only the catalog tab renders a real `st.dataframe`.
+- **Patch fetches where they are *used*.** `app.py` re-executes on each `AppTest` run so it picks up `mvc.scryfall.fetch_all_sets`, but `mvc.ui.pages` is imported once and binds `fetch_set_cards` into its own namespace — patch `mvc.ui.pages.fetch_set_cards`.
+- **Don't test the newest expansion.** Scryfall has not yet marked its cards `booster`, so `product_options()` correctly collapses to `["fixed"]`, and a `fixed` product with more than 20 prints defaults to an empty selection and refuses to produce a verdict. That is the app working, not a bug — there is a test asserting exactly that. Use the fixture set instead.
+
+Beyond the suite, verification still means running the app and evaluating a real set end-to-end; the tests do not check that anything *looks* right.
 
 ## Layout
 
-- **`app.py`** — the entire live app (~1430 lines, single module). All application code lives here.
-- **`requirements.txt`** — `streamlit`, `requests`, `matplotlib`. That's the whole dependency set; keep it that way unless there's a real need.
+- **`app.py`** — the Streamlit entrypoint, and nothing more: page config, CSS injection, top bar and hero, set loading and ordering, the three tabs. It wires; it does not compute. Keep it thin.
+- **`mvc/`** — the application package, layered so that each module imports only from the ones above it. Respect the direction; a back-edge is how this becomes a monolith again.
+  - **`models.py`** — `SetInfo`, `CardRecord`, `EvaluationResult`, constants, Italian labels. Depends on nothing.
+  - **`scryfall.py`** — API client, rate limiting, fetching, caching, parsing. `ScryfallError` lives here.
+  - **`pools.py`** — price pools per rarity and finish, imputation, `price_coverage()`.
+  - **`simulation.py`** — the slot profiles and the Monte Carlo runs.
+  - **`evaluation.py`** — confidence, verdicts, the two evaluation paths, product gating.
+  - **`ui/theme.py`** (design tokens + `STATIC_CSS`) · **`ui/markup.py`** (the escaping boundary) · **`ui/formatting.py`** (Italian formatting, option labels) · **`ui/components.py`** (chrome, set preview, verdict block) · **`ui/pages.py`** (the three tabs).
+- **`tests/`** — the test suite, its frozen fixtures, and the tools that regenerate them. See Tests above.
+- **`.streamlit/config.toml`** — the dark Streamlit theme. Committed on purpose; only `secrets.toml` is git-ignored.
+- **`requirements.txt`** — `streamlit`, `requests`, `matplotlib`. That's the whole dependency set; keep it that way unless there's a real need. The redesign added no dependencies: the histogram is embedded as a base64 PNG with stdlib `io`/`base64`.
 - **`AGENTS.md`** — a byte-identical twin of this file addressed to Codex, differing only in the first three lines. **Any edit here must be mirrored there.**
-- **`docs/`** — research notes. Nothing here is wired into the app; see below.
+- **`docs/`** — reference material, none of it wired into the app. `edhrec-api.md` is research that was evaluated and **not** adopted (see below). `design_handoff_mvc_redesign/` is the spec the current dark UI was built from; its `.dc.html` is a design reference, not code to ship, and its verdict-state gallery is documentation of the four states rather than a screen.
 
 Data comes exclusively from the Scryfall **JSON API** (`api.scryfall.com`). Never scrape Scryfall's HTML — the API is the supported interface and markup-parsing breaks silently whenever the site changes.
 
 ## docs/edhrec-api.md — research, not adopted
 
-`docs/edhrec-api.md` documents EDHREC's undocumented JSON endpoints, evaluated as a source for "how often is this card played in Commander?". **`app.py` does not call EDHREC, and the exclusive-Scryfall rule above still stands.** Adopting it means amending that rule deliberately — EDHREC publishes no API terms, and `json.edhrec.com` is the private backend its own site consumes.
+`docs/edhrec-api.md` documents EDHREC's undocumented JSON endpoints, evaluated as a source for "how often is this card played in Commander?". **Nothing in the app calls EDHREC, and the exclusive-Scryfall rule above still stands.** Adopting it means amending that rule deliberately — EDHREC publishes no API terms, and `json.edhrec.com` is the private backend its own site consumes.
 
 Read the doc before touching this area; it records verified findings and several dead ends worth not re-deriving:
 
@@ -47,7 +80,7 @@ Two evaluation paths produce the same `EvaluationResult` dataclass, which is the
 - **`evaluate_simulation()`** — random products. Delegates to `simulate_product()` → `simulate_booster_once()`, which hardcodes one slot-by-slot profile per booster type (`play`, `draft`, `set`, `collector`) in a single if/elif chain. `SIMULATION_RUNS = 15_000`.
 - **`evaluate_fixed_product()`** — deterministic products (`fixed`, i.e. Secret Lair and anything with a known card list). No simulation; just sums the selected printings. Its "distribution" is a single sample, which is why `render_result()` guards the histogram behind `len(practical_samples) > 1`.
 
-**Gross vs practical value is the core distinction.** Gross is the raw sum of Scryfall prices. Practical applies `realization_rate` (a user slider: spread, fees, shipping) and zeroes out any card below `sale_floor` (bulk that is technically priced but not economically sellable) — see `_practical_card_value()`. **Every verdict is computed from the practical value, never the gross.**
+**Gross vs practical value is the core distinction.** Gross is the raw sum of Scryfall prices. Practical applies `realization_rate` (a user slider: spread, fees, shipping) and zeroes out any card below `sale_floor` (bulk that is technically priced but not economically sellable) — see `practical_card_value()` in `mvc/simulation.py`. **Every verdict is computed from the practical value, never the gross.**
 
 **Confidence is a first-class output, not decoration.** `assess_confidence()` returns Alta/Media/Bassa/Insufficiente. Coverage below 50% is always `Insufficiente`; any product containing a `collector` booster is always capped at `Bassa`, because Collector collation changes per set and is not reconstructible from Scryfall. `make_verdict()` short-circuits on `Insufficiente` and `Bassa` *before* it ever looks at the ratio — a low-confidence estimate must never render as a confident buy signal. Preserve that ordering.
 
@@ -69,8 +102,14 @@ All requests go through **`scryfall_get()`**. Route new requests through it rath
 
 ## UI conventions
 
-- `main()` renders three tabs (Valuta un acquisto / Catalogo set / Metodo e limiti) and a numbered three-step flow inside the first.
+- `main()` (in `app.py`) renders three tabs (Valuta un acquisto / Catalogo set / Metodo e limiti); `render_evaluate_tab()` in `ui/pages.py` drives the numbered three-step flow inside the first.
 - Results are stashed in `st.session_state["last_evaluation"]` alongside an `input_signature` tuple of every input. The result only renders when the signature still matches — this is what prevents a stale verdict from being shown against edited inputs. **If you add an input that affects the math, add it to that tuple.**
-- Total simulated boosters are capped at 200 per run for responsiveness.
-- Styling is the `STATIC_CSS` constant injected via `unsafe_allow_html=True`. **Anything from Scryfall (set names, card names) interpolated into an HTML block must be escaped with `html.escape()` first** — those strings are external input.
-- The app's stated purpose is separating sourced data from model assumptions. Profile notes, coverage percentages, the confidence badge, and the "Scryfall publishes no sealed SKUs or collation odds" caveats are load-bearing. Make them more readable if you like; never make them quieter.
+- Total simulated boosters are capped at 200 per run for responsiveness (`MAX_SIMULATED_BOOSTERS`).
+- **The theme is dark, and the palette lives in Python** (`ui/theme.py`), not only in CSS — three consumers need the same hex values: `STATIC_CSS`, the HTML builders in `ui/components.py`, and the matplotlib histogram, which cannot read CSS. Change a colour there, not inline. `.streamlit/config.toml` carries the matching Streamlit theme; it cannot load web fonts, so Space Grotesk and Inter come from the Google Fonts `@import` at the top of `STATIC_CSS`.
+- **Read-only surfaces are hand-written HTML on purpose.** The verdict banner, metric row, card grid and rarity table are built as HTML strings rather than `st.metric` / `st.dataframe` / `st.image`, because the design needs accent top-bars, signed deltas, an inline progress bar, per-row rarity dots and hover-lift, and those widgets expose none of it. `st.metric` and `st.image` are now unused entirely; the only surviving `st.dataframe` is the catalog tab's table. Everything interactive stays native and is themed via stable `[data-testid="..."]` selectors — never generated class names.
+- **The histogram is a base64 PNG, not `st.pyplot()`.** That is what lets it sit inside a custom panel with the title, subtitle and legend, on a transparent background. Apparent text size in it is `fontsize * panel_px / (figwidth_in * 72)` and is **independent of dpi** — dpi only buys crispness. If the labels look wrong, change `fontsize`, not `dpi`.
+- **The top bar full-bleeds out of the centred block container** via `margin: 0 calc(50% - 50vw)`. Because `100vw` includes the vertical scrollbar, that overflows by the scrollbar's width; `overflow-x: clip` on the app container absorbs it. It must stay `clip` and not `hidden` — `hidden` creates a scroll container and would break the bar's `position: sticky`.
+- **Escaping is not optional.** Everything rendered as raw HTML comes from Scryfall. Text goes through `markup.esc()`; image and link URLs go through `markup.safe_url()`, which pins scheme to https and host to Scryfall and returns `None` for anything else — a URL is interpolated into `href` and into `url()` inside a `style` attribute, so an off-host value is refused rather than escaped and trusted. Don't reach for `html.escape()` directly.
+- **Render HTML through `components._html()`, never `st.markdown(..., unsafe_allow_html=True)` directly.** Streamlit renders through CommonMark, where a `<div>` is a *type 6* HTML block: it **ends at the first blank line**, and any following 4-space-indented line becomes a **code block** — your markup renders as visible source. Streamlit's own dedent hides this only while a template is uniformly indented; concatenate two builders and the common indent becomes empty, the dedent no-ops, and the second one renders as code. `_html()` applies `markup.compact()`, which flattens the block to a single line and removes both hazards. The one exception is `STATIC_CSS`, injected directly from `app.py`: `<style>` is a *type 1* block that ends only at `</style>`, so blank lines and indentation are safe there — which is exactly why the stylesheet kept working when the markup didn't.
+- The app's stated purpose is separating sourced data from model assumptions. Profile notes, coverage percentages, the confidence chip, and the "Scryfall publishes no sealed SKUs or collation odds" caveats are load-bearing. Make them more readable if you like; never make them quieter.
+- **A low-confidence estimate must never look like a confident buy signal.** `make_verdict()` already returns the `info` style for `Bassa`/`Insufficiente`, and the metric row drops its green/red signalling to neutral for those, so a large positive edge cannot render green under a sober banner. If you touch the verdict or metric rendering, keep that true.

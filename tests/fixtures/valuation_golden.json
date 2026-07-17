@@ -1,0 +1,617 @@
+{
+  "booster_cards": 281,
+  "cards_parsed": 397,
+  "deduped": 266,
+  "era": "play",
+  "evaluations": {
+    "bundle": {
+      "chance_break_even": 0.9987333333333334,
+      "chance_half_back": 1.0,
+      "components": {
+        "play": 9
+      },
+      "confidence": "Media",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 41.597288,
+      "gross_mean": 102.815196,
+      "gross_median": 97.265,
+      "gross_samples": {
+        "first5": [
+          93.64,
+          69.17,
+          92.95,
+          105.75,
+          94.91
+        ],
+        "last5": [
+          108.94,
+          107.69,
+          120.61,
+          62.05,
+          82.77
+        ],
+        "n": 15000,
+        "sha256": "7ab690f89e30722d2c24ae3b51db50691e6fcdc4e5f74a43d9d37abde5f4f181"
+      },
+      "p10_practical": 28.221750000000004,
+      "p90_practical": 73.98825,
+      "practical_mean": 51.597288,
+      "practical_median": 47.3925,
+      "practical_samples": {
+        "first5": [
+          46.7625,
+          25.62,
+          44.115,
+          54.885,
+          47.4375
+        ],
+        "last5": [
+          52.605,
+          56.655,
+          64.725,
+          19.53,
+          36.705
+        ],
+        "n": 15000,
+        "sha256": "b5094d3e47152f7c0038ccfd5c8f394f6e66c20e1b9a8ba374e3476fcff35b7a"
+      },
+      "product_key": "bundle",
+      "product_label": "Bundle",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 5.1597288,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "PREZZO INTERESSANTE",
+      "verdict_detail": "Il valore pratico atteso supera il prezzo con una probabilit\u00e0 di rientro non trascurabile.",
+      "verdict_style": "good"
+    },
+    "collector": {
+      "chance_break_even": 0.8893333333333333,
+      "chance_half_back": 0.9863333333333333,
+      "components": {
+        "collector": 1
+      },
+      "confidence": "Bassa",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 19.087266,
+      "gross_mean": 45.01017066666667,
+      "gross_median": 34.43,
+      "gross_samples": {
+        "first5": [
+          29.4,
+          13.75,
+          63.71,
+          264.81,
+          23.46
+        ],
+        "last5": [
+          17.58,
+          53.61,
+          22.92,
+          23.81,
+          27.32
+        ],
+        "n": 15000,
+        "sha256": "4eedd991b290c0f1c0cd7862dbe2b4a2366ac19332d64d6545e18edf2530cf4c"
+      },
+      "p10_practical": 9.591750000000001,
+      "p90_practical": 41.46825,
+      "practical_mean": 29.087266,
+      "practical_median": 21.13875,
+      "practical_samples": {
+        "first5": [
+          16.845,
+          5.4,
+          42.795,
+          193.38,
+          11.7975
+        ],
+        "last5": [
+          8.94,
+          35.8275,
+          11.9025,
+          13.0875,
+          15.525
+        ],
+        "n": 15000,
+        "sha256": "1023b9f2be86ca42aba6ba13aa35f9a3d5c3140503c8f1402e6d2dd7d16727b9"
+      },
+      "product_key": "collector",
+      "product_label": "Collector Booster (stima sperimentale)",
+      "profile_notes": [
+        "I Collector Booster cambiano composizione per ogni set. Questa \u00e8 una stima sperimentale (15 carte, 5 rare/mitiche e circa 10 foil), non una collation ufficiale del prodotto selezionato."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 2.9087266,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "STIMA SPERIMENTALE",
+      "verdict_detail": "La composizione esatta non \u00e8 disponibile: usa i numeri come ordine di grandezza, non come consiglio definitivo.",
+      "verdict_style": "info"
+    },
+    "custom_with_note": {
+      "chance_break_even": 0.9966666666666667,
+      "chance_half_back": 0.9999333333333333,
+      "components": {
+        "collector": 1,
+        "play": 3
+      },
+      "confidence": "Bassa",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 36.18497,
+      "gross_mean": 79.08754533333332,
+      "gross_median": 67.37,
+      "gross_samples": {
+        "first5": [
+          53.62,
+          57.8,
+          64.92,
+          87.99,
+          51.73
+        ],
+        "last5": [
+          67.82,
+          69.39,
+          49.61,
+          56.43,
+          51.18
+        ],
+        "n": 15000,
+        "sha256": "21479343d537f514b4fed5ad348a0764f5e71ad54902426a70fec2f37df1f163"
+      },
+      "p10_practical": 20.415,
+      "p90_practical": 63.684000000000005,
+      "practical_mean": 46.18497,
+      "practical_median": 37.395,
+      "practical_samples": {
+        "first5": [
+          25.725,
+          30.1875,
+          34.7625,
+          51.765,
+          25.41
+        ],
+        "last5": [
+          38.22,
+          38.0625,
+          24.1575,
+          29.19,
+          25.8975
+        ],
+        "n": 15000,
+        "sha256": "f6b646972e0583ece13fc4e84b57c071148ecec1fe127294cd9baa98653fa573"
+      },
+      "product_key": "custom",
+      "product_label": "Prodotto multipack personalizzato",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set.",
+        "I Collector Booster cambiano composizione per ogni set. Questa \u00e8 una stima sperimentale (15 carte, 5 rare/mitiche e circa 10 foil), non una collation ufficiale del prodotto selezionato.",
+        "nota di test"
+      ],
+      "purchase_price": 10.0,
+      "ratio": 4.618497,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "STIMA SPERIMENTALE",
+      "verdict_detail": "La composizione esatta non \u00e8 disponibile: usa i numeri come ordine di grandezza, non come consiglio definitivo.",
+      "verdict_style": "info"
+    },
+    "draft_night": {
+      "chance_break_even": 1.0,
+      "chance_half_back": 1.0,
+      "components": {
+        "collector": 1,
+        "play": 12
+      },
+      "confidence": "Bassa",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 84.37954900000001,
+      "gross_mean": 177.53668933333333,
+      "gross_median": 164.67,
+      "gross_samples": {
+        "first5": [
+          161.56,
+          129.46,
+          133.51,
+          172.63,
+          169.64
+        ],
+        "last5": [
+          204.89,
+          144.2,
+          394.52,
+          132.12,
+          130.7
+        ],
+        "n": 15000,
+        "sha256": "fbf9d655b4ad0d0d364714e22a0f15fe3eca7fc2171a6ac53feda48f734de3de"
+      },
+      "p10_practical": 57.84675,
+      "p90_practical": 125.57400000000001,
+      "practical_mean": 94.37954900000001,
+      "practical_median": 84.85499999999999,
+      "practical_samples": {
+        "first5": [
+          82.8075,
+          56.2425,
+          61.1625,
+          89.9775,
+          88.2075
+        ],
+        "last5": [
+          117.6375,
+          70.815,
+          258.2325,
+          60.345,
+          57.8175
+        ],
+        "n": 15000,
+        "sha256": "7e0c90789fa414c0297a5a5b13ab2dfdc68f4a9f216d3090ce5fff1937a324ff"
+      },
+      "product_key": "draft_night",
+      "product_label": "Draft Night",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set.",
+        "I Collector Booster cambiano composizione per ogni set. Questa \u00e8 una stima sperimentale (15 carte, 5 rare/mitiche e circa 10 foil), non una collation ufficiale del prodotto selezionato."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 9.437954900000001,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "STIMA SPERIMENTALE",
+      "verdict_detail": "La composizione esatta non \u00e8 disponibile: usa i numeri come ordine di grandezza, non come consiglio definitivo.",
+      "verdict_style": "info"
+    },
+    "fixed_foil": {
+      "chance_break_even": 1.0,
+      "chance_half_back": 1.0,
+      "components": {},
+      "confidence": "Alta",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 0.0,
+      "edge": 298.895,
+      "gross_mean": 414.58,
+      "gross_median": 414.58,
+      "gross_samples": {
+        "first5": [
+          414.58
+        ],
+        "last5": [
+          414.58
+        ],
+        "n": 1,
+        "sha256": "5d5ae283a04a1b66c49af0568705f38dbc4f3f8100e21e7af8b0f4451386c8d6"
+      },
+      "p10_practical": 308.895,
+      "p90_practical": 308.895,
+      "practical_mean": 308.895,
+      "practical_median": 308.895,
+      "practical_samples": {
+        "first5": [
+          308.895
+        ],
+        "last5": [
+          308.895
+        ],
+        "n": 1,
+        "sha256": "107a7e2d728940e50f9f081b89c8733c39bf7786e288efa6788723c636391c3d"
+      },
+      "product_key": "fixed",
+      "product_label": "Contenuto fisso / Secret Lair",
+      "profile_notes": [
+        "Valore deterministico delle stampe selezionate. Scryfall non raggruppa i singoli Secret Lair drop: verifica di aver selezionato esattamente le carte incluse."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 30.889499999999998,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "PREZZO INTERESSANTE",
+      "verdict_detail": "Il valore pratico atteso supera il prezzo con una probabilit\u00e0 di rientro non trascurabile.",
+      "verdict_style": "good"
+    },
+    "fixed_nonfoil": {
+      "chance_break_even": 1.0,
+      "chance_half_back": 1.0,
+      "components": {},
+      "confidence": "Media",
+      "coverage_foil": 0.0,
+      "coverage_nonfoil": 0.9166666666666666,
+      "edge": 8.600000000000001,
+      "gross_mean": 30.22,
+      "gross_median": 30.22,
+      "gross_samples": {
+        "first5": [
+          30.22
+        ],
+        "last5": [
+          30.22
+        ],
+        "n": 1,
+        "sha256": "0ff64de97b49363d30907049d38b9d089db03c9a0282109acc15c2d69955c284"
+      },
+      "p10_practical": 18.6,
+      "p90_practical": 18.6,
+      "practical_mean": 18.6,
+      "practical_median": 18.6,
+      "practical_samples": {
+        "first5": [
+          18.6
+        ],
+        "last5": [
+          18.6
+        ],
+        "n": 1,
+        "sha256": "2438dfd35ebf005347cec38782a7966a461059d083e95f51359ef349b17bdde9"
+      },
+      "product_key": "fixed",
+      "product_label": "Contenuto fisso / Secret Lair",
+      "profile_notes": [
+        "Valore deterministico delle stampe selezionate. Scryfall non raggruppa i singoli Secret Lair drop: verifica di aver selezionato esattamente le carte incluse."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 1.86,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "PREZZO INTERESSANTE",
+      "verdict_detail": "Il valore pratico atteso supera il prezzo con una probabilit\u00e0 di rientro non trascurabile.",
+      "verdict_style": "good"
+    },
+    "gift_bundle": {
+      "chance_break_even": 1.0,
+      "chance_half_back": 1.0,
+      "components": {
+        "collector": 1,
+        "play": 9
+      },
+      "confidence": "Bassa",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 70.733309,
+      "gross_mean": 147.95236666666668,
+      "gross_median": 133.235,
+      "gross_samples": {
+        "first5": [
+          144.34,
+          95.73,
+          156.95,
+          151.01,
+          139.36
+        ],
+        "last5": [
+          97.86,
+          334.95,
+          166.83,
+          152.99,
+          89.3
+        ],
+        "n": 15000,
+        "sha256": "7b5cf97c34de67497c470132fb093aeec28047133c1c30770d7f30e72ab24984"
+      },
+      "p10_practical": 45.3825,
+      "p90_practical": 108.39150000000001,
+      "practical_mean": 80.733309,
+      "practical_median": 69.82124999999999,
+      "practical_samples": {
+        "first5": [
+          81.12,
+          39.4575,
+          87.3,
+          81.45,
+          75.225
+        ],
+        "last5": [
+          43.2975,
+          219.5925,
+          98.6475,
+          82.7925,
+          34.8075
+        ],
+        "n": 15000,
+        "sha256": "6ce52f6d1444a350b84cbfa5f6262b327f5c5a30539fcafa8b01b678f197a05d"
+      },
+      "product_key": "gift_bundle",
+      "product_label": "Gift Bundle",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set.",
+        "I Collector Booster cambiano composizione per ogni set. Questa \u00e8 una stima sperimentale (15 carte, 5 rare/mitiche e circa 10 foil), non una collation ufficiale del prodotto selezionato."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 8.0733309,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "STIMA SPERIMENTALE",
+      "verdict_detail": "La composizione esatta non \u00e8 disponibile: usa i numeri come ordine di grandezza, non come consiglio definitivo.",
+      "verdict_style": "info"
+    },
+    "play": {
+      "chance_break_even": 0.217,
+      "chance_half_back": 0.5513333333333333,
+      "components": {
+        "play": 1
+      },
+      "confidence": "Media",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": -2.1555980000000003,
+      "gross_mean": 14.232629333333334,
+      "gross_median": 11.09,
+      "gross_samples": {
+        "first5": [
+          14.82,
+          6.55,
+          6.45,
+          7.19,
+          51.75
+        ],
+        "last5": [
+          8.72,
+          35.82,
+          8.45,
+          12.93,
+          8.35
+        ],
+        "n": 15000,
+        "sha256": "c9a69b1b9c0b3c37f39f5407cd20ddc53fb32d83dad7f29e663545509222a11b"
+      },
+      "p10_practical": 2.25,
+      "p90_practical": 16.321500000000004,
+      "practical_mean": 7.844402,
+      "practical_median": 5.53125,
+      "practical_samples": {
+        "first5": [
+          8.16,
+          2.25,
+          2.25,
+          2.25,
+          36.0825
+        ],
+        "last5": [
+          3.3,
+          22.6425,
+          3.6,
+          7.305,
+          3.1275
+        ],
+        "n": 15000,
+        "sha256": "9dff7d992adef593b2696cf30b03dc2c78bb952f0722765fe3f9dc0d180e9109"
+      },
+      "product_key": "play",
+      "product_label": "Play Booster",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 0.7844401999999999,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "NON CONVIENE ECONOMICAMENTE",
+      "verdict_detail": "Il valore pratico atteso \u00e8 sensibilmente inferiore al prezzo richiesto.",
+      "verdict_style": "bad"
+    },
+    "prerelease": {
+      "chance_break_even": 0.9866,
+      "chance_half_back": 0.9996,
+      "components": {
+        "play": 6
+      },
+      "confidence": "Media",
+      "coverage_foil": 1.0,
+      "coverage_nonfoil": 1.0,
+      "edge": 26.257304000000005,
+      "gross_mean": 71.0094,
+      "gross_median": 65.495,
+      "gross_samples": {
+        "first5": [
+          67.66,
+          78.73,
+          56.34,
+          57.94,
+          53.51
+        ],
+        "last5": [
+          45.52,
+          68.55,
+          60.5,
+          62.6,
+          73.6
+        ],
+        "n": 15000,
+        "sha256": "cf1263629c9aab4e1227ee152675eaa3b64846169d2afe74effb1bdc413d4ed3"
+      },
+      "p10_practical": 17.48925,
+      "p90_practical": 54.72825,
+      "practical_mean": 36.257304000000005,
+      "practical_median": 32.2575,
+      "practical_samples": {
+        "first5": [
+          33.9975,
+          42.5475,
+          27.0225,
+          27.735,
+          20.73
+        ],
+        "last5": [
+          16.215,
+          36.93,
+          26.34,
+          31.035,
+          37.455
+        ],
+        "n": 15000,
+        "sha256": "6fff26504d76d9d18b6fdfe6cacffd8c168c5c458aa600002d829f9a3aa8a196"
+      },
+      "product_key": "prerelease",
+      "product_label": "Prerelease Pack",
+      "profile_notes": [
+        "Profilo Play generico da 14 carte: 7 comuni, 3 non comuni, una rara/mitica, una terra, una wildcard non foil e una wildcard foil. Bonus sheet e percentuali speciali possono cambiare da set a set."
+      ],
+      "purchase_price": 10.0,
+      "ratio": 3.6257304000000006,
+      "set_code": "blb",
+      "set_name": "Bloomburrow",
+      "units": 2,
+      "verdict": "PREZZO INTERESSANTE",
+      "verdict_detail": "Il valore pratico atteso supera il prezzo con una probabilit\u00e0 di rientro non trascurabile.",
+      "verdict_style": "good"
+    }
+  },
+  "land_pool": {
+    "foil": 7,
+    "nonfoil": 7
+  },
+  "options": [
+    "play",
+    "collector",
+    "bundle",
+    "gift_bundle",
+    "prerelease",
+    "draft_night",
+    "custom",
+    "fixed"
+  ],
+  "pool_sizes": {
+    "collector": {
+      "foil": {
+        "common": 81,
+        "mythic": 20,
+        "rare": 60,
+        "uncommon": 100
+      },
+      "nonfoil": {
+        "common": 81,
+        "mythic": 20,
+        "rare": 60,
+        "uncommon": 100
+      }
+    },
+    "regular": {
+      "foil": {
+        "common": 81,
+        "mythic": 20,
+        "rare": 60,
+        "uncommon": 100
+      },
+      "nonfoil": {
+        "common": 81,
+        "mythic": 20,
+        "rare": 60,
+        "uncommon": 100
+      }
+    }
+  }
+}
