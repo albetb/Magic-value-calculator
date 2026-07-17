@@ -1,0 +1,4080 @@
+{
+  "cookies": "sidebar-expanded=undefined; theme=dark",
+  "__N_SSP": true,
+  "pageProps": {
+    "data": {
+      "header": "Phyrexia: All Will Be One",
+      "panels": {
+
+      },
+      "description": "",
+      "container": {
+        "breadcrumb": [
+          {
+            "/sets": "Sets"
+          },
+          {
+            "/sets/one": "Phyrexia: All Will Be One"
+          }
+        ],
+        "description": "Top EDH / Commander cards from Phyrexia: All Will Be One",
+        "json_dict": {
+          "cardlists": [
+            {
+              "header": "Commanders (ONE)",
+              "tag": "commanders(one)",
+              "cardviews": [
+                {
+                  "id": "4a1f905f-1d55-4d02-9d24-e58070793d3f",
+                  "name": "Atraxa, Grand Unifier",
+                  "sanitized": "atraxa-grand-unifier",
+                  "slug": "atraxa-grand-unifier",
+                  "url": "/commanders/atraxa-grand-unifier",
+                  "label": "17155 decks",
+                  "num_decks": 17155
+                },
+                {
+                  "id": "54819d7a-eec6-49e6-a0bb-d9d07d42b4a6",
+                  "name": "Ovika, Enigma Goliath",
+                  "sanitized": "ovika-enigma-goliath",
+                  "slug": "ovika-enigma-goliath",
+                  "url": "/commanders/ovika-enigma-goliath",
+                  "label": "10928 decks",
+                  "num_decks": 10928
+                },
+                {
+                  "id": "44dcab01-1d13-4dfc-ae2f-fbaa3dd35087",
+                  "name": "Elesh Norn, Mother of Machines",
+                  "sanitized": "elesh-norn-mother-of-machines",
+                  "slug": "elesh-norn-mother-of-machines",
+                  "url": "/commanders/elesh-norn-mother-of-machines",
+                  "label": "7661 decks",
+                  "num_decks": 7661
+                },
+                {
+                  "id": "f16e282d-8941-46c7-a974-c05b6f73c964",
+                  "name": "Karumonix, the Rat King",
+                  "sanitized": "karumonix-the-rat-king",
+                  "slug": "karumonix-the-rat-king",
+                  "url": "/commanders/karumonix-the-rat-king",
+                  "label": "6673 decks",
+                  "num_decks": 6673
+                },
+                {
+                  "id": "c3a0c7f3-7fb9-43de-a9af-96532c31e5ed",
+                  "name": "Solphim, Mayhem Dominus",
+                  "sanitized": "solphim-mayhem-dominus",
+                  "slug": "solphim-mayhem-dominus",
+                  "url": "/commanders/solphim-mayhem-dominus",
+                  "label": "5281 decks",
+                  "num_decks": 5281
+                },
+                {
+                  "id": "e0e73b63-17cc-4dca-abd6-728b74bc37a8",
+                  "name": "Graaz, Unstoppable Juggernaut",
+                  "sanitized": "graaz-unstoppable-juggernaut",
+                  "slug": "graaz-unstoppable-juggernaut",
+                  "url": "/commanders/graaz-unstoppable-juggernaut",
+                  "label": "3907 decks",
+                  "num_decks": 3907
+                },
+                {
+                  "id": "6d9f51dd-0393-4b3c-bea5-8f74634ab0e5",
+                  "name": "Thrun, Breaker of Silence",
+                  "sanitized": "thrun-breaker-of-silence",
+                  "slug": "thrun-breaker-of-silence",
+                  "url": "/commanders/thrun-breaker-of-silence",
+                  "label": "3395 decks",
+                  "num_decks": 3395
+                },
+                {
+                  "id": "8296a455-21d5-498e-9029-2bdf0da855a8",
+                  "name": "Mondrak, Glory Dominus",
+                  "sanitized": "mondrak-glory-dominus",
+                  "slug": "mondrak-glory-dominus",
+                  "url": "/commanders/mondrak-glory-dominus",
+                  "label": "2940 decks",
+                  "num_decks": 2940
+                },
+                {
+                  "id": "682b1b62-338a-49d1-9d4e-2d8ee2e6fc76",
+                  "name": "Glissa Sunslayer",
+                  "sanitized": "glissa-sunslayer",
+                  "slug": "glissa-sunslayer",
+                  "url": "/commanders/glissa-sunslayer",
+                  "label": "2421 decks",
+                  "num_decks": 2421
+                },
+                {
+                  "id": "2d389264-e2d2-4589-9636-faa11fe46710",
+                  "name": "Tekuthal, Inquiry Dominus",
+                  "sanitized": "tekuthal-inquiry-dominus",
+                  "slug": "tekuthal-inquiry-dominus",
+                  "url": "/commanders/tekuthal-inquiry-dominus",
+                  "label": "2396 decks",
+                  "num_decks": 2396
+                },
+                {
+                  "id": "60b565da-a49b-479c-b0c4-8ff3dd20cc0b",
+                  "name": "Skrelv, Defector Mite",
+                  "sanitized": "skrelv-defector-mite",
+                  "slug": "skrelv-defector-mite",
+                  "url": "/commanders/skrelv-defector-mite",
+                  "label": "2123 decks",
+                  "num_decks": 2123
+                },
+                {
+                  "id": "d38961ce-0257-412f-acec-c5c9886061f8",
+                  "name": "Ezuri, Stalker of Spheres",
+                  "sanitized": "ezuri-stalker-of-spheres",
+                  "slug": "ezuri-stalker-of-spheres",
+                  "url": "/commanders/ezuri-stalker-of-spheres",
+                  "label": "1951 decks",
+                  "num_decks": 1951
+                },
+                {
+                  "id": "1b5b94b8-0420-40f2-b989-39cb43cff916",
+                  "name": "Venser, Corpse Puppet",
+                  "sanitized": "venser-corpse-puppet",
+                  "slug": "venser-corpse-puppet",
+                  "url": "/commanders/venser-corpse-puppet",
+                  "label": "1785 decks",
+                  "num_decks": 1785
+                },
+                {
+                  "id": "f7531ed3-235f-4368-98a8-e4e1947c53fb",
+                  "name": "Ria Ivor, Bane of Bladehold",
+                  "sanitized": "ria-ivor-bane-of-bladehold",
+                  "slug": "ria-ivor-bane-of-bladehold",
+                  "url": "/commanders/ria-ivor-bane-of-bladehold",
+                  "label": "1635 decks",
+                  "num_decks": 1635
+                },
+                {
+                  "id": "6bc26bca-c4d8-4e8b-a96a-9529fc2daed7",
+                  "name": "Drivnod, Carnage Dominus",
+                  "sanitized": "drivnod-carnage-dominus",
+                  "slug": "drivnod-carnage-dominus",
+                  "url": "/commanders/drivnod-carnage-dominus",
+                  "label": "1194 decks",
+                  "num_decks": 1194
+                },
+                {
+                  "id": "36bda977-e5d1-4813-a5f5-265023965142",
+                  "name": "Malcator, Purity Overseer",
+                  "sanitized": "malcator-purity-overseer",
+                  "slug": "malcator-purity-overseer",
+                  "url": "/commanders/malcator-purity-overseer",
+                  "label": "1121 decks",
+                  "num_decks": 1121
+                },
+                {
+                  "id": "164b07e6-48ba-4789-bd8f-7cada1fec8a9",
+                  "name": "Unctus, Grand Metatect",
+                  "sanitized": "unctus-grand-metatect",
+                  "slug": "unctus-grand-metatect",
+                  "url": "/commanders/unctus-grand-metatect",
+                  "label": "1047 decks",
+                  "num_decks": 1047
+                },
+                {
+                  "id": "4152a5a8-e5a1-46b0-8f75-b9ac341da474",
+                  "name": "Kethek, Crucible Goliath",
+                  "sanitized": "kethek-crucible-goliath",
+                  "slug": "kethek-crucible-goliath",
+                  "url": "/commanders/kethek-crucible-goliath",
+                  "label": "957 decks",
+                  "num_decks": 957
+                },
+                {
+                  "id": "fb419d9d-e06f-48c8-a4f8-a57f9be39e50",
+                  "name": "Zopandrel, Hunger Dominus",
+                  "sanitized": "zopandrel-hunger-dominus",
+                  "slug": "zopandrel-hunger-dominus",
+                  "url": "/commanders/zopandrel-hunger-dominus",
+                  "label": "903 decks",
+                  "num_decks": 903
+                },
+                {
+                  "id": "c1171899-07d8-4e60-a79b-f162f59dc3ce",
+                  "name": "Migloz, Maze Crusher",
+                  "sanitized": "migloz-maze-crusher",
+                  "slug": "migloz-maze-crusher",
+                  "url": "/commanders/migloz-maze-crusher",
+                  "label": "853 decks",
+                  "num_decks": 853
+                },
+                {
+                  "id": "e7e4d8f7-874d-4b2a-ad23-afab479784ea",
+                  "name": "Jor Kadeen, First Goldwarden",
+                  "sanitized": "jor-kadeen-first-goldwarden",
+                  "slug": "jor-kadeen-first-goldwarden",
+                  "url": "/commanders/jor-kadeen-first-goldwarden",
+                  "label": "799 decks",
+                  "num_decks": 799
+                },
+                {
+                  "id": "2b7dadf0-7323-403e-b353-33c121bdb0db",
+                  "name": "Slobad, Iron Goblin",
+                  "sanitized": "slobad-iron-goblin",
+                  "slug": "slobad-iron-goblin",
+                  "url": "/commanders/slobad-iron-goblin",
+                  "label": "527 decks",
+                  "num_decks": 527
+                },
+                {
+                  "id": "945d283d-4592-485f-808a-6e5a721f3cf7",
+                  "name": "Kemba, Kha Enduring",
+                  "sanitized": "kemba-kha-enduring",
+                  "slug": "kemba-kha-enduring",
+                  "url": "/commanders/kemba-kha-enduring",
+                  "label": "395 decks",
+                  "num_decks": 395
+                },
+                {
+                  "id": "28934cf3-c1e0-49c9-93ce-fd60b1881884",
+                  "name": "Kinzu of the Bleak Coven",
+                  "sanitized": "kinzu-of-the-bleak-coven",
+                  "slug": "kinzu-of-the-bleak-coven",
+                  "url": "/commanders/kinzu-of-the-bleak-coven",
+                  "label": "330 decks",
+                  "num_decks": 330
+                },
+                {
+                  "id": "e1329ad9-5989-4920-b17b-943b9b4a0cd9",
+                  "name": "Melira, the Living Cure",
+                  "sanitized": "melira-the-living-cure",
+                  "slug": "melira-the-living-cure",
+                  "url": "/commanders/melira-the-living-cure",
+                  "label": "232 decks",
+                  "num_decks": 232
+                },
+                {
+                  "id": "4c4a3119-c70a-46ff-8ede-6356f2b7bc13",
+                  "name": "Vraan, Executioner Thane",
+                  "sanitized": "vraan-executioner-thane",
+                  "slug": "vraan-executioner-thane",
+                  "url": "/commanders/vraan-executioner-thane",
+                  "label": "215 decks",
+                  "num_decks": 215
+                },
+                {
+                  "id": "c26e18be-81a1-4645-866a-fae5c2fdf7c9",
+                  "name": "Geth, Thane of Contracts",
+                  "sanitized": "geth-thane-of-contracts",
+                  "slug": "geth-thane-of-contracts",
+                  "url": "/commanders/geth-thane-of-contracts",
+                  "label": "142 decks",
+                  "num_decks": 142
+                },
+                {
+                  "id": "d7c25806-1da6-4789-a17e-d2440184ec40",
+                  "name": "Rhuk, Hexgold Nabber",
+                  "sanitized": "rhuk-hexgold-nabber",
+                  "slug": "rhuk-hexgold-nabber",
+                  "url": "/commanders/rhuk-hexgold-nabber",
+                  "label": "101 decks",
+                  "num_decks": 101
+                }
+              ]
+            },
+            {
+              "header": "Commanders (ONC)",
+              "tag": "commanders(onc)",
+              "cardviews": [
+                {
+                  "id": "7aa01ab4-26b0-49dc-8514-b3850d355a21",
+                  "name": "Urtet, Remnant of Memnarch",
+                  "sanitized": "urtet-remnant-of-memnarch",
+                  "slug": "urtet-remnant-of-memnarch",
+                  "url": "/commanders/urtet-remnant-of-memnarch",
+                  "label": "17682 decks",
+                  "num_decks": 17682
+                },
+                {
+                  "id": "ab866ec4-dcb4-47ef-8de1-a369986609c0",
+                  "name": "Ixhel, Scion of Atraxa",
+                  "sanitized": "ixhel-scion-of-atraxa",
+                  "slug": "ixhel-scion-of-atraxa",
+                  "url": "/commanders/ixhel-scion-of-atraxa",
+                  "label": "6780 decks",
+                  "num_decks": 6780
+                },
+                {
+                  "id": "80c72839-0fa6-4b5f-83b7-6553ebf09bef",
+                  "name": "Otharri, Suns' Glory",
+                  "sanitized": "otharri-suns-glory",
+                  "slug": "otharri-suns-glory",
+                  "url": "/commanders/otharri-suns-glory",
+                  "label": "5088 decks",
+                  "num_decks": 5088
+                },
+                {
+                  "id": "fb1d33b2-9082-4043-8e52-a5c2f3a174ba",
+                  "name": "Vishgraz, the Doomhive",
+                  "sanitized": "vishgraz-the-doomhive",
+                  "slug": "vishgraz-the-doomhive",
+                  "url": "/commanders/vishgraz-the-doomhive",
+                  "label": "4895 decks",
+                  "num_decks": 4895
+                },
+                {
+                  "id": "923eb713-c955-4e12-8a8f-df3b4b361487",
+                  "name": "Chiss-Goria, Forge Tyrant",
+                  "sanitized": "chiss-goria-forge-tyrant",
+                  "slug": "chiss-goria-forge-tyrant",
+                  "url": "/commanders/chiss-goria-forge-tyrant",
+                  "label": "4184 decks",
+                  "num_decks": 4184
+                },
+                {
+                  "id": "2b5df03d-2463-468b-b444-d946eeb1c96d",
+                  "name": "Neyali, Suns' Vanguard",
+                  "sanitized": "neyali-suns-vanguard",
+                  "slug": "neyali-suns-vanguard",
+                  "url": "/commanders/neyali-suns-vanguard",
+                  "label": "2517 decks",
+                  "num_decks": 2517
+                }
+              ]
+            },
+            {
+              "header": "Commanders (Reprints)",
+              "tag": "commanders(reprints)",
+              "cardviews": [
+                {
+                  "id": "01c2337d-1c3c-4c5e-8b06-dc8a8c56164e",
+                  "name": "Adriana, Captain of the Guard",
+                  "sanitized": "adriana-captain-of-the-guard",
+                  "slug": "adriana-captain-of-the-guard",
+                  "url": "/commanders/adriana-captain-of-the-guard",
+                  "label": "403 decks",
+                  "num_decks": 403
+                },
+                {
+                  "id": "576d86b5-2541-4ebc-8992-73248af7c805",
+                  "name": "Jor Kadeen, the Prevailer",
+                  "sanitized": "jor-kadeen-the-prevailer",
+                  "slug": "jor-kadeen-the-prevailer",
+                  "url": "/commanders/jor-kadeen-the-prevailer",
+                  "label": "316 decks",
+                  "num_decks": 316
+                }
+              ]
+            },
+            {
+              "header": "Cards (ONE)",
+              "tag": "cards(one)",
+              "cardviews": [
+                {
+                  "id": "8296a455-21d5-498e-9029-2bdf0da855a8",
+                  "name": "Mondrak, Glory Dominus",
+                  "sanitized": "mondrak-glory-dominus",
+                  "slug": "mondrak-glory-dominus",
+                  "url": "/cards/mondrak-glory-dominus",
+                  "num_decks": 267428,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "8380eb8d-d1c3-4f96-b3b9-54845188c1d1",
+                  "name": "Conduit of Worlds",
+                  "sanitized": "conduit-of-worlds",
+                  "slug": "conduit-of-worlds",
+                  "url": "/cards/conduit-of-worlds",
+                  "num_decks": 228399,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "b6ab0855-782a-498c-a885-b3ab3d1bb362",
+                  "name": "Tyvar's Stand",
+                  "sanitized": "tyvars-stand",
+                  "slug": "tyvars-stand",
+                  "url": "/cards/tyvars-stand",
+                  "num_decks": 174231,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "89b39293-6f57-4294-85fc-c718bdbb4d40",
+                  "name": "Cankerbloom",
+                  "sanitized": "cankerbloom",
+                  "slug": "cankerbloom",
+                  "url": "/cards/cankerbloom",
+                  "num_decks": 172942,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "0a6f0408-6758-495f-9d6c-7686a1542fbd",
+                  "name": "The Mycosynth Gardens",
+                  "sanitized": "the-mycosynth-gardens",
+                  "slug": "the-mycosynth-gardens",
+                  "url": "/cards/the-mycosynth-gardens",
+                  "num_decks": 157322,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "c3a0c7f3-7fb9-43de-a9af-96532c31e5ed",
+                  "name": "Solphim, Mayhem Dominus",
+                  "sanitized": "solphim-mayhem-dominus",
+                  "slug": "solphim-mayhem-dominus",
+                  "url": "/cards/solphim-mayhem-dominus",
+                  "num_decks": 150853,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "44dcab01-1d13-4dfc-ae2f-fbaa3dd35087",
+                  "name": "Elesh Norn, Mother of Machines",
+                  "sanitized": "elesh-norn-mother-of-machines",
+                  "slug": "elesh-norn-mother-of-machines",
+                  "url": "/cards/elesh-norn-mother-of-machines",
+                  "num_decks": 133325,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "60b565da-a49b-479c-b0c4-8ff3dd20cc0b",
+                  "name": "Skrelv, Defector Mite",
+                  "sanitized": "skrelv-defector-mite",
+                  "slug": "skrelv-defector-mite",
+                  "url": "/cards/skrelv-defector-mite",
+                  "num_decks": 125902,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "a9225cc3-90f0-448f-a8d9-7c6c2796d077",
+                  "name": "Sheoldred's Edict",
+                  "sanitized": "sheoldreds-edict",
+                  "slug": "sheoldreds-edict",
+                  "url": "/cards/sheoldreds-edict",
+                  "num_decks": 124980,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "fb419d9d-e06f-48c8-a4f8-a57f9be39e50",
+                  "name": "Zopandrel, Hunger Dominus",
+                  "sanitized": "zopandrel-hunger-dominus",
+                  "slug": "zopandrel-hunger-dominus",
+                  "url": "/cards/zopandrel-hunger-dominus",
+                  "num_decks": 123091,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "2d389264-e2d2-4589-9636-faa11fe46710",
+                  "name": "Tekuthal, Inquiry Dominus",
+                  "sanitized": "tekuthal-inquiry-dominus",
+                  "slug": "tekuthal-inquiry-dominus",
+                  "url": "/cards/tekuthal-inquiry-dominus",
+                  "num_decks": 114573,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1",
+                  "name": "Experimental Augury",
+                  "sanitized": "experimental-augury",
+                  "slug": "experimental-augury",
+                  "url": "/cards/experimental-augury",
+                  "num_decks": 110964,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "0c475639-1368-4e29-adeb-8973e343bca5",
+                  "name": "Staff of Compleation",
+                  "sanitized": "staff-of-compleation",
+                  "slug": "staff-of-compleation",
+                  "url": "/cards/staff-of-compleation",
+                  "num_decks": 108530,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "9f1fa1c5-ff87-4bbc-89aa-dbebc91eada0",
+                  "name": "Vraska, Betrayal's Sting",
+                  "sanitized": "vraska-betrayals-sting",
+                  "slug": "vraska-betrayals-sting",
+                  "url": "/cards/vraska-betrayals-sting",
+                  "num_decks": 108399,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "6d75e1f4-bd63-428e-8e6e-131594b3ba44",
+                  "name": "All Will Be One",
+                  "sanitized": "all-will-be-one",
+                  "slug": "all-will-be-one",
+                  "url": "/cards/all-will-be-one",
+                  "num_decks": 105464,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "4d4e6a91-59cc-4f7f-af25-16acabdafb1a",
+                  "name": "Unnatural Restoration",
+                  "sanitized": "unnatural-restoration",
+                  "slug": "unnatural-restoration",
+                  "url": "/cards/unnatural-restoration",
+                  "num_decks": 102683,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "682b1b62-338a-49d1-9d4e-2d8ee2e6fc76",
+                  "name": "Glissa Sunslayer",
+                  "sanitized": "glissa-sunslayer",
+                  "slug": "glissa-sunslayer",
+                  "url": "/cards/glissa-sunslayer",
+                  "num_decks": 101550,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "905f0dd4-0197-45f8-8e7f-396d6dcef600",
+                  "name": "The Eternal Wanderer",
+                  "sanitized": "the-eternal-wanderer",
+                  "slug": "the-eternal-wanderer",
+                  "url": "/cards/the-eternal-wanderer",
+                  "num_decks": 85437,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "6bc26bca-c4d8-4e8b-a96a-9529fc2daed7",
+                  "name": "Drivnod, Carnage Dominus",
+                  "sanitized": "drivnod-carnage-dominus",
+                  "slug": "drivnod-carnage-dominus",
+                  "url": "/cards/drivnod-carnage-dominus",
+                  "num_decks": 82790,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "2daa3621-8a2c-4b4b-87ac-f981192a0567",
+                  "name": "Sword of Forge and Frontier",
+                  "sanitized": "sword-of-forge-and-frontier",
+                  "slug": "sword-of-forge-and-frontier",
+                  "url": "/cards/sword-of-forge-and-frontier",
+                  "num_decks": 79627,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "fff13d77-8133-4328-b91e-efce229bc331",
+                  "name": "White Sun's Twilight",
+                  "sanitized": "white-suns-twilight",
+                  "slug": "white-suns-twilight",
+                  "url": "/cards/white-suns-twilight",
+                  "num_decks": 76728,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "ffbd77ec-fc81-41d5-934f-c3dd844cb053",
+                  "name": "Skrelv's Hive",
+                  "sanitized": "skrelvs-hive",
+                  "slug": "skrelvs-hive",
+                  "url": "/cards/skrelvs-hive",
+                  "num_decks": 74541,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "bf148ef4-0ed7-4fbe-8ab6-01dd3981c8d3",
+                  "name": "Drown in Ichor",
+                  "sanitized": "drown-in-ichor",
+                  "slug": "drown-in-ichor",
+                  "url": "/cards/drown-in-ichor",
+                  "num_decks": 74295,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "75a4a340-453b-471a-82ba-48ebf20b271a",
+                  "name": "Thirsting Roots",
+                  "sanitized": "thirsting-roots",
+                  "slug": "thirsting-roots",
+                  "url": "/cards/thirsting-roots",
+                  "num_decks": 65951,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "0173b7b4-2832-4943-ba45-8ba498d7a056",
+                  "name": "Vraska's Fall",
+                  "sanitized": "vraskas-fall",
+                  "slug": "vraskas-fall",
+                  "url": "/cards/vraskas-fall",
+                  "num_decks": 65794,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "66605fe1-9a20-4c95-b53e-1249cedb978b",
+                  "name": "Tyvar, Jubilant Brawler",
+                  "sanitized": "tyvar-jubilant-brawler",
+                  "slug": "tyvar-jubilant-brawler",
+                  "url": "/cards/tyvar-jubilant-brawler",
+                  "num_decks": 64011,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "9df0adcf-7ad0-4d70-8dcd-28f69471495b",
+                  "name": "Myr Convert",
+                  "sanitized": "myr-convert",
+                  "slug": "myr-convert",
+                  "url": "/cards/myr-convert",
+                  "num_decks": 63035,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0a10f284-b043-4307-bdc7-6dad47cc9221",
+                  "name": "Infectious Inquiry",
+                  "sanitized": "infectious-inquiry",
+                  "slug": "infectious-inquiry",
+                  "url": "/cards/infectious-inquiry",
+                  "num_decks": 62095,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "20a961ea-0639-4f5d-8cf4-f909c59a4ae1",
+                  "name": "Vat of Rebirth",
+                  "sanitized": "vat-of-rebirth",
+                  "slug": "vat-of-rebirth",
+                  "url": "/cards/vat-of-rebirth",
+                  "num_decks": 60744,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "68f9f9d8-9ea0-4608-a79c-a09a87918186",
+                  "name": "Urabrask's Forge",
+                  "sanitized": "urabrasks-forge",
+                  "slug": "urabrasks-forge",
+                  "url": "/cards/urabrasks-forge",
+                  "num_decks": 60203,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "411bda96-6c65-475d-9850-0a9b3eefa553",
+                  "name": "Bloated Contaminator",
+                  "sanitized": "bloated-contaminator",
+                  "slug": "bloated-contaminator",
+                  "url": "/cards/bloated-contaminator",
+                  "num_decks": 59260,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "ac625f30-ed91-4b21-ada8-aaa5b2ad79b8",
+                  "name": "Prologue to Phyresis",
+                  "sanitized": "prologue-to-phyresis",
+                  "slug": "prologue-to-phyresis",
+                  "url": "/cards/prologue-to-phyresis",
+                  "num_decks": 58335,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "83dfb2a5-cd5c-46c6-9bb8-7c5d00f3e003",
+                  "name": "Infectious Bite",
+                  "sanitized": "infectious-bite",
+                  "slug": "infectious-bite",
+                  "url": "/cards/infectious-bite",
+                  "num_decks": 56923,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "9255cd01-a611-4fec-b9ec-b271687740ba",
+                  "name": "Blightbelly Rat",
+                  "sanitized": "blightbelly-rat",
+                  "slug": "blightbelly-rat",
+                  "url": "/cards/blightbelly-rat",
+                  "num_decks": 56539,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "1431fe83-7dc7-4c40-8d66-6525560e4323",
+                  "name": "Zenith Chronicler",
+                  "sanitized": "zenith-chronicler",
+                  "slug": "zenith-chronicler",
+                  "url": "/cards/zenith-chronicler",
+                  "num_decks": 56386,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "54a702cd-ca49-4570-b47e-8b090452a3c3",
+                  "name": "Mirrex",
+                  "sanitized": "mirrex",
+                  "slug": "mirrex",
+                  "url": "/cards/mirrex",
+                  "num_decks": 55795,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "d1b032e3-14e3-48ba-ab8a-d2b4f8d31a7d",
+                  "name": "Venerated Rotpriest",
+                  "sanitized": "venerated-rotpriest",
+                  "slug": "venerated-rotpriest",
+                  "url": "/cards/venerated-rotpriest",
+                  "num_decks": 55367,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "7f4ad1cb-4bbb-4485-b322-0b003f06d034",
+                  "name": "Mindsplice Apparatus",
+                  "sanitized": "mindsplice-apparatus",
+                  "slug": "mindsplice-apparatus",
+                  "url": "/cards/mindsplice-apparatus",
+                  "num_decks": 54709,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "2c093ce0-2561-4847-ab58-f6f1650d743e",
+                  "name": "Ichormoon Gauntlet",
+                  "sanitized": "ichormoon-gauntlet",
+                  "slug": "ichormoon-gauntlet",
+                  "url": "/cards/ichormoon-gauntlet",
+                  "num_decks": 51954,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "0fb52b44-da5f-4f7a-a6c2-7924b855e051",
+                  "name": "Tyrranax Rex",
+                  "sanitized": "tyrranax-rex",
+                  "slug": "tyrranax-rex",
+                  "url": "/cards/tyrranax-rex",
+                  "num_decks": 51269,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "bf9991fd-ea6a-4ed7-b5f1-46a95f8d0634",
+                  "name": "Soulless Jailer",
+                  "sanitized": "soulless-jailer",
+                  "slug": "soulless-jailer",
+                  "url": "/cards/soulless-jailer",
+                  "num_decks": 48338,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "e18780ce-add4-4346-8028-4bc3b4099d71",
+                  "name": "Phyrexian Vindicator",
+                  "sanitized": "phyrexian-vindicator",
+                  "slug": "phyrexian-vindicator",
+                  "url": "/cards/phyrexian-vindicator",
+                  "num_decks": 47483,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "d38961ce-0257-412f-acec-c5c9886061f8",
+                  "name": "Ezuri, Stalker of Spheres",
+                  "sanitized": "ezuri-stalker-of-spheres",
+                  "slug": "ezuri-stalker-of-spheres",
+                  "url": "/cards/ezuri-stalker-of-spheres",
+                  "num_decks": 46166,
+                  "potential_decks": 2091827
+                },
+                {
+                  "id": "1dd64b1d-bcef-476c-bf0b-3ac7df7cbed3",
+                  "name": "Nissa, Ascended Animist",
+                  "sanitized": "nissa-ascended-animist",
+                  "slug": "nissa-ascended-animist",
+                  "url": "/cards/nissa-ascended-animist",
+                  "num_decks": 42486,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "58d287e8-5297-415a-97d5-02002470c52b",
+                  "name": "Whisper of the Dross",
+                  "sanitized": "whisper-of-the-dross",
+                  "slug": "whisper-of-the-dross",
+                  "url": "/cards/whisper-of-the-dross",
+                  "num_decks": 41757,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "8447c3d6-8c65-4d3c-81c4-609801602d06",
+                  "name": "Blazing Crescendo",
+                  "sanitized": "blazing-crescendo",
+                  "slug": "blazing-crescendo",
+                  "url": "/cards/blazing-crescendo",
+                  "num_decks": 40738,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f16e282d-8941-46c7-a974-c05b6f73c964",
+                  "name": "Karumonix, the Rat King",
+                  "sanitized": "karumonix-the-rat-king",
+                  "slug": "karumonix-the-rat-king",
+                  "url": "/cards/karumonix-the-rat-king",
+                  "num_decks": 39868,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "164b07e6-48ba-4789-bd8f-7cada1fec8a9",
+                  "name": "Unctus, Grand Metatect",
+                  "sanitized": "unctus-grand-metatect",
+                  "slug": "unctus-grand-metatect",
+                  "url": "/cards/unctus-grand-metatect",
+                  "num_decks": 39662,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "65a2fcc9-2317-48a1-a5eb-234fb3300364",
+                  "name": "Encroaching Mycosynth",
+                  "sanitized": "encroaching-mycosynth",
+                  "slug": "encroaching-mycosynth",
+                  "url": "/cards/encroaching-mycosynth",
+                  "num_decks": 38996,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "6528e012-4091-4722-b706-c51772676167",
+                  "name": "Koth, Fire of Resistance",
+                  "sanitized": "koth-fire-of-resistance",
+                  "slug": "koth-fire-of-resistance",
+                  "url": "/cards/koth-fire-of-resistance",
+                  "num_decks": 37492,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "4c4a3119-c70a-46ff-8ede-6356f2b7bc13",
+                  "name": "Vraan, Executioner Thane",
+                  "sanitized": "vraan-executioner-thane",
+                  "slug": "vraan-executioner-thane",
+                  "url": "/cards/vraan-executioner-thane",
+                  "num_decks": 37168,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "3a836e6b-6854-4f6f-bc78-2da1fd4dd224",
+                  "name": "Blue Sun's Twilight",
+                  "sanitized": "blue-suns-twilight",
+                  "slug": "blue-suns-twilight",
+                  "url": "/cards/blue-suns-twilight",
+                  "num_decks": 36893,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "0da03224-c1af-438f-96c2-b0e41e1070b7",
+                  "name": "Ossification",
+                  "sanitized": "ossification",
+                  "slug": "ossification",
+                  "url": "/cards/ossification",
+                  "num_decks": 36223,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "54819d7a-eec6-49e6-a0bb-d9d07d42b4a6",
+                  "name": "Ovika, Enigma Goliath",
+                  "sanitized": "ovika-enigma-goliath",
+                  "slug": "ovika-enigma-goliath",
+                  "url": "/cards/ovika-enigma-goliath",
+                  "num_decks": 35281,
+                  "potential_decks": 2214134
+                },
+                {
+                  "id": "d326bff1-5370-4817-8370-6da87a061058",
+                  "name": "Serum Snare",
+                  "sanitized": "serum-snare",
+                  "slug": "serum-snare",
+                  "url": "/cards/serum-snare",
+                  "num_decks": 33855,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "61e220d0-38c9-4584-940b-8a9e983ecfe7",
+                  "name": "Armored Scrapgorger",
+                  "sanitized": "armored-scrapgorger",
+                  "slug": "armored-scrapgorger",
+                  "url": "/cards/armored-scrapgorger",
+                  "num_decks": 32983,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "dfb81cb1-ac56-4803-a962-359854a447df",
+                  "name": "Bilious Skulldweller",
+                  "sanitized": "bilious-skulldweller",
+                  "slug": "bilious-skulldweller",
+                  "url": "/cards/bilious-skulldweller",
+                  "num_decks": 32736,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "c7ce5296-f28f-4105-9c79-b9c63ea720e7",
+                  "name": "Reject Imperfection",
+                  "sanitized": "reject-imperfection",
+                  "slug": "reject-imperfection",
+                  "url": "/cards/reject-imperfection",
+                  "num_decks": 32330,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "e5bb4def-c67c-44c2-b3b2-8c53a077432d",
+                  "name": "Black Sun's Twilight",
+                  "sanitized": "black-suns-twilight",
+                  "slug": "black-suns-twilight",
+                  "url": "/cards/black-suns-twilight",
+                  "num_decks": 31779,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "3a2aeaeb-7853-4588-8a5e-cfd997ba8515",
+                  "name": "Vat Emergence",
+                  "sanitized": "vat-emergence",
+                  "slug": "vat-emergence",
+                  "url": "/cards/vat-emergence",
+                  "num_decks": 30264,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "572e174e-99f7-4b5e-8506-1833adddbf07",
+                  "name": "Expand the Sphere",
+                  "sanitized": "expand-the-sphere",
+                  "slug": "expand-the-sphere",
+                  "url": "/cards/expand-the-sphere",
+                  "num_decks": 29590,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "6ac8cd7c-992f-4953-b5bf-42e5a9ff09ad",
+                  "name": "Necrogen Communion",
+                  "sanitized": "necrogen-communion",
+                  "slug": "necrogen-communion",
+                  "url": "/cards/necrogen-communion",
+                  "num_decks": 28090,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "b0aac10a-6d47-4a6c-8a10-2b7c06f3ff32",
+                  "name": "Offer Immortality",
+                  "sanitized": "offer-immortality",
+                  "slug": "offer-immortality",
+                  "url": "/cards/offer-immortality",
+                  "num_decks": 27942,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "184c985d-cb70-41a7-9f66-3506708b7e26",
+                  "name": "Green Sun's Twilight",
+                  "sanitized": "green-suns-twilight",
+                  "slug": "green-suns-twilight",
+                  "url": "/cards/green-suns-twilight",
+                  "num_decks": 26434,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "4a1f905f-1d55-4d02-9d24-e58070793d3f",
+                  "name": "Atraxa, Grand Unifier",
+                  "sanitized": "atraxa-grand-unifier",
+                  "slug": "atraxa-grand-unifier",
+                  "url": "/cards/atraxa-grand-unifier",
+                  "num_decks": 26204,
+                  "potential_decks": 708265
+                },
+                {
+                  "id": "64e6a8d1-ae75-45bd-af62-9a622620cb5c",
+                  "name": "Jace, the Perfected Mind",
+                  "sanitized": "jace-the-perfected-mind",
+                  "slug": "jace-the-perfected-mind",
+                  "url": "/cards/jace-the-perfected-mind",
+                  "num_decks": 26098,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "cf28c75d-1fb3-44cc-b651-5b2830e22add",
+                  "name": "Mercurial Spelldancer",
+                  "sanitized": "mercurial-spelldancer",
+                  "slug": "mercurial-spelldancer",
+                  "url": "/cards/mercurial-spelldancer",
+                  "num_decks": 25593,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "29c91aad-bf33-448e-b122-65940fb2e33b",
+                  "name": "The Seedcore",
+                  "sanitized": "the-seedcore",
+                  "slug": "the-seedcore",
+                  "url": "/cards/the-seedcore",
+                  "num_decks": 25572,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "563e9ba5-e0ec-4fb3-8301-689aa145cc19",
+                  "name": "Bladehold War-Whip",
+                  "sanitized": "bladehold-war-whip",
+                  "slug": "bladehold-war-whip",
+                  "url": "/cards/bladehold-war-whip",
+                  "num_decks": 24961,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "7b43ba43-f7ae-4e00-b797-2360c3ccd839",
+                  "name": "Carnivorous Canopy",
+                  "sanitized": "carnivorous-canopy",
+                  "slug": "carnivorous-canopy",
+                  "url": "/cards/carnivorous-canopy",
+                  "num_decks": 23619,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "8ee69a1f-aeed-4eb4-8987-fa720fc99715",
+                  "name": "Planar Disruption",
+                  "sanitized": "planar-disruption",
+                  "slug": "planar-disruption",
+                  "url": "/cards/planar-disruption",
+                  "num_decks": 22854,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "aace4c44-7250-414b-aac4-df042a1e2e1d",
+                  "name": "Crawling Chorus",
+                  "sanitized": "crawling-chorus",
+                  "slug": "crawling-chorus",
+                  "url": "/cards/crawling-chorus",
+                  "num_decks": 22712,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "947a1e44-3485-4e24-a34d-6c318584743c",
+                  "name": "Pestilent Syphoner",
+                  "sanitized": "pestilent-syphoner",
+                  "slug": "pestilent-syphoner",
+                  "url": "/cards/pestilent-syphoner",
+                  "num_decks": 22405,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "86b0edaf-8cfd-4508-9554-6f0fddc2dfc4",
+                  "name": "Archfiend of the Dross",
+                  "sanitized": "archfiend-of-the-dross",
+                  "slug": "archfiend-of-the-dross",
+                  "url": "/cards/archfiend-of-the-dross",
+                  "num_decks": 20858,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "7cac1827-69af-469d-b88c-fb9f2f33866a",
+                  "name": "Red Sun's Twilight",
+                  "sanitized": "red-suns-twilight",
+                  "slug": "red-suns-twilight",
+                  "url": "/cards/red-suns-twilight",
+                  "num_decks": 20857,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "8de80f71-82b5-499c-afc0-6bbae6b896ad",
+                  "name": "Scheming Aspirant",
+                  "sanitized": "scheming-aspirant",
+                  "slug": "scheming-aspirant",
+                  "url": "/cards/scheming-aspirant",
+                  "num_decks": 20650,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "0d97f59a-07b8-47ef-aa88-d94f8c3feae4",
+                  "name": "Kaito, Dancing Shadow",
+                  "sanitized": "kaito-dancing-shadow",
+                  "slug": "kaito-dancing-shadow",
+                  "url": "/cards/kaito-dancing-shadow",
+                  "num_decks": 20418,
+                  "potential_decks": 2318297
+                },
+                {
+                  "id": "01d6ba55-7bc0-41c6-84be-8cd528e46a05",
+                  "name": "The Fair Basilica",
+                  "sanitized": "the-fair-basilica",
+                  "slug": "the-fair-basilica",
+                  "url": "/cards/the-fair-basilica",
+                  "num_decks": 20415,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "b9cba67a-b714-49b0-9797-24aca283f162",
+                  "name": "Tainted Observer",
+                  "sanitized": "tainted-observer",
+                  "slug": "tainted-observer",
+                  "url": "/cards/tainted-observer",
+                  "num_decks": 20283,
+                  "potential_decks": 2091827
+                },
+                {
+                  "id": "87519b36-1d95-4020-a61d-6afb75555e3e",
+                  "name": "Necrogen Rotpriest",
+                  "sanitized": "necrogen-rotpriest",
+                  "slug": "necrogen-rotpriest",
+                  "url": "/cards/necrogen-rotpriest",
+                  "num_decks": 20233,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "6389c242-2139-4f12-af30-2b080a1c5e83",
+                  "name": "The Hunter Maze",
+                  "sanitized": "the-hunter-maze",
+                  "slug": "the-hunter-maze",
+                  "url": "/cards/the-hunter-maze",
+                  "num_decks": 19938,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "eeebc0ab-89fb-47d5-a20f-8f1fe5e3c149",
+                  "name": "Norn's Wellspring",
+                  "sanitized": "norns-wellspring",
+                  "slug": "norns-wellspring",
+                  "url": "/cards/norns-wellspring",
+                  "num_decks": 19772,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "19d469f1-2219-4466-9f8a-769ee43e28db",
+                  "name": "The Dross Pits",
+                  "sanitized": "the-dross-pits",
+                  "slug": "the-dross-pits",
+                  "url": "/cards/the-dross-pits",
+                  "num_decks": 18577,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "8a48705f-bd8a-43f1-b1fe-14a5c9a83ccd",
+                  "name": "Voidwing Hybrid",
+                  "sanitized": "voidwing-hybrid",
+                  "slug": "voidwing-hybrid",
+                  "url": "/cards/voidwing-hybrid",
+                  "num_decks": 18479,
+                  "potential_decks": 2318297
+                },
+                {
+                  "id": "6046e50a-f4c9-4029-a589-62a19371b734",
+                  "name": "Myr Kinsmith",
+                  "sanitized": "myr-kinsmith",
+                  "slug": "myr-kinsmith",
+                  "url": "/cards/myr-kinsmith",
+                  "num_decks": 18334,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "cd244359-781e-4e1d-946d-243664f40c7c",
+                  "name": "Vivisurgeon's Insight",
+                  "sanitized": "vivisurgeons-insight",
+                  "slug": "vivisurgeons-insight",
+                  "url": "/cards/vivisurgeons-insight",
+                  "num_decks": 17779,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "2d6cf933-73fe-4e79-8d0b-29dc0f18b25d",
+                  "name": "Bladegraft Aspirant",
+                  "sanitized": "bladegraft-aspirant",
+                  "slug": "bladegraft-aspirant",
+                  "url": "/cards/bladegraft-aspirant",
+                  "num_decks": 17596,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "be5d0b95-ec12-4e8e-99a0-7aca457f9107",
+                  "name": "Annihilating Glare",
+                  "sanitized": "annihilating-glare",
+                  "slug": "annihilating-glare",
+                  "url": "/cards/annihilating-glare",
+                  "num_decks": 17576,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "dd9df44a-a0ab-435f-914c-aa11cd88f4ec",
+                  "name": "Venomous Brutalizer",
+                  "sanitized": "venomous-brutalizer",
+                  "slug": "venomous-brutalizer",
+                  "url": "/cards/venomous-brutalizer",
+                  "num_decks": 17494,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "9649de6c-a9f7-4f0a-8bf7-cacaea60ed54",
+                  "name": "Noxious Assault",
+                  "sanitized": "noxious-assault",
+                  "slug": "noxious-assault",
+                  "url": "/cards/noxious-assault",
+                  "num_decks": 17397,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "b5adb509-6ad3-4838-925d-1cafa926b83a",
+                  "name": "Phyrexian Atlas",
+                  "sanitized": "phyrexian-atlas",
+                  "slug": "phyrexian-atlas",
+                  "url": "/cards/phyrexian-atlas",
+                  "num_decks": 17315,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "a3e4efa6-5783-4a51-99c6-116d1a8f01cf",
+                  "name": "Gleeful Demolition",
+                  "sanitized": "gleeful-demolition",
+                  "slug": "gleeful-demolition",
+                  "url": "/cards/gleeful-demolition",
+                  "num_decks": 17140,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "a55a5edb-edf3-4f6c-90b8-1780b1e73997",
+                  "name": "Mite Overseer",
+                  "sanitized": "mite-overseer",
+                  "slug": "mite-overseer",
+                  "url": "/cards/mite-overseer",
+                  "num_decks": 16742,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "c16f96f5-a2a6-4ac4-bdae-326cee92bf2e",
+                  "name": "The Autonomous Furnace",
+                  "sanitized": "the-autonomous-furnace",
+                  "slug": "the-autonomous-furnace",
+                  "url": "/cards/the-autonomous-furnace",
+                  "num_decks": 16321,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "e0e73b63-17cc-4dca-abd6-728b74bc37a8",
+                  "name": "Graaz, Unstoppable Juggernaut",
+                  "sanitized": "graaz-unstoppable-juggernaut",
+                  "slug": "graaz-unstoppable-juggernaut",
+                  "url": "/cards/graaz-unstoppable-juggernaut",
+                  "num_decks": 16137,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0955b64f-6721-4fa6-b161-cae404cb5b9f",
+                  "name": "Ichorspit Basilisk",
+                  "sanitized": "ichorspit-basilisk",
+                  "slug": "ichorspit-basilisk",
+                  "url": "/cards/ichorspit-basilisk",
+                  "num_decks": 16037,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "6865b8c7-b260-48e8-a905-64cbf06b7e57",
+                  "name": "Kaya, Intangible Slayer",
+                  "sanitized": "kaya-intangible-slayer",
+                  "slug": "kaya-intangible-slayer",
+                  "url": "/cards/kaya-intangible-slayer",
+                  "num_decks": 14868,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "04baad61-1b51-4602-9e33-0de4a9f34793",
+                  "name": "Annex Sentry",
+                  "sanitized": "annex-sentry",
+                  "slug": "annex-sentry",
+                  "url": "/cards/annex-sentry",
+                  "num_decks": 13927,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "1b49ec35-2c4f-4144-85fe-226f7cb67266",
+                  "name": "The Surgical Bay",
+                  "sanitized": "the-surgical-bay",
+                  "slug": "the-surgical-bay",
+                  "url": "/cards/the-surgical-bay",
+                  "num_decks": 13575,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "75a1beec-bafe-4243-b91e-040a88fb0e95",
+                  "name": "Prosthetic Injector",
+                  "sanitized": "prosthetic-injector",
+                  "slug": "prosthetic-injector",
+                  "url": "/cards/prosthetic-injector",
+                  "num_decks": 13001,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "f22108ec-28f0-44d3-ba6b-3075f5f6bc65",
+                  "name": "Hexgold Halberd",
+                  "sanitized": "hexgold-halberd",
+                  "slug": "hexgold-halberd",
+                  "url": "/cards/hexgold-halberd",
+                  "num_decks": 12552,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "42060b9d-de58-485e-817a-1e64839943aa",
+                  "name": "Charge of the Mites",
+                  "sanitized": "charge-of-the-mites",
+                  "slug": "charge-of-the-mites",
+                  "url": "/cards/charge-of-the-mites",
+                  "num_decks": 12493,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f912c4ec-08e9-4524-a2ba-98f6dfabdc18",
+                  "name": "Transplant Theorist",
+                  "sanitized": "transplant-theorist",
+                  "slug": "transplant-theorist",
+                  "url": "/cards/transplant-theorist",
+                  "num_decks": 12116,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "e7e4d8f7-874d-4b2a-ad23-afab479784ea",
+                  "name": "Jor Kadeen, First Goldwarden",
+                  "sanitized": "jor-kadeen-first-goldwarden",
+                  "slug": "jor-kadeen-first-goldwarden",
+                  "url": "/cards/jor-kadeen-first-goldwarden",
+                  "num_decks": 12074,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "3cd8dd4e-6892-49d7-8fae-97d04f9f6c84",
+                  "name": "Against All Odds",
+                  "sanitized": "against-all-odds",
+                  "slug": "against-all-odds",
+                  "url": "/cards/against-all-odds",
+                  "num_decks": 11995,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "4152a5a8-e5a1-46b0-8f75-b9ac341da474",
+                  "name": "Kethek, Crucible Goliath",
+                  "sanitized": "kethek-crucible-goliath",
+                  "slug": "kethek-crucible-goliath",
+                  "url": "/cards/kethek-crucible-goliath",
+                  "num_decks": 11904,
+                  "potential_decks": 2178227
+                },
+                {
+                  "id": "dac28e27-78aa-48b1-96fa-edca1fbcfb77",
+                  "name": "Mesmerizing Dose",
+                  "sanitized": "mesmerizing-dose",
+                  "slug": "mesmerizing-dose",
+                  "url": "/cards/mesmerizing-dose",
+                  "num_decks": 11838,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "b00ea7bb-705b-4669-bb2a-560bed04b14a",
+                  "name": "Jawbone Duelist",
+                  "sanitized": "jawbone-duelist",
+                  "slug": "jawbone-duelist",
+                  "url": "/cards/jawbone-duelist",
+                  "num_decks": 11746,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "9746e3ab-c0a6-46c1-a418-275b419962e4",
+                  "name": "Argentum Masticore",
+                  "sanitized": "argentum-masticore",
+                  "slug": "argentum-masticore",
+                  "url": "/cards/argentum-masticore",
+                  "num_decks": 11648,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "36bda977-e5d1-4813-a5f5-265023965142",
+                  "name": "Malcator, Purity Overseer",
+                  "sanitized": "malcator-purity-overseer",
+                  "slug": "malcator-purity-overseer",
+                  "url": "/cards/malcator-purity-overseer",
+                  "num_decks": 11567,
+                  "potential_decks": 2139478
+                },
+                {
+                  "id": "b62c740d-260d-4dfa-b6b3-9a1527538f89",
+                  "name": "Swooping Lookout",
+                  "sanitized": "swooping-lookout",
+                  "slug": "swooping-lookout",
+                  "url": "/cards/swooping-lookout",
+                  "num_decks": 11553,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "9f03d6bf-cbba-4ad7-8cec-065a47f03dbe",
+                  "name": "Infested Fleshcutter",
+                  "sanitized": "infested-fleshcutter",
+                  "slug": "infested-fleshcutter",
+                  "url": "/cards/infested-fleshcutter",
+                  "num_decks": 11415,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "0380a4c9-a5d3-465f-8584-e546b54f91e0",
+                  "name": "Hazardous Blast",
+                  "sanitized": "hazardous-blast",
+                  "slug": "hazardous-blast",
+                  "url": "/cards/hazardous-blast",
+                  "num_decks": 11371,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "29d2c689-af37-433a-a012-e8d384702811",
+                  "name": "Dune Mover",
+                  "sanitized": "dune-mover",
+                  "slug": "dune-mover",
+                  "url": "/cards/dune-mover",
+                  "num_decks": 11155,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "6d9f51dd-0393-4b3c-bea5-8f74634ab0e5",
+                  "name": "Thrun, Breaker of Silence",
+                  "sanitized": "thrun-breaker-of-silence",
+                  "slug": "thrun-breaker-of-silence",
+                  "url": "/cards/thrun-breaker-of-silence",
+                  "num_decks": 11141,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "ba9d9d26-0c76-4a09-aa25-b32854e70c0b",
+                  "name": "Bring the Ending",
+                  "sanitized": "bring-the-ending",
+                  "slug": "bring-the-ending",
+                  "url": "/cards/bring-the-ending",
+                  "num_decks": 11105,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "7f04c2e5-9100-439a-9aa4-28d388518e4a",
+                  "name": "Sawblade Scamp",
+                  "sanitized": "sawblade-scamp",
+                  "slug": "sawblade-scamp",
+                  "url": "/cards/sawblade-scamp",
+                  "num_decks": 11045,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "9f013a1a-d4b9-4380-9802-c299ee6c4492",
+                  "name": "Feed the Infection",
+                  "sanitized": "feed-the-infection",
+                  "slug": "feed-the-infection",
+                  "url": "/cards/feed-the-infection",
+                  "num_decks": 10986,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "28f48394-c6aa-4453-954a-68195d9bd6ea",
+                  "name": "Gulping Scraptrap",
+                  "sanitized": "gulping-scraptrap",
+                  "slug": "gulping-scraptrap",
+                  "url": "/cards/gulping-scraptrap",
+                  "num_decks": 10685,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "81ef3cfa-63e6-4450-af65-da7f05d13cf3",
+                  "name": "Basilica Shepherd",
+                  "sanitized": "basilica-shepherd",
+                  "slug": "basilica-shepherd",
+                  "url": "/cards/basilica-shepherd",
+                  "num_decks": 10649,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f7531ed3-235f-4368-98a8-e4e1947c53fb",
+                  "name": "Ria Ivor, Bane of Bladehold",
+                  "sanitized": "ria-ivor-bane-of-bladehold",
+                  "slug": "ria-ivor-bane-of-bladehold",
+                  "url": "/cards/ria-ivor-bane-of-bladehold",
+                  "num_decks": 10250,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "cdedebad-f71e-4434-871e-5bbbd3c07a12",
+                  "name": "Atraxa's Skitterfang",
+                  "sanitized": "atraxas-skitterfang",
+                  "slug": "atraxas-skitterfang",
+                  "url": "/cards/atraxas-skitterfang",
+                  "num_decks": 10248,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0edb2d01-9a94-410c-8ab7-ca1b404ab5f0",
+                  "name": "Tamiyo's Logbook",
+                  "sanitized": "tamiyos-logbook",
+                  "slug": "tamiyos-logbook",
+                  "url": "/cards/tamiyos-logbook",
+                  "num_decks": 10180,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "3db6d202-9c6f-4485-9224-173b23de7054",
+                  "name": "Adaptive Sporesinger",
+                  "sanitized": "adaptive-sporesinger",
+                  "slug": "adaptive-sporesinger",
+                  "url": "/cards/adaptive-sporesinger",
+                  "num_decks": 9820,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "f8855fbf-4f1e-4c44-9653-bbbfc3f2fafd",
+                  "name": "Copper Longlegs",
+                  "sanitized": "copper-longlegs",
+                  "slug": "copper-longlegs",
+                  "url": "/cards/copper-longlegs",
+                  "num_decks": 9742,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "758dbe61-6dc7-4b08-bdd6-7262257955fc",
+                  "name": "Paladin of Predation",
+                  "sanitized": "paladin-of-predation",
+                  "slug": "paladin-of-predation",
+                  "url": "/cards/paladin-of-predation",
+                  "num_decks": 9660,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "f67e7a16-ff30-4fb9-9fcb-6561eec50caf",
+                  "name": "Vindictive Flamestoker",
+                  "sanitized": "vindictive-flamestoker",
+                  "slug": "vindictive-flamestoker",
+                  "url": "/cards/vindictive-flamestoker",
+                  "num_decks": 9632,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "5456b036-231e-4a64-b060-0709f5254664",
+                  "name": "Dragonwing Glider",
+                  "sanitized": "dragonwing-glider",
+                  "slug": "dragonwing-glider",
+                  "url": "/cards/dragonwing-glider",
+                  "num_decks": 9400,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f932ddd3-beb4-4dc8-8c15-e1c9c2276986",
+                  "name": "Distorted Curiosity",
+                  "sanitized": "distorted-curiosity",
+                  "slug": "distorted-curiosity",
+                  "url": "/cards/distorted-curiosity",
+                  "num_decks": 9299,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "f7dc55a8-290f-4666-90ce-aa632e87c5e7",
+                  "name": "Anoint with Affliction",
+                  "sanitized": "anoint-with-affliction",
+                  "slug": "anoint-with-affliction",
+                  "url": "/cards/anoint-with-affliction",
+                  "num_decks": 9035,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "cd37d1b1-70ce-466e-890d-36be82433035",
+                  "name": "Rebel Salvo",
+                  "sanitized": "rebel-salvo",
+                  "slug": "rebel-salvo",
+                  "url": "/cards/rebel-salvo",
+                  "num_decks": 8914,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "157cf43c-f7f2-4362-bfc8-11682e94b747",
+                  "name": "Tyrranax Atrocity",
+                  "sanitized": "tyrranax-atrocity",
+                  "slug": "tyrranax-atrocity",
+                  "url": "/cards/tyrranax-atrocity",
+                  "num_decks": 8871,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "945d283d-4592-485f-808a-6e5a721f3cf7",
+                  "name": "Kemba, Kha Enduring",
+                  "sanitized": "kemba-kha-enduring",
+                  "slug": "kemba-kha-enduring",
+                  "url": "/cards/kemba-kha-enduring",
+                  "num_decks": 8843,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "2b7dadf0-7323-403e-b353-33c121bdb0db",
+                  "name": "Slobad, Iron Goblin",
+                  "sanitized": "slobad-iron-goblin",
+                  "slug": "slobad-iron-goblin",
+                  "url": "/cards/slobad-iron-goblin",
+                  "num_decks": 8538,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "3553dcef-7b99-49d5-b071-06b894696952",
+                  "name": "Cacophony Scamp",
+                  "sanitized": "cacophony-scamp",
+                  "slug": "cacophony-scamp",
+                  "url": "/cards/cacophony-scamp",
+                  "num_decks": 8503,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "c498dbf9-c68c-400c-9349-c3c3fc8efcae",
+                  "name": "Hexgold Hoverwings",
+                  "sanitized": "hexgold-hoverwings",
+                  "slug": "hexgold-hoverwings",
+                  "url": "/cards/hexgold-hoverwings",
+                  "num_decks": 8407,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "134aecf0-dc48-4fb3-8c8b-4e5272077856",
+                  "name": "Flensing Raptor",
+                  "sanitized": "flensing-raptor",
+                  "slug": "flensing-raptor",
+                  "url": "/cards/flensing-raptor",
+                  "num_decks": 8266,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "277aeb73-4c7c-4132-b9f9-55181d57e75d",
+                  "name": "Blade of Shared Souls",
+                  "sanitized": "blade-of-shared-souls",
+                  "slug": "blade-of-shared-souls",
+                  "url": "/cards/blade-of-shared-souls",
+                  "num_decks": 7960,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "4a37aa46-bcf3-48a5-9f74-05e4878ad96f",
+                  "name": "Slaughter Singer",
+                  "sanitized": "slaughter-singer",
+                  "slug": "slaughter-singer",
+                  "url": "/cards/slaughter-singer",
+                  "num_decks": 7847,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "66270dd2-9139-4329-9621-852962836688",
+                  "name": "Dross Skullbomb",
+                  "sanitized": "dross-skullbomb",
+                  "slug": "dross-skullbomb",
+                  "url": "/cards/dross-skullbomb",
+                  "num_decks": 7755,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "56bfdd21-4d46-4ec2-ba25-f16b6993f1a8",
+                  "name": "Myr Custodian",
+                  "sanitized": "myr-custodian",
+                  "slug": "myr-custodian",
+                  "url": "/cards/myr-custodian",
+                  "num_decks": 7669,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "30c22eb9-5056-4c0b-a5d8-41e09161eb40",
+                  "name": "Cephalopod Sentry",
+                  "sanitized": "cephalopod-sentry",
+                  "slug": "cephalopod-sentry",
+                  "url": "/cards/cephalopod-sentry",
+                  "num_decks": 7489,
+                  "potential_decks": 2139478
+                },
+                {
+                  "id": "18af2c85-e58f-4043-99d3-e90121348aca",
+                  "name": "Contagious Vorrac",
+                  "sanitized": "contagious-vorrac",
+                  "slug": "contagious-vorrac",
+                  "url": "/cards/contagious-vorrac",
+                  "num_decks": 7445,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "70d562aa-8b49-40a3-a5c1-3af8afa98edc",
+                  "name": "Serum Sovereign",
+                  "sanitized": "serum-sovereign",
+                  "slug": "serum-sovereign",
+                  "url": "/cards/serum-sovereign",
+                  "num_decks": 7351,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "9747e4b0-fcf9-4f1d-b990-2a3e461adfee",
+                  "name": "Tablet of Compleation",
+                  "sanitized": "tablet-of-compleation",
+                  "slug": "tablet-of-compleation",
+                  "url": "/cards/tablet-of-compleation",
+                  "num_decks": 6858,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "e5290a4c-1f98-4e97-a407-f951e386b8b0",
+                  "name": "Branchblight Stalker",
+                  "sanitized": "branchblight-stalker",
+                  "slug": "branchblight-stalker",
+                  "url": "/cards/branchblight-stalker",
+                  "num_decks": 6784,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "28934cf3-c1e0-49c9-93ce-fd60b1881884",
+                  "name": "Kinzu of the Bleak Coven",
+                  "sanitized": "kinzu-of-the-bleak-coven",
+                  "slug": "kinzu-of-the-bleak-coven",
+                  "url": "/cards/kinzu-of-the-bleak-coven",
+                  "num_decks": 6674,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "d051bfc7-b402-444d-896e-c3a9562cdb0d",
+                  "name": "Indoctrination Attendant",
+                  "sanitized": "indoctrination-attendant",
+                  "slug": "indoctrination-attendant",
+                  "url": "/cards/indoctrination-attendant",
+                  "num_decks": 6668,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "d6785057-0d06-4f91-b45f-c05f7c4e2b19",
+                  "name": "The Monumental Facade",
+                  "sanitized": "the-monumental-facade",
+                  "slug": "the-monumental-facade",
+                  "url": "/cards/the-monumental-facade",
+                  "num_decks": 6491,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "98c2b2af-739f-413c-8c36-da6f78df0acb",
+                  "name": "Surgical Skullbomb",
+                  "sanitized": "surgical-skullbomb",
+                  "slug": "surgical-skullbomb",
+                  "url": "/cards/surgical-skullbomb",
+                  "num_decks": 6345,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "6df77017-c4a7-4b79-a16b-26463bd6a96a",
+                  "name": "Lukka, Bound to Ruin",
+                  "sanitized": "lukka-bound-to-ruin",
+                  "slug": "lukka-bound-to-ruin",
+                  "url": "/cards/lukka-bound-to-ruin",
+                  "num_decks": 6306,
+                  "potential_decks": 2039163
+                },
+                {
+                  "id": "1b5b94b8-0420-40f2-b989-39cb43cff916",
+                  "name": "Venser, Corpse Puppet",
+                  "sanitized": "venser-corpse-puppet",
+                  "slug": "venser-corpse-puppet",
+                  "url": "/cards/venser-corpse-puppet",
+                  "num_decks": 6229,
+                  "potential_decks": 2318297
+                },
+                {
+                  "id": "a6e8d7b9-ff5e-48ae-9e38-d2b6a45b119b",
+                  "name": "Exuberant Fuseling",
+                  "sanitized": "exuberant-fuseling",
+                  "slug": "exuberant-fuseling",
+                  "url": "/cards/exuberant-fuseling",
+                  "num_decks": 5949,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "57551332-e2a4-4e6a-9bd8-e3a9baafcd17",
+                  "name": "Aspirant's Ascent",
+                  "sanitized": "aspirants-ascent",
+                  "slug": "aspirants-ascent",
+                  "url": "/cards/aspirants-ascent",
+                  "num_decks": 5946,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "5e7eef9e-68ae-4743-ad89-64f6fafbe365",
+                  "name": "Plague Nurse",
+                  "sanitized": "plague-nurse",
+                  "slug": "plague-nurse",
+                  "url": "/cards/plague-nurse",
+                  "num_decks": 5877,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "56444440-a9e6-4583-a289-9f0571a98093",
+                  "name": "Duelist of Deep Faith",
+                  "sanitized": "duelist-of-deep-faith",
+                  "slug": "duelist-of-deep-faith",
+                  "url": "/cards/duelist-of-deep-faith",
+                  "num_decks": 5803,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "ab892e7b-6797-4ede-ab5d-d9d0fa488c80",
+                  "name": "Monument to Perfection",
+                  "sanitized": "monument-to-perfection",
+                  "slug": "monument-to-perfection",
+                  "url": "/cards/monument-to-perfection",
+                  "num_decks": 5742,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "de1d02d1-91dc-47d6-bdbe-87602428abfb",
+                  "name": "Barbed Batterfist",
+                  "sanitized": "barbed-batterfist",
+                  "slug": "barbed-batterfist",
+                  "url": "/cards/barbed-batterfist",
+                  "num_decks": 5692,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "e0328d43-ae9b-462a-a1e5-8ed408eea1a7",
+                  "name": "Chittering Skitterling",
+                  "sanitized": "chittering-skitterling",
+                  "slug": "chittering-skitterling",
+                  "url": "/cards/chittering-skitterling",
+                  "num_decks": 5510,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "8c6b818f-6912-4ea1-a35a-c8cd7ee9aead",
+                  "name": "Sheoldred's Headcleaver",
+                  "sanitized": "sheoldreds-headcleaver",
+                  "slug": "sheoldreds-headcleaver",
+                  "url": "/cards/sheoldreds-headcleaver",
+                  "num_decks": 5506,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "95a7e5ff-ba81-4b45-933e-0ac747525ab8",
+                  "name": "Malcator's Watcher",
+                  "sanitized": "malcators-watcher",
+                  "slug": "malcators-watcher",
+                  "url": "/cards/malcators-watcher",
+                  "num_decks": 5491,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "bbc4b5ca-557e-4465-9725-9e7a15590258",
+                  "name": "Resistance Reunited",
+                  "sanitized": "resistance-reunited",
+                  "slug": "resistance-reunited",
+                  "url": "/cards/resistance-reunited",
+                  "num_decks": 5298,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "360ca37b-5bbd-4923-a493-7674786a36af",
+                  "name": "Minor Misstep",
+                  "sanitized": "minor-misstep",
+                  "slug": "minor-misstep",
+                  "url": "/cards/minor-misstep",
+                  "num_decks": 5276,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "23afca1a-62a8-497f-994f-ceb479d020ba",
+                  "name": "Capricious Hellraiser",
+                  "sanitized": "capricious-hellraiser",
+                  "slug": "capricious-hellraiser",
+                  "url": "/cards/capricious-hellraiser",
+                  "num_decks": 5269,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "8f0b3308-9c0b-4461-9094-38deec20e1bc",
+                  "name": "Vanish into Eternity",
+                  "sanitized": "vanish-into-eternity",
+                  "slug": "vanish-into-eternity",
+                  "url": "/cards/vanish-into-eternity",
+                  "num_decks": 5175,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "8e2f0ae2-db68-4338-93f9-9d9268cec41e",
+                  "name": "Basilica Skullbomb",
+                  "sanitized": "basilica-skullbomb",
+                  "slug": "basilica-skullbomb",
+                  "url": "/cards/basilica-skullbomb",
+                  "num_decks": 5086,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "0e1141ca-78c0-46e5-99f8-28069d69f23a",
+                  "name": "Goliath Hatchery",
+                  "sanitized": "goliath-hatchery",
+                  "slug": "goliath-hatchery",
+                  "url": "/cards/goliath-hatchery",
+                  "num_decks": 4952,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "72af72d2-5995-4cad-82f1-e2d0c465d6f1",
+                  "name": "Necrosquito",
+                  "sanitized": "necrosquito",
+                  "slug": "necrosquito",
+                  "url": "/cards/necrosquito",
+                  "num_decks": 4768,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "63517062-77da-4b60-aa24-f91553a81bed",
+                  "name": "Gitaxian Anatomist",
+                  "sanitized": "gitaxian-anatomist",
+                  "slug": "gitaxian-anatomist",
+                  "url": "/cards/gitaxian-anatomist",
+                  "num_decks": 4706,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "a99fe9a8-d9e7-4286-81a1-adfb753e4741",
+                  "name": "Nimraiser Paladin",
+                  "sanitized": "nimraiser-paladin",
+                  "slug": "nimraiser-paladin",
+                  "url": "/cards/nimraiser-paladin",
+                  "num_decks": 4574,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "cdbbcbe1-5317-455e-8d71-a4e2ad0addfc",
+                  "name": "Stinging Hivemaster",
+                  "sanitized": "stinging-hivemaster",
+                  "slug": "stinging-hivemaster",
+                  "url": "/cards/stinging-hivemaster",
+                  "num_decks": 4354,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "1ec8f984-5ed4-4b34-8b2a-a113cbba001d",
+                  "name": "Ribskiff",
+                  "sanitized": "ribskiff",
+                  "slug": "ribskiff",
+                  "url": "/cards/ribskiff",
+                  "num_decks": 4116,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "6b71fd8f-e688-4210-bc5b-a3f19b5b3497",
+                  "name": "Rustvine Cultivator",
+                  "sanitized": "rustvine-cultivator",
+                  "slug": "rustvine-cultivator",
+                  "url": "/cards/rustvine-cultivator",
+                  "num_decks": 4040,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "6e0958a1-1bac-48be-888d-f7573f409a9b",
+                  "name": "The Filigree Sylex",
+                  "sanitized": "the-filigree-sylex",
+                  "slug": "the-filigree-sylex",
+                  "url": "/cards/the-filigree-sylex",
+                  "num_decks": 4002,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "3b92f866-2522-4f2a-a5ca-7d01ad79b927",
+                  "name": "Awaken the Sleeper",
+                  "sanitized": "awaken-the-sleeper",
+                  "slug": "awaken-the-sleeper",
+                  "url": "/cards/awaken-the-sleeper",
+                  "num_decks": 3869,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "85ad30a1-3ecc-42ca-afe8-85df5bad9196",
+                  "name": "Viral Spawning",
+                  "sanitized": "viral-spawning",
+                  "slug": "viral-spawning",
+                  "url": "/cards/viral-spawning",
+                  "num_decks": 3785,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "578e35b9-7252-4767-a1f3-aecd71256515",
+                  "name": "Nahiri, the Unforgiving",
+                  "sanitized": "nahiri-the-unforgiving",
+                  "slug": "nahiri-the-unforgiving",
+                  "url": "/cards/nahiri-the-unforgiving",
+                  "num_decks": 3777,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "3006ea5a-5391-41eb-b0c8-092741dca2eb",
+                  "name": "Mirran Bardiche",
+                  "sanitized": "mirran-bardiche",
+                  "slug": "mirran-bardiche",
+                  "url": "/cards/mirran-bardiche",
+                  "num_decks": 3665,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "544a707d-4090-4a74-91aa-60fbd8a4ae96",
+                  "name": "Mandible Justiciar",
+                  "sanitized": "mandible-justiciar",
+                  "slug": "mandible-justiciar",
+                  "url": "/cards/mandible-justiciar",
+                  "num_decks": 3616,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "13366c60-1200-4ad2-bbf4-77596121fcd2",
+                  "name": "Evolving Adaptive",
+                  "sanitized": "evolving-adaptive",
+                  "slug": "evolving-adaptive",
+                  "url": "/cards/evolving-adaptive",
+                  "num_decks": 3603,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "cb530f9d-cf35-48a7-8711-f74b3d9a35a7",
+                  "name": "Furnace Skullbomb",
+                  "sanitized": "furnace-skullbomb",
+                  "slug": "furnace-skullbomb",
+                  "url": "/cards/furnace-skullbomb",
+                  "num_decks": 3538,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "5668699d-8df8-426b-a04a-99cfe55e570b",
+                  "name": "Chimney Rabble",
+                  "sanitized": "chimney-rabble",
+                  "slug": "chimney-rabble",
+                  "url": "/cards/chimney-rabble",
+                  "num_decks": 3488,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "d76fe2f2-ce2c-49e4-9f00-89c82f2fae8d",
+                  "name": "Mirran Safehouse",
+                  "sanitized": "mirran-safehouse",
+                  "slug": "mirran-safehouse",
+                  "url": "/cards/mirran-safehouse",
+                  "num_decks": 3444,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "f442442d-2e5d-4913-82d8-bab2f31541f8",
+                  "name": "Trawler Drake",
+                  "sanitized": "trawler-drake",
+                  "slug": "trawler-drake",
+                  "url": "/cards/trawler-drake",
+                  "num_decks": 3417,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "1073aee2-aea6-473d-97c6-248778d79d80",
+                  "name": "Maze Skullbomb",
+                  "sanitized": "maze-skullbomb",
+                  "slug": "maze-skullbomb",
+                  "url": "/cards/maze-skullbomb",
+                  "num_decks": 3382,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "f05078dd-b928-4b3f-9636-f299ebac180b",
+                  "name": "Vulshok Splitter",
+                  "sanitized": "vulshok-splitter",
+                  "slug": "vulshok-splitter",
+                  "url": "/cards/vulshok-splitter",
+                  "num_decks": 3380,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "b83f4e41-a5f5-4929-9816-06dc1c228474",
+                  "name": "Bonepicker Skirge",
+                  "sanitized": "bonepicker-skirge",
+                  "slug": "bonepicker-skirge",
+                  "url": "/cards/bonepicker-skirge",
+                  "num_decks": 3312,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "3a419ba1-7bd3-48e3-8f88-d9f833b25d6d",
+                  "name": "Zealot's Conviction",
+                  "sanitized": "zealots-conviction",
+                  "slug": "zealots-conviction",
+                  "url": "/cards/zealots-conviction",
+                  "num_decks": 3256,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "d7c25806-1da6-4789-a17e-d2440184ec40",
+                  "name": "Rhuk, Hexgold Nabber",
+                  "sanitized": "rhuk-hexgold-nabber",
+                  "slug": "rhuk-hexgold-nabber",
+                  "url": "/cards/rhuk-hexgold-nabber",
+                  "num_decks": 3245,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "2bb29a69-3e42-4268-8026-f01072d7b56c",
+                  "name": "Compleat Devotion",
+                  "sanitized": "compleat-devotion",
+                  "slug": "compleat-devotion",
+                  "url": "/cards/compleat-devotion",
+                  "num_decks": 3205,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e1329ad9-5989-4920-b17b-943b9b4a0cd9",
+                  "name": "Melira, the Living Cure",
+                  "sanitized": "melira-the-living-cure",
+                  "slug": "melira-the-living-cure",
+                  "url": "/cards/melira-the-living-cure",
+                  "num_decks": 3162,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "c1171899-07d8-4e60-a79b-f162f59dc3ce",
+                  "name": "Migloz, Maze Crusher",
+                  "sanitized": "migloz-maze-crusher",
+                  "slug": "migloz-maze-crusher",
+                  "url": "/cards/migloz-maze-crusher",
+                  "num_decks": 3013,
+                  "potential_decks": 2039163
+                },
+                {
+                  "id": "ebad4fcc-4f78-48dc-b236-c78c22edc1e9",
+                  "name": "Sinew Dancer",
+                  "sanitized": "sinew-dancer",
+                  "slug": "sinew-dancer",
+                  "url": "/cards/sinew-dancer",
+                  "num_decks": 2979,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f0d392b2-1dac-432d-930c-66b238f7512b",
+                  "name": "Meldweb Curator",
+                  "sanitized": "meldweb-curator",
+                  "slug": "meldweb-curator",
+                  "url": "/cards/meldweb-curator",
+                  "num_decks": 2703,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "1f9d8d87-e32f-4ad9-8d72-d1b88cd14510",
+                  "name": "Veil of Assimilation",
+                  "sanitized": "veil-of-assimilation",
+                  "slug": "veil-of-assimilation",
+                  "url": "/cards/veil-of-assimilation",
+                  "num_decks": 2694,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "8a973487-5def-4771-bb77-5748cbd2f469",
+                  "name": "Apostle of Invasion",
+                  "sanitized": "apostle-of-invasion",
+                  "slug": "apostle-of-invasion",
+                  "url": "/cards/apostle-of-invasion",
+                  "num_decks": 2654,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e3f571b5-ce50-4856-a151-fe6610d27bca",
+                  "name": "Cruel Grimnarch",
+                  "sanitized": "cruel-grimnarch",
+                  "slug": "cruel-grimnarch",
+                  "url": "/cards/cruel-grimnarch",
+                  "num_decks": 2613,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "7177431e-5cc4-4ecd-8848-f51903289072",
+                  "name": "Oxidda Finisher",
+                  "sanitized": "oxidda-finisher",
+                  "slug": "oxidda-finisher",
+                  "url": "/cards/oxidda-finisher",
+                  "num_decks": 2607,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "2c83600d-ea4d-4219-8dbb-34c4215a2005",
+                  "name": "Free from Flesh",
+                  "sanitized": "free-from-flesh",
+                  "slug": "free-from-flesh",
+                  "url": "/cards/free-from-flesh",
+                  "num_decks": 2565,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f4057210-ef07-4496-94c8-95c3b807c23c",
+                  "name": "Goldwarden's Helm",
+                  "sanitized": "goldwardens-helm",
+                  "slug": "goldwardens-helm",
+                  "url": "/cards/goldwardens-helm",
+                  "num_decks": 2553,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "472a635a-a581-4c00-89d6-464f30887944",
+                  "name": "Plated Onslaught",
+                  "sanitized": "plated-onslaught",
+                  "slug": "plated-onslaught",
+                  "url": "/cards/plated-onslaught",
+                  "num_decks": 2487,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "123f0c76-1fde-439e-a76d-eccf96f8d941",
+                  "name": "Ruthless Predation",
+                  "sanitized": "ruthless-predation",
+                  "slug": "ruthless-predation",
+                  "url": "/cards/ruthless-predation",
+                  "num_decks": 2451,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "0409bacf-b728-473d-bf9b-41fdf364e783",
+                  "name": "Porcelain Zealot",
+                  "sanitized": "porcelain-zealot",
+                  "slug": "porcelain-zealot",
+                  "url": "/cards/porcelain-zealot",
+                  "num_decks": 2447,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "d7898399-3c52-402c-9cd7-baad2cb7f00e",
+                  "name": "Skyscythe Engulfer",
+                  "sanitized": "skyscythe-engulfer",
+                  "slug": "skyscythe-engulfer",
+                  "url": "/cards/skyscythe-engulfer",
+                  "num_decks": 2409,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "c22aaaec-bad5-43e9-8e92-9c4bde95fcfd",
+                  "name": "Glistener Seer",
+                  "sanitized": "glistener-seer",
+                  "slug": "glistener-seer",
+                  "url": "/cards/glistener-seer",
+                  "num_decks": 2321,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "b3cf4c4f-bda6-454c-991d-429c0dca0e85",
+                  "name": "Incisor Glider",
+                  "sanitized": "incisor-glider",
+                  "slug": "incisor-glider",
+                  "url": "/cards/incisor-glider",
+                  "num_decks": 2160,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e555abb1-ffd4-4143-9be8-ec8a758f5c2a",
+                  "name": "Ichorplate Golem",
+                  "sanitized": "ichorplate-golem",
+                  "slug": "ichorplate-golem",
+                  "url": "/cards/ichorplate-golem",
+                  "num_decks": 2159,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0c117239-8e40-4e7e-ab1b-82f2ddf55cf4",
+                  "name": "Churning Reservoir",
+                  "sanitized": "churning-reservoir",
+                  "slug": "churning-reservoir",
+                  "url": "/cards/churning-reservoir",
+                  "num_decks": 2155,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "a94378a2-cbde-4adf-b889-43e90fc6ba28",
+                  "name": "Chrome Prowler",
+                  "sanitized": "chrome-prowler",
+                  "slug": "chrome-prowler",
+                  "url": "/cards/chrome-prowler",
+                  "num_decks": 2127,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "c66988ca-29d5-45ea-8d68-c8e0e4c3ffb1",
+                  "name": "Atmosphere Surgeon",
+                  "sanitized": "atmosphere-surgeon",
+                  "slug": "atmosphere-surgeon",
+                  "url": "/cards/atmosphere-surgeon",
+                  "num_decks": 2057,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "a6b36e23-a414-400c-a3a5-e23883e866d3",
+                  "name": "Incubation Sac",
+                  "sanitized": "incubation-sac",
+                  "slug": "incubation-sac",
+                  "url": "/cards/incubation-sac",
+                  "num_decks": 1922,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "a6147bdc-4e02-48be-9ab9-c212f70d9194",
+                  "name": "Shrapnel Slinger",
+                  "sanitized": "shrapnel-slinger",
+                  "slug": "shrapnel-slinger",
+                  "url": "/cards/shrapnel-slinger",
+                  "num_decks": 1848,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "45db6b46-c4b4-4684-8a49-53a64ffc82f2",
+                  "name": "Charforger",
+                  "sanitized": "charforger",
+                  "slug": "charforger",
+                  "url": "/cards/charforger",
+                  "num_decks": 1802,
+                  "potential_decks": 2178227
+                },
+                {
+                  "id": "c9b3b785-396e-4240-bfa3-58ab53497686",
+                  "name": "Axiom Engraver",
+                  "sanitized": "axiom-engraver",
+                  "slug": "axiom-engraver",
+                  "url": "/cards/axiom-engraver",
+                  "num_decks": 1764,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "30225e40-4bde-4e2e-b0f0-48ed16aebafd",
+                  "name": "Unctus's Retrofitter",
+                  "sanitized": "unctuss-retrofitter",
+                  "slug": "unctuss-retrofitter",
+                  "url": "/cards/unctuss-retrofitter",
+                  "num_decks": 1760,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "bc79106b-9aa2-4add-b9ca-e3c7aafd9821",
+                  "name": "Maze's Mantle",
+                  "sanitized": "mazes-mantle",
+                  "slug": "mazes-mantle",
+                  "url": "/cards/mazes-mantle",
+                  "num_decks": 1665,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "c26e18be-81a1-4645-866a-fae5c2fdf7c9",
+                  "name": "Geth, Thane of Contracts",
+                  "sanitized": "geth-thane-of-contracts",
+                  "slug": "geth-thane-of-contracts",
+                  "url": "/cards/geth-thane-of-contracts",
+                  "num_decks": 1656,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "0bd8d2b8-4caf-4349-9538-0dfbebf0ce1b",
+                  "name": "Bladed Ambassador",
+                  "sanitized": "bladed-ambassador",
+                  "slug": "bladed-ambassador",
+                  "url": "/cards/bladed-ambassador",
+                  "num_decks": 1629,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "65e5fc08-7a04-4bba-81ba-990889cae96a",
+                  "name": "Furnace Punisher",
+                  "sanitized": "furnace-punisher",
+                  "slug": "furnace-punisher",
+                  "url": "/cards/furnace-punisher",
+                  "num_decks": 1628,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "71c1a1d0-5616-42f8-a59c-42c1ccd48d26",
+                  "name": "Sylvok Battle-Chair",
+                  "sanitized": "sylvok-battle-chair",
+                  "slug": "sylvok-battle-chair",
+                  "url": "/cards/sylvok-battle-chair",
+                  "num_decks": 1540,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "2e6af42f-35ec-432f-9879-2a0fb938a9f6",
+                  "name": "Magmatic Sprinter",
+                  "sanitized": "magmatic-sprinter",
+                  "slug": "magmatic-sprinter",
+                  "url": "/cards/magmatic-sprinter",
+                  "num_decks": 1536,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "dd4bcb42-f5cf-410d-8f20-1006b0f92abe",
+                  "name": "Evolved Spinoderm",
+                  "sanitized": "evolved-spinoderm",
+                  "slug": "evolved-spinoderm",
+                  "url": "/cards/evolved-spinoderm",
+                  "num_decks": 1525,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "626c46a3-72b8-4e04-adf2-c9c7aaf94f04",
+                  "name": "Vivisection Evangelist",
+                  "sanitized": "vivisection-evangelist",
+                  "slug": "vivisection-evangelist",
+                  "url": "/cards/vivisection-evangelist",
+                  "num_decks": 1517,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "bad0e96a-b4cc-4439-aab9-731a1036145d",
+                  "name": "Quicksilver Fisher",
+                  "sanitized": "quicksilver-fisher",
+                  "slug": "quicksilver-fisher",
+                  "url": "/cards/quicksilver-fisher",
+                  "num_decks": 1500,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "b3ef034f-37e5-4baa-a7a9-5fd0de792535",
+                  "name": "Urabrask's Anointer",
+                  "sanitized": "urabrasks-anointer",
+                  "slug": "urabrasks-anointer",
+                  "url": "/cards/urabrasks-anointer",
+                  "num_decks": 1487,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "a5424859-628a-4c19-acd0-0c63c21c8338",
+                  "name": "Testament Bearer",
+                  "sanitized": "testament-bearer",
+                  "slug": "testament-bearer",
+                  "url": "/cards/testament-bearer",
+                  "num_decks": 1416,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "272c9888-ef13-4d47-a4bc-f5239b357a1b",
+                  "name": "Font of Progress",
+                  "sanitized": "font-of-progress",
+                  "slug": "font-of-progress",
+                  "url": "/cards/font-of-progress",
+                  "num_decks": 1382,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "611497d2-83df-4c69-bbeb-6a807c686bc4",
+                  "name": "Escaped Experiment",
+                  "sanitized": "escaped-experiment",
+                  "slug": "escaped-experiment",
+                  "url": "/cards/escaped-experiment",
+                  "num_decks": 1368,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "98395039-1353-4fa8-b51d-c4e1cadf9263",
+                  "name": "Nahiri's Sacrifice",
+                  "sanitized": "nahiris-sacrifice",
+                  "slug": "nahiris-sacrifice",
+                  "url": "/cards/nahiris-sacrifice",
+                  "num_decks": 1352,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "7f516ee6-8f7b-40b2-82e5-9c4ea3e0a355",
+                  "name": "Ichor Synthesizer",
+                  "sanitized": "ichor-synthesizer",
+                  "slug": "ichor-synthesizer",
+                  "url": "/cards/ichor-synthesizer",
+                  "num_decks": 1336,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "c4c2c914-e9a7-450b-88d9-8885fe0f6643",
+                  "name": "Forgehammer Centurion",
+                  "sanitized": "forgehammer-centurion",
+                  "slug": "forgehammer-centurion",
+                  "url": "/cards/forgehammer-centurion",
+                  "num_decks": 1316,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "96ae13df-670e-49a0-99b0-baf908ac9eb4",
+                  "name": "Leonin Lightbringer",
+                  "sanitized": "leonin-lightbringer",
+                  "slug": "leonin-lightbringer",
+                  "url": "/cards/leonin-lightbringer",
+                  "num_decks": 1313,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "daa20112-2955-439d-8802-3a228ba0832e",
+                  "name": "Tamiyo's Immobilizer",
+                  "sanitized": "tamiyos-immobilizer",
+                  "slug": "tamiyos-immobilizer",
+                  "url": "/cards/tamiyos-immobilizer",
+                  "num_decks": 1278,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "ce7e1e9b-ad7f-4f4c-bdb5-2ccb6f147037",
+                  "name": "Ravenous Necrotitan",
+                  "sanitized": "ravenous-necrotitan",
+                  "slug": "ravenous-necrotitan",
+                  "url": "/cards/ravenous-necrotitan",
+                  "num_decks": 1212,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "aa625ab0-1e79-4497-a5da-98fe1abfd024",
+                  "name": "Furnace Strider",
+                  "sanitized": "furnace-strider",
+                  "slug": "furnace-strider",
+                  "url": "/cards/furnace-strider",
+                  "num_decks": 1210,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f7155c42-a824-4bbe-9f7a-fa01e7625fd6",
+                  "name": "Kuldotha Cackler",
+                  "sanitized": "kuldotha-cackler",
+                  "slug": "kuldotha-cackler",
+                  "url": "/cards/kuldotha-cackler",
+                  "num_decks": 1163,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "b3890961-d636-4ccc-9c42-2088a8531c9b",
+                  "name": "Cutthroat Centurion",
+                  "sanitized": "cutthroat-centurion",
+                  "slug": "cutthroat-centurion",
+                  "url": "/cards/cutthroat-centurion",
+                  "num_decks": 1162,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "f7427def-c4b2-475a-8dc9-7e89409d9abb",
+                  "name": "Lattice-Blade Mantis",
+                  "sanitized": "lattice-blade-mantis",
+                  "slug": "lattice-blade-mantis",
+                  "url": "/cards/lattice-blade-mantis",
+                  "num_decks": 1156,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "d2e3291b-de5c-4a10-9915-2cd2d84a815c",
+                  "name": "Molten Rebuke",
+                  "sanitized": "molten-rebuke",
+                  "slug": "molten-rebuke",
+                  "url": "/cards/molten-rebuke",
+                  "num_decks": 1139,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "a895f63f-3c59-4249-9346-55ef489944fc",
+                  "name": "Watchful Blisterzoa",
+                  "sanitized": "watchful-blisterzoa",
+                  "slug": "watchful-blisterzoa",
+                  "url": "/cards/watchful-blisterzoa",
+                  "num_decks": 1079,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "31147651-9a5e-4329-923b-e464f67135e9",
+                  "name": "Serum-Core Chimera",
+                  "sanitized": "serum-core-chimera",
+                  "slug": "serum-core-chimera",
+                  "url": "/cards/serum-core-chimera",
+                  "num_decks": 1055,
+                  "potential_decks": 2214134
+                },
+                {
+                  "id": "7cc4246b-ff59-44b2-acff-c0bb6e4cd6ac",
+                  "name": "Eye of Malcator",
+                  "sanitized": "eye-of-malcator",
+                  "slug": "eye-of-malcator",
+                  "url": "/cards/eye-of-malcator",
+                  "num_decks": 1009,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "419fab07-f921-4eff-91e2-1974ae121077",
+                  "name": "Predation Steward",
+                  "sanitized": "predation-steward",
+                  "slug": "predation-steward",
+                  "url": "/cards/predation-steward",
+                  "num_decks": 954,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "eee24300-fff8-4405-9629-9f62b4a839ef",
+                  "name": "Cinderslash Ravager",
+                  "sanitized": "cinderslash-ravager",
+                  "slug": "cinderslash-ravager",
+                  "url": "/cards/cinderslash-ravager",
+                  "num_decks": 929,
+                  "potential_decks": 2039163
+                },
+                {
+                  "id": "8c938a0f-531c-4293-a89c-c7440d5acc5d",
+                  "name": "Orthodoxy Enforcer",
+                  "sanitized": "orthodoxy-enforcer",
+                  "slug": "orthodoxy-enforcer",
+                  "url": "/cards/orthodoxy-enforcer",
+                  "num_decks": 925,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "78493579-1fad-4664-96d7-195bf59ceef2",
+                  "name": "Oil-Gorger Troll",
+                  "sanitized": "oil-gorger-troll",
+                  "slug": "oil-gorger-troll",
+                  "url": "/cards/oil-gorger-troll",
+                  "num_decks": 837,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "6249aabe-8f21-4257-9e04-ceffd44d42a5",
+                  "name": "Resistance Skywarden",
+                  "sanitized": "resistance-skywarden",
+                  "slug": "resistance-skywarden",
+                  "url": "/cards/resistance-skywarden",
+                  "num_decks": 796,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "0b2a32c9-f0ae-4ae4-a5c5-72bea05018fb",
+                  "name": "Fleshless Gladiator",
+                  "sanitized": "fleshless-gladiator",
+                  "slug": "fleshless-gladiator",
+                  "url": "/cards/fleshless-gladiator",
+                  "num_decks": 770,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "4f5e95f8-c04d-405f-bba4-e83a8f6bf463",
+                  "name": "Gitaxian Raptor",
+                  "sanitized": "gitaxian-raptor",
+                  "slug": "gitaxian-raptor",
+                  "url": "/cards/gitaxian-raptor",
+                  "num_decks": 746,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "0ec44465-68d4-4dca-a313-7f2ab0ce2e63",
+                  "name": "Hexgold Slash",
+                  "sanitized": "hexgold-slash",
+                  "slug": "hexgold-slash",
+                  "url": "/cards/hexgold-slash",
+                  "num_decks": 730,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "c5efd9b5-05e5-440f-b28c-658e461cf644",
+                  "name": "Meldweb Strider",
+                  "sanitized": "meldweb-strider",
+                  "slug": "meldweb-strider",
+                  "url": "/cards/meldweb-strider",
+                  "num_decks": 723,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "43c9005c-0574-4b75-8dbf-0a6641c3ae33",
+                  "name": "Ambulatory Edifice",
+                  "sanitized": "ambulatory-edifice",
+                  "slug": "ambulatory-edifice",
+                  "url": "/cards/ambulatory-edifice",
+                  "num_decks": 502,
+                  "potential_decks": 4768424
+                }
+              ]
+            },
+            {
+              "header": "Cards (ONC)",
+              "tag": "cards(onc)",
+              "cardviews": [
+                {
+                  "id": "41d45a8a-ea1d-4fbc-86d2-5d6340f3b639",
+                  "name": "Clever Concealment",
+                  "sanitized": "clever-concealment",
+                  "slug": "clever-concealment",
+                  "url": "/cards/clever-concealment",
+                  "num_decks": 205450,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "b825db05-7e95-400b-944b-526cfa6addc0",
+                  "name": "Glistening Sphere",
+                  "sanitized": "glistening-sphere",
+                  "slug": "glistening-sphere",
+                  "url": "/cards/glistening-sphere",
+                  "num_decks": 54884,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "80c72839-0fa6-4b5f-83b7-6553ebf09bef",
+                  "name": "Otharri, Suns' Glory",
+                  "sanitized": "otharri-suns-glory",
+                  "slug": "otharri-suns-glory",
+                  "url": "/cards/otharri-suns-glory",
+                  "num_decks": 49305,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "d77b0ae2-e26a-4536-8f19-ed15328c039c",
+                  "name": "Skyhunter Strike Force",
+                  "sanitized": "skyhunter-strike-force",
+                  "slug": "skyhunter-strike-force",
+                  "url": "/cards/skyhunter-strike-force",
+                  "num_decks": 48928,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "67083aca-b077-4b12-8218-876e22476f85",
+                  "name": "Staff of the Storyteller",
+                  "sanitized": "staff-of-the-storyteller",
+                  "slug": "staff-of-the-storyteller",
+                  "url": "/cards/staff-of-the-storyteller",
+                  "num_decks": 48119,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "1da10c9f-4c9f-4eee-8480-665c453215d4",
+                  "name": "Norn's Choirmaster",
+                  "sanitized": "norns-choirmaster",
+                  "slug": "norns-choirmaster",
+                  "url": "/cards/norns-choirmaster",
+                  "num_decks": 46608,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f75e6145-79a4-4400-8e0a-c334e4a780fb",
+                  "name": "Hexplate Wallbreaker",
+                  "sanitized": "hexplate-wallbreaker",
+                  "slug": "hexplate-wallbreaker",
+                  "url": "/cards/hexplate-wallbreaker",
+                  "num_decks": 44119,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "2b5df03d-2463-468b-b444-d946eeb1c96d",
+                  "name": "Neyali, Suns' Vanguard",
+                  "sanitized": "neyali-suns-vanguard",
+                  "slug": "neyali-suns-vanguard",
+                  "url": "/cards/neyali-suns-vanguard",
+                  "num_decks": 44021,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "812498c8-974c-460c-b782-506f5f735346",
+                  "name": "Phyresis Outbreak",
+                  "sanitized": "phyresis-outbreak",
+                  "slug": "phyresis-outbreak",
+                  "url": "/cards/phyresis-outbreak",
+                  "num_decks": 41914,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "ca968493-8348-4b15-ab36-bcca9dbcc28a",
+                  "name": "Lux Artillery",
+                  "sanitized": "lux-artillery",
+                  "slug": "lux-artillery",
+                  "url": "/cards/lux-artillery",
+                  "num_decks": 40600,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0ef2f776-ff35-464b-bfcf-075c9ae4baa7",
+                  "name": "Contaminant Grafter",
+                  "sanitized": "contaminant-grafter",
+                  "slug": "contaminant-grafter",
+                  "url": "/cards/contaminant-grafter",
+                  "num_decks": 39172,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "76f28aa2-1c18-4d58-a3f9-6cd5b49280d8",
+                  "name": "Norn's Decree",
+                  "sanitized": "norns-decree",
+                  "slug": "norns-decree",
+                  "url": "/cards/norns-decree",
+                  "num_decks": 37674,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "c9262000-e6f3-4da1-ad1c-038f65d3bef6",
+                  "name": "Glimmer Lens",
+                  "sanitized": "glimmer-lens",
+                  "slug": "glimmer-lens",
+                  "url": "/cards/glimmer-lens",
+                  "num_decks": 27363,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f5eb9570-6203-4a03-9a3e-e5c679df5903",
+                  "name": "Roar of Resistance",
+                  "sanitized": "roar-of-resistance",
+                  "slug": "roar-of-resistance",
+                  "url": "/cards/roar-of-resistance",
+                  "num_decks": 25442,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "ab866ec4-dcb4-47ef-8de1-a369986609c0",
+                  "name": "Ixhel, Scion of Atraxa",
+                  "sanitized": "ixhel-scion-of-atraxa",
+                  "slug": "ixhel-scion-of-atraxa",
+                  "url": "/cards/ixhel-scion-of-atraxa",
+                  "num_decks": 18667,
+                  "potential_decks": 954638
+                },
+                {
+                  "id": "fb1d33b2-9082-4043-8e52-a5c2f3a174ba",
+                  "name": "Vishgraz, the Doomhive",
+                  "sanitized": "vishgraz-the-doomhive",
+                  "slug": "vishgraz-the-doomhive",
+                  "url": "/cards/vishgraz-the-doomhive",
+                  "num_decks": 16017,
+                  "potential_decks": 954638
+                },
+                {
+                  "id": "2da97319-de80-4d71-82fc-715109cf8e2c",
+                  "name": "Monumental Corruption",
+                  "sanitized": "monumental-corruption",
+                  "slug": "monumental-corruption",
+                  "url": "/cards/monumental-corruption",
+                  "num_decks": 14736,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "923eb713-c955-4e12-8a8f-df3b4b361487",
+                  "name": "Chiss-Goria, Forge Tyrant",
+                  "sanitized": "chiss-goria-forge-tyrant",
+                  "slug": "chiss-goria-forge-tyrant",
+                  "url": "/cards/chiss-goria-forge-tyrant",
+                  "num_decks": 13740,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "9cdab166-c0d2-45c4-8326-f4670cd7efd4",
+                  "name": "Geth's Summons",
+                  "sanitized": "geths-summons",
+                  "slug": "geths-summons",
+                  "url": "/cards/geths-summons",
+                  "num_decks": 13440,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "81836d7f-ba8d-4c52-8b1f-c86b422e23b5",
+                  "name": "Glissa's Retriever",
+                  "sanitized": "glissas-retriever",
+                  "slug": "glissas-retriever",
+                  "url": "/cards/glissas-retriever",
+                  "num_decks": 12899,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "67cead78-26fa-4cae-ba0e-925e28c26d53",
+                  "name": "Mirage Mockery",
+                  "sanitized": "mirage-mockery",
+                  "slug": "mirage-mockery",
+                  "url": "/cards/mirage-mockery",
+                  "num_decks": 12743,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "5e50c148-9f30-4131-8ec1-85e9ba8cafbb",
+                  "name": "Kemba's Banner",
+                  "sanitized": "kembas-banner",
+                  "slug": "kembas-banner",
+                  "url": "/cards/kembas-banner",
+                  "num_decks": 11606,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "0cb7f413-f9b9-4b1c-898a-c49c571613f0",
+                  "name": "Goldwardens' Gambit",
+                  "sanitized": "goldwardens-gambit",
+                  "slug": "goldwardens-gambit",
+                  "url": "/cards/goldwardens-gambit",
+                  "num_decks": 10526,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "67e766ee-b5e9-469b-81ad-65b5970723fb",
+                  "name": "Tangleweave Armor",
+                  "sanitized": "tangleweave-armor",
+                  "slug": "tangleweave-armor",
+                  "url": "/cards/tangleweave-armor",
+                  "num_decks": 8247,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "94f0a15e-9437-4aa9-86c5-482008124617",
+                  "name": "Wurmquake",
+                  "sanitized": "wurmquake",
+                  "slug": "wurmquake",
+                  "url": "/cards/wurmquake",
+                  "num_decks": 6334,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "b1c40dd7-6839-49ae-9901-443fd5748877",
+                  "name": "Vulshok Factory",
+                  "sanitized": "vulshok-factory",
+                  "slug": "vulshok-factory",
+                  "url": "/cards/vulshok-factory",
+                  "num_decks": 4564,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "e06d72d0-909d-4e38-85e6-52c658836c18",
+                  "name": "Synthesis Pod",
+                  "sanitized": "synthesis-pod",
+                  "slug": "synthesis-pod",
+                  "url": "/cards/synthesis-pod",
+                  "num_decks": 4545,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "7aa01ab4-26b0-49dc-8514-b3850d355a21",
+                  "name": "Urtet, Remnant of Memnarch",
+                  "sanitized": "urtet-remnant-of-memnarch",
+                  "slug": "urtet-remnant-of-memnarch",
+                  "url": "/cards/urtet-remnant-of-memnarch",
+                  "num_decks": 1138,
+                  "potential_decks": 631788
+                }
+              ]
+            },
+            {
+              "header": "Reprints",
+              "tag": "reprints",
+              "cardviews": [
+                {
+                  "id": "91fdb56b-54d5-4272-8319-505ff987fe9b",
+                  "name": "Sol Ring",
+                  "sanitized": "sol-ring",
+                  "slug": "sol-ring",
+                  "url": "/cards/sol-ring",
+                  "num_decks": 7828733,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0548fb60-c843-4f8f-a029-6f10efc63a41",
+                  "name": "Command Tower",
+                  "sanitized": "command-tower",
+                  "slug": "command-tower",
+                  "url": "/cards/command-tower",
+                  "num_decks": 6954493,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "1cad1bd2-7c56-4ce0-99a6-b2a49c1288dd",
+                  "name": "Arcane Signet",
+                  "sanitized": "arcane-signet",
+                  "slug": "arcane-signet",
+                  "url": "/cards/arcane-signet",
+                  "num_decks": 6752714,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "8853ff94-bf44-4cfd-9d3a-0743c361fb0d",
+                  "name": "Exotic Orchard",
+                  "sanitized": "exotic-orchard",
+                  "slug": "exotic-orchard",
+                  "url": "/cards/exotic-orchard",
+                  "num_decks": 3446445,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "b4e9c870-23c0-413a-ae39-265f09da16d1",
+                  "name": "Swords to Plowshares",
+                  "sanitized": "swords-to-plowshares",
+                  "slug": "swords-to-plowshares",
+                  "url": "/cards/swords-to-plowshares",
+                  "num_decks": 2643858,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "836b8f52-10d2-4716-9f7b-38fb23bc68de",
+                  "name": "Path of Ancestry",
+                  "sanitized": "path-of-ancestry",
+                  "slug": "path-of-ancestry",
+                  "url": "/cards/path-of-ancestry",
+                  "num_decks": 2096236,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "95ca89ea-1200-4bb4-ae4b-af35d3ccd35b",
+                  "name": "Path to Exile",
+                  "sanitized": "path-to-exile",
+                  "slug": "path-to-exile",
+                  "url": "/cards/path-to-exile",
+                  "num_decks": 2062448,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "385b9f5e-81dd-49f6-a644-59d53245e3dc",
+                  "name": "Fellwar Stone",
+                  "sanitized": "fellwar-stone",
+                  "slug": "fellwar-stone",
+                  "url": "/cards/fellwar-stone",
+                  "num_decks": 1912217,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "e60deb92-f7dd-4f4e-9036-e47dd586f985",
+                  "name": "Cultivate",
+                  "sanitized": "cultivate",
+                  "slug": "cultivate",
+                  "url": "/cards/cultivate",
+                  "num_decks": 1813248,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+                  "name": "Bojuka Bog",
+                  "sanitized": "bojuka-bog",
+                  "slug": "bojuka-bog",
+                  "url": "/cards/bojuka-bog",
+                  "num_decks": 1427036,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "400b43aa-c1d2-4435-b863-061f43889422",
+                  "name": "Beast Within",
+                  "sanitized": "beast-within",
+                  "slug": "beast-within",
+                  "url": "/cards/beast-within",
+                  "num_decks": 1426043,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "a81f924b-0527-4311-8120-9bfff71524f6",
+                  "name": "Terramorphic Expanse",
+                  "sanitized": "terramorphic-expanse",
+                  "slug": "terramorphic-expanse",
+                  "url": "/cards/terramorphic-expanse",
+                  "num_decks": 1374520,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8",
+                  "name": "Myriad Landscape",
+                  "sanitized": "myriad-landscape",
+                  "slug": "myriad-landscape",
+                  "url": "/cards/myriad-landscape",
+                  "num_decks": 1369886,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "ad881aa0-decc-447b-8c8a-983546a9a55a",
+                  "name": "Mind Stone",
+                  "sanitized": "mind-stone",
+                  "slug": "mind-stone",
+                  "url": "/cards/mind-stone",
+                  "num_decks": 1302776,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35",
+                  "name": "Solemn Simulacrum",
+                  "sanitized": "solemn-simulacrum",
+                  "slug": "solemn-simulacrum",
+                  "url": "/cards/solemn-simulacrum",
+                  "num_decks": 1112623,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "a0d50603-e31f-4cd7-b4b6-49847d99eb2e",
+                  "name": "Commander's Sphere",
+                  "sanitized": "commanders-sphere",
+                  "slug": "commanders-sphere",
+                  "url": "/cards/commanders-sphere",
+                  "num_decks": 1008890,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "c3f9b454-97e9-4c77-b37a-e974221ae385",
+                  "name": "Generous Gift",
+                  "sanitized": "generous-gift",
+                  "slug": "generous-gift",
+                  "url": "/cards/generous-gift",
+                  "num_decks": 903675,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "1024f555-e0d7-48ac-b86e-c87290eac832",
+                  "name": "Temple of the False God",
+                  "sanitized": "temple-of-the-false-god",
+                  "slug": "temple-of-the-false-god",
+                  "url": "/cards/temple-of-the-false-god",
+                  "num_decks": 818143,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "693da13a-49af-4f7e-b247-36b454fb31a0",
+                  "name": "Chromatic Lantern",
+                  "sanitized": "chromatic-lantern",
+                  "slug": "chromatic-lantern",
+                  "url": "/cards/chromatic-lantern",
+                  "num_decks": 784141,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+                  "name": "Phyrexian Arena",
+                  "sanitized": "phyrexian-arena",
+                  "slug": "phyrexian-arena",
+                  "url": "/cards/phyrexian-arena",
+                  "num_decks": 716481,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "369e6485-fbc7-45f9-ac9d-2e26dd94f2d5",
+                  "name": "Canopy Vista",
+                  "sanitized": "canopy-vista",
+                  "slug": "canopy-vista",
+                  "url": "/cards/canopy-vista",
+                  "num_decks": 702281,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "a365885c-f7d9-4ea1-9125-5265055e5570",
+                  "name": "Talisman of Conviction",
+                  "sanitized": "talisman-of-conviction",
+                  "slug": "talisman-of-conviction",
+                  "url": "/cards/talisman-of-conviction",
+                  "num_decks": 529650,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+                  "name": "Ghostly Prison",
+                  "sanitized": "ghostly-prison",
+                  "slug": "ghostly-prison",
+                  "url": "/cards/ghostly-prison",
+                  "num_decks": 510538,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+                  "name": "Boros Charm",
+                  "sanitized": "boros-charm",
+                  "slug": "boros-charm",
+                  "url": "/cards/boros-charm",
+                  "num_decks": 477455,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "ab12f69e-1491-47a8-8c46-d85bbf637ff6",
+                  "name": "Flawless Maneuver",
+                  "sanitized": "flawless-maneuver",
+                  "slug": "flawless-maneuver",
+                  "url": "/cards/flawless-maneuver",
+                  "num_decks": 464829,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "1ed2b60b-5f20-4ae6-93fb-51540ad9c9e7",
+                  "name": "Night's Whisper",
+                  "sanitized": "nights-whisper",
+                  "slug": "nights-whisper",
+                  "url": "/cards/nights-whisper",
+                  "num_decks": 460857,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "7ab1a074-9d92-4125-9200-84cd035f8f53",
+                  "name": "Buried Ruin",
+                  "sanitized": "buried-ruin",
+                  "slug": "buried-ruin",
+                  "url": "/cards/buried-ruin",
+                  "num_decks": 440706,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "cbc25725-1485-4d98-abe1-906520f868d8",
+                  "name": "Idol of Oblivion",
+                  "sanitized": "idol-of-oblivion",
+                  "slug": "idol-of-oblivion",
+                  "url": "/cards/idol-of-oblivion",
+                  "num_decks": 440541,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "22017ec2-3552-4865-af76-dba042b141f5",
+                  "name": "Karn's Bastion",
+                  "sanitized": "karns-bastion",
+                  "slug": "karns-bastion",
+                  "url": "/cards/karns-bastion",
+                  "num_decks": 435138,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "882b348c-076b-41d8-b505-063480636669",
+                  "name": "Thrill of Possibility",
+                  "sanitized": "thrill-of-possibility",
+                  "slug": "thrill-of-possibility",
+                  "url": "/cards/thrill-of-possibility",
+                  "num_decks": 433723,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "49c37c0e-d363-4033-a069-710241cd9923",
+                  "name": "Boros Signet",
+                  "sanitized": "boros-signet",
+                  "slug": "boros-signet",
+                  "url": "/cards/boros-signet",
+                  "num_decks": 401174,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7",
+                  "name": "Temple of Silence",
+                  "sanitized": "temple-of-silence",
+                  "slug": "temple-of-silence",
+                  "url": "/cards/temple-of-silence",
+                  "num_decks": 351616,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "d0e763f7-25b8-444f-8722-614297d0663f",
+                  "name": "Temple of Triumph",
+                  "sanitized": "temple-of-triumph",
+                  "slug": "temple-of-triumph",
+                  "url": "/cards/temple-of-triumph",
+                  "num_decks": 342507,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc",
+                  "name": "Putrefy",
+                  "sanitized": "putrefy",
+                  "slug": "putrefy",
+                  "url": "/cards/putrefy",
+                  "num_decks": 319350,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "15f81ac6-a550-4782-a3a9-22d7fef1c206",
+                  "name": "Fortified Village",
+                  "sanitized": "fortified-village",
+                  "slug": "fortified-village",
+                  "url": "/cards/fortified-village",
+                  "num_decks": 311767,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "afc12892-4978-4442-ace5-c4dea5c0ee00",
+                  "name": "Furycalm Snarl",
+                  "sanitized": "furycalm-snarl",
+                  "slug": "furycalm-snarl",
+                  "url": "/cards/furycalm-snarl",
+                  "num_decks": 309708,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "1ca36218-db87-4e44-8606-2a516504ed20",
+                  "name": "Temple of Malady",
+                  "sanitized": "temple-of-malady",
+                  "slug": "temple-of-malady",
+                  "url": "/cards/temple-of-malady",
+                  "num_decks": 307377,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "1d58d08d-cd62-416d-8d8e-7d9c56d5c4da",
+                  "name": "Evolution Sage",
+                  "sanitized": "evolution-sage",
+                  "slug": "evolution-sage",
+                  "url": "/cards/evolution-sage",
+                  "num_decks": 279739,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "7a198106-4d31-4e10-884a-bdf2316f8088",
+                  "name": "Shineshadow Snarl",
+                  "sanitized": "shineshadow-snarl",
+                  "slug": "shineshadow-snarl",
+                  "url": "/cards/shineshadow-snarl",
+                  "num_decks": 271661,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e",
+                  "name": "Tainted Wood",
+                  "sanitized": "tainted-wood",
+                  "slug": "tainted-wood",
+                  "url": "/cards/tainted-wood",
+                  "num_decks": 270280,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569",
+                  "name": "Tainted Field",
+                  "sanitized": "tainted-field",
+                  "slug": "tainted-field",
+                  "url": "/cards/tainted-field",
+                  "num_decks": 268358,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "841f369e-6532-469c-8565-78094b33a3d9",
+                  "name": "Sungrass Prairie",
+                  "sanitized": "sungrass-prairie",
+                  "slug": "sungrass-prairie",
+                  "url": "/cards/sungrass-prairie",
+                  "num_decks": 265311,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1",
+                  "name": "Boros Garrison",
+                  "sanitized": "boros-garrison",
+                  "slug": "boros-garrison",
+                  "url": "/cards/boros-garrison",
+                  "num_decks": 251836,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "de1f7e5e-a503-4f99-91a1-2fdabb7d5e89",
+                  "name": "Temple of Plenty",
+                  "sanitized": "temple-of-plenty",
+                  "slug": "temple-of-plenty",
+                  "url": "/cards/temple-of-plenty",
+                  "num_decks": 247820,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74",
+                  "name": "Felidar Retreat",
+                  "sanitized": "felidar-retreat",
+                  "slug": "felidar-retreat",
+                  "url": "/cards/felidar-retreat",
+                  "num_decks": 243992,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e7482def-e87e-4a7f-9c18-7859483b2a66",
+                  "name": "Sandsteppe Citadel",
+                  "sanitized": "sandsteppe-citadel",
+                  "slug": "sandsteppe-citadel",
+                  "url": "/cards/sandsteppe-citadel",
+                  "num_decks": 242884,
+                  "potential_decks": 954638
+                },
+                {
+                  "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965",
+                  "name": "Necroblossom Snarl",
+                  "sanitized": "necroblossom-snarl",
+                  "slug": "necroblossom-snarl",
+                  "url": "/cards/necroblossom-snarl",
+                  "num_decks": 234788,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "88e85619-3a7d-48c2-b9b0-20718c913696",
+                  "name": "Mortify",
+                  "sanitized": "mortify",
+                  "slug": "mortify",
+                  "url": "/cards/mortify",
+                  "num_decks": 223715,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "abaad8c5-763d-4276-9b19-623cd19f59b9",
+                  "name": "Culling Ritual",
+                  "sanitized": "culling-ritual",
+                  "slug": "culling-ritual",
+                  "url": "/cards/culling-ritual",
+                  "num_decks": 217148,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "1bdd1243-1d14-496a-9b7a-0c5b34461361",
+                  "name": "Noxious Revival",
+                  "sanitized": "noxious-revival",
+                  "slug": "noxious-revival",
+                  "url": "/cards/noxious-revival",
+                  "num_decks": 202859,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "280ca0f4-be07-452a-bbc0-c25570f14008",
+                  "name": "Mentor of the Meek",
+                  "sanitized": "mentor-of-the-meek",
+                  "slug": "mentor-of-the-meek",
+                  "url": "/cards/mentor-of-the-meek",
+                  "num_decks": 197815,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77",
+                  "name": "Intangible Virtue",
+                  "sanitized": "intangible-virtue",
+                  "slug": "intangible-virtue",
+                  "url": "/cards/intangible-virtue",
+                  "num_decks": 193048,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "df441bae-3b9c-46a9-8287-870c00d58a64",
+                  "name": "Windbrisk Heights",
+                  "sanitized": "windbrisk-heights",
+                  "slug": "windbrisk-heights",
+                  "url": "/cards/windbrisk-heights",
+                  "num_decks": 192478,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "aa05985b-e2cb-412f-a2ad-b8d723d9f451",
+                  "name": "Trailblazer's Boots",
+                  "sanitized": "trailblazers-boots",
+                  "slug": "trailblazers-boots",
+                  "url": "/cards/trailblazers-boots",
+                  "num_decks": 189808,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c",
+                  "name": "Golgari Signet",
+                  "sanitized": "golgari-signet",
+                  "slug": "golgari-signet",
+                  "url": "/cards/golgari-signet",
+                  "num_decks": 189099,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "65e4de2e-47d2-4967-be31-9df0057a9c74",
+                  "name": "Castle Ardenvale",
+                  "sanitized": "castle-ardenvale",
+                  "slug": "castle-ardenvale",
+                  "url": "/cards/castle-ardenvale",
+                  "num_decks": 184394,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "6f34d11e-8452-448f-be4f-838e0ace9904",
+                  "name": "Chain Reaction",
+                  "sanitized": "chain-reaction",
+                  "slug": "chain-reaction",
+                  "url": "/cards/chain-reaction",
+                  "num_decks": 181684,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "d4d469ea-824b-4eff-82e8-2a0b9b4c0e2d",
+                  "name": "Loyal Apprentice",
+                  "sanitized": "loyal-apprentice",
+                  "slug": "loyal-apprentice",
+                  "url": "/cards/loyal-apprentice",
+                  "num_decks": 176859,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "62b0b5f8-6b51-4fa5-85ae-290475525a9d",
+                  "name": "Forgotten Cave",
+                  "sanitized": "forgotten-cave",
+                  "slug": "forgotten-cave",
+                  "url": "/cards/forgotten-cave",
+                  "num_decks": 162705,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f10db847-6598-49a5-8f10-67afd5187d32",
+                  "name": "Thrummingbird",
+                  "sanitized": "thrummingbird",
+                  "slug": "thrummingbird",
+                  "url": "/cards/thrummingbird",
+                  "num_decks": 160644,
+                  "potential_decks": 4627203
+                },
+                {
+                  "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d",
+                  "name": "Myr Battlesphere",
+                  "sanitized": "myr-battlesphere",
+                  "slug": "myr-battlesphere",
+                  "url": "/cards/myr-battlesphere",
+                  "num_decks": 154450,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "19fc5bec-f877-430c-8e83-e6c5fe97f3c4",
+                  "name": "Krosan Verge",
+                  "sanitized": "krosan-verge",
+                  "slug": "krosan-verge",
+                  "url": "/cards/krosan-verge",
+                  "num_decks": 149151,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699",
+                  "name": "Moldervine Reclamation",
+                  "sanitized": "moldervine-reclamation",
+                  "slug": "moldervine-reclamation",
+                  "url": "/cards/moldervine-reclamation",
+                  "num_decks": 146144,
+                  "potential_decks": 2008570
+                },
+                {
+                  "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18",
+                  "name": "Loxodon Warhammer",
+                  "sanitized": "loxodon-warhammer",
+                  "slug": "loxodon-warhammer",
+                  "url": "/cards/loxodon-warhammer",
+                  "num_decks": 146127,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982",
+                  "name": "Mask of Memory",
+                  "sanitized": "mask-of-memory",
+                  "slug": "mask-of-memory",
+                  "url": "/cards/mask-of-memory",
+                  "num_decks": 141151,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "976f6850-e646-4b51-a103-25240658672d",
+                  "name": "Fumigate",
+                  "sanitized": "fumigate",
+                  "slug": "fumigate",
+                  "url": "/cards/fumigate",
+                  "num_decks": 140788,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda",
+                  "name": "Windborn Muse",
+                  "sanitized": "windborn-muse",
+                  "slug": "windborn-muse",
+                  "url": "/cards/windborn-muse",
+                  "num_decks": 140541,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "088388a6-1cc3-4782-91af-504e70f40a97",
+                  "name": "Cut a Deal",
+                  "sanitized": "cut-a-deal",
+                  "slug": "cut-a-deal",
+                  "url": "/cards/cut-a-deal",
+                  "num_decks": 138921,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "14d60131-8715-477d-8a67-5f1f99a906a8",
+                  "name": "Hour of Reckoning",
+                  "sanitized": "hour-of-reckoning",
+                  "slug": "hour-of-reckoning",
+                  "url": "/cards/hour-of-reckoning",
+                  "num_decks": 138893,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "337f2d97-b317-4c10-b151-7acccf38fca8",
+                  "name": "Castle Embereth",
+                  "sanitized": "castle-embereth",
+                  "slug": "castle-embereth",
+                  "url": "/cards/castle-embereth",
+                  "num_decks": 135949,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "f75715ce-744f-409c-aeb1-e66eb9186a74",
+                  "name": "Blackcleave Cliffs",
+                  "sanitized": "blackcleave-cliffs",
+                  "slug": "blackcleave-cliffs",
+                  "url": "/cards/blackcleave-cliffs",
+                  "num_decks": 133945,
+                  "potential_decks": 2178227
+                },
+                {
+                  "id": "9ed7441f-f624-49c8-8611-d9bba0e441ac",
+                  "name": "Seachrome Coast",
+                  "sanitized": "seachrome-coast",
+                  "slug": "seachrome-coast",
+                  "url": "/cards/seachrome-coast",
+                  "num_decks": 121875,
+                  "potential_decks": 2139478
+                },
+                {
+                  "id": "3b2c82ea-6793-407c-ac9f-5fc14d4d09ea",
+                  "name": "Slayers' Stronghold",
+                  "sanitized": "slayers-stronghold",
+                  "slug": "slayers-stronghold",
+                  "url": "/cards/slayers-stronghold",
+                  "num_decks": 117018,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "a0660e74-6973-41d7-a20b-8d71fed1495a",
+                  "name": "Martial Coup",
+                  "sanitized": "martial-coup",
+                  "slug": "martial-coup",
+                  "url": "/cards/martial-coup",
+                  "num_decks": 108302,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "f4907e7b-d6d5-4e9b-968f-bce34ae4a577",
+                  "name": "Soul-Guide Lantern",
+                  "sanitized": "soul-guide-lantern",
+                  "slug": "soul-guide-lantern",
+                  "url": "/cards/soul-guide-lantern",
+                  "num_decks": 107573,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "c49305d1-ac95-43ea-b02d-c3c7205bcda6",
+                  "name": "Darkslick Shores",
+                  "sanitized": "darkslick-shores",
+                  "slug": "darkslick-shores",
+                  "url": "/cards/darkslick-shores",
+                  "num_decks": 106360,
+                  "potential_decks": 2318297
+                },
+                {
+                  "id": "edd7f08a-3baf-4fb0-921e-b0e7b4a1a545",
+                  "name": "Contagion Clasp",
+                  "sanitized": "contagion-clasp",
+                  "slug": "contagion-clasp",
+                  "url": "/cards/contagion-clasp",
+                  "num_decks": 105184,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f",
+                  "name": "Secluded Steppe",
+                  "sanitized": "secluded-steppe",
+                  "slug": "secluded-steppe",
+                  "url": "/cards/secluded-steppe",
+                  "num_decks": 104055,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "df1233de-4449-4c32-944b-e19bed666324",
+                  "name": "Razorverge Thicket",
+                  "sanitized": "razorverge-thicket",
+                  "slug": "razorverge-thicket",
+                  "url": "/cards/razorverge-thicket",
+                  "num_decks": 103551,
+                  "potential_decks": 1978519
+                },
+                {
+                  "id": "78b0f36b-7d8c-4e77-adc2-a4dad93a81d5",
+                  "name": "Copperline Gorge",
+                  "sanitized": "copperline-gorge",
+                  "slug": "copperline-gorge",
+                  "url": "/cards/copperline-gorge",
+                  "num_decks": 101783,
+                  "potential_decks": 2039163
+                },
+                {
+                  "id": "a485edea-07cd-48dd-97e7-daeba85553d6",
+                  "name": "Dragonmaster Outcast",
+                  "sanitized": "dragonmaster-outcast",
+                  "slug": "dragonmaster-outcast",
+                  "url": "/cards/dragonmaster-outcast",
+                  "num_decks": 99716,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6",
+                  "name": "Scavenging Ooze",
+                  "sanitized": "scavenging-ooze",
+                  "slug": "scavenging-ooze",
+                  "url": "/cards/scavenging-ooze",
+                  "num_decks": 96230,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "e203daaf-bd68-4251-9106-00299b3ad662",
+                  "name": "Call the Coppercoats",
+                  "sanitized": "call-the-coppercoats",
+                  "slug": "call-the-coppercoats",
+                  "url": "/cards/call-the-coppercoats",
+                  "num_decks": 96161,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "7d67e614-03d2-4034-b82f-25962fc378d4",
+                  "name": "Siege-Gang Commander",
+                  "sanitized": "siege-gang-commander",
+                  "slug": "siege-gang-commander",
+                  "url": "/cards/siege-gang-commander",
+                  "num_decks": 94775,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "02f0be1b-554e-4b61-b495-6e2a7369cdb1",
+                  "name": "Court of Grace",
+                  "sanitized": "court-of-grace",
+                  "slug": "court-of-grace",
+                  "url": "/cards/court-of-grace",
+                  "num_decks": 91704,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "15cfec15-95b5-47d6-9714-ff920ce97932",
+                  "name": "Kher Keep",
+                  "sanitized": "kher-keep",
+                  "slug": "kher-keep",
+                  "url": "/cards/kher-keep",
+                  "num_decks": 91699,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "faa82f09-0693-4cc6-8770-8c6a35aa627b",
+                  "name": "Painful Truths",
+                  "sanitized": "painful-truths",
+                  "slug": "painful-truths",
+                  "url": "/cards/painful-truths",
+                  "num_decks": 91034,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "3d726dff-2904-4a82-adaa-29c57a5c2aed",
+                  "name": "Legion Warboss",
+                  "sanitized": "legion-warboss",
+                  "slug": "legion-warboss",
+                  "url": "/cards/legion-warboss",
+                  "num_decks": 84158,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "5e1cf888-dd41-4cc2-a16e-3414ef7a78ed",
+                  "name": "Grateful Apparition",
+                  "sanitized": "grateful-apparition",
+                  "slug": "grateful-apparition",
+                  "url": "/cards/grateful-apparition",
+                  "num_decks": 82561,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "67a9c38b-6b3a-4056-a87c-fc48446f854f",
+                  "name": "Phyrexian Obliterator",
+                  "sanitized": "phyrexian-obliterator",
+                  "slug": "phyrexian-obliterator",
+                  "url": "/cards/phyrexian-obliterator",
+                  "num_decks": 81160,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "2406ab7c-c6be-421a-a92c-048441a01acd",
+                  "name": "Emeria Angel",
+                  "sanitized": "emeria-angel",
+                  "slug": "emeria-angel",
+                  "url": "/cards/emeria-angel",
+                  "num_decks": 77859,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "d25bbe18-709c-4ed3-a047-5578ecfaaba7",
+                  "name": "Norn's Annex",
+                  "sanitized": "norns-annex",
+                  "slug": "norns-annex",
+                  "url": "/cards/norns-annex",
+                  "num_decks": 77395,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "8f932690-9a38-4a3f-8805-a192208152a3",
+                  "name": "Plague Myr",
+                  "sanitized": "plague-myr",
+                  "slug": "plague-myr",
+                  "url": "/cards/plague-myr",
+                  "num_decks": 71746,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "10ce686a-eecd-4b32-a882-9a6ca3274ae6",
+                  "name": "Assemble the Legion",
+                  "sanitized": "assemble-the-legion",
+                  "slug": "assemble-the-legion",
+                  "url": "/cards/assemble-the-legion",
+                  "num_decks": 71207,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "9aa64374-0693-47c9-8b69-56def3817b14",
+                  "name": "Grafted Exoskeleton",
+                  "sanitized": "grafted-exoskeleton",
+                  "slug": "grafted-exoskeleton",
+                  "url": "/cards/grafted-exoskeleton",
+                  "num_decks": 67036,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "e4138531-ef42-4c56-864e-d3525a4f2082",
+                  "name": "Hordeling Outburst",
+                  "sanitized": "hordeling-outburst",
+                  "slug": "hordeling-outburst",
+                  "url": "/cards/hordeling-outburst",
+                  "num_decks": 62546,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065",
+                  "name": "Rip Apart",
+                  "sanitized": "rip-apart",
+                  "slug": "rip-apart",
+                  "url": "/cards/rip-apart",
+                  "num_decks": 60150,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "1e71b0fb-2d36-4b81-bd5b-c3fd083e3e97",
+                  "name": "Finale of Glory",
+                  "sanitized": "finale-of-glory",
+                  "slug": "finale-of-glory",
+                  "url": "/cards/finale-of-glory",
+                  "num_decks": 54743,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "1d395707-4e6d-4e2c-b977-d9b8c0c9eb80",
+                  "name": "Merciless Eviction",
+                  "sanitized": "merciless-eviction",
+                  "slug": "merciless-eviction",
+                  "url": "/cards/merciless-eviction",
+                  "num_decks": 51351,
+                  "potential_decks": 2129448
+                },
+                {
+                  "id": "d9138f86-34dc-46d2-99f4-18eb3b26c253",
+                  "name": "Collective Effort",
+                  "sanitized": "collective-effort",
+                  "slug": "collective-effort",
+                  "url": "/cards/collective-effort",
+                  "num_decks": 47687,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "34c3a894-ee75-4db9-a69f-711bb3cc150a",
+                  "name": "Duress",
+                  "sanitized": "duress",
+                  "slug": "duress",
+                  "url": "/cards/duress",
+                  "num_decks": 47243,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010",
+                  "name": "Increasing Devotion",
+                  "sanitized": "increasing-devotion",
+                  "slug": "increasing-devotion",
+                  "url": "/cards/increasing-devotion",
+                  "num_decks": 47075,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "2013aed6-7415-4bf0-a3bb-46d6beecbaff",
+                  "name": "Ichor Rats",
+                  "sanitized": "ichor-rats",
+                  "slug": "ichor-rats",
+                  "url": "/cards/ichor-rats",
+                  "num_decks": 46957,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "029e0450-ceb1-484d-8a18-e769defac428",
+                  "name": "White Sun's Zenith",
+                  "sanitized": "white-suns-zenith",
+                  "slug": "white-suns-zenith",
+                  "url": "/cards/white-suns-zenith",
+                  "num_decks": 45944,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "854ee15f-bf36-4b80-9717-6e6f02da790e",
+                  "name": "Goldnight Commander",
+                  "sanitized": "goldnight-commander",
+                  "slug": "goldnight-commander",
+                  "url": "/cards/goldnight-commander",
+                  "num_decks": 41096,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "e9e40e2a-e447-4754-a98b-5521e546781f",
+                  "name": "Prava of the Steel Legion",
+                  "sanitized": "prava-of-the-steel-legion",
+                  "slug": "prava-of-the-steel-legion",
+                  "url": "/cards/prava-of-the-steel-legion",
+                  "num_decks": 40196,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "3213c1f9-bff5-4629-a0b6-0c81ccf6c80d",
+                  "name": "Maul of the Skyclaves",
+                  "sanitized": "maul-of-the-skyclaves",
+                  "slug": "maul-of-the-skyclaves",
+                  "url": "/cards/maul-of-the-skyclaves",
+                  "num_decks": 38044,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "5516854d-ace3-4e02-a2d1-f780c3b15e37",
+                  "name": "Phyrexian Rebirth",
+                  "sanitized": "phyrexian-rebirth",
+                  "slug": "phyrexian-rebirth",
+                  "url": "/cards/phyrexian-rebirth",
+                  "num_decks": 36468,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "faef8b8b-2c45-4fed-b6ba-a8ac49c66330",
+                  "name": "Ichorclaw Myr",
+                  "sanitized": "ichorclaw-myr",
+                  "slug": "ichorclaw-myr",
+                  "url": "/cards/ichorclaw-myr",
+                  "num_decks": 31718,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "01c2337d-1c3c-4c5e-8b06-dc8a8c56164e",
+                  "name": "Adriana, Captain of the Guard",
+                  "sanitized": "adriana-captain-of-the-guard",
+                  "slug": "adriana-captain-of-the-guard",
+                  "url": "/cards/adriana-captain-of-the-guard",
+                  "num_decks": 31539,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "aae856bc-f65f-42ba-9344-1a30b356c041",
+                  "name": "Plague Stinger",
+                  "sanitized": "plague-stinger",
+                  "slug": "plague-stinger",
+                  "url": "/cards/plague-stinger",
+                  "num_decks": 31499,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "4f674d39-e437-4efb-843b-30b18b567e98",
+                  "name": "Silverwing Squadron",
+                  "sanitized": "silverwing-squadron",
+                  "slug": "silverwing-squadron",
+                  "url": "/cards/silverwing-squadron",
+                  "num_decks": 30744,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "8a91dea7-9792-4714-82b0-ba2c06cef304",
+                  "name": "Phyrexian Swarmlord",
+                  "sanitized": "phyrexian-swarmlord",
+                  "slug": "phyrexian-swarmlord",
+                  "url": "/cards/phyrexian-swarmlord",
+                  "num_decks": 30616,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "1fae351c-b918-4648-a361-d5239ae63156",
+                  "name": "Prophetic Prism",
+                  "sanitized": "prophetic-prism",
+                  "slug": "prophetic-prism",
+                  "url": "/cards/prophetic-prism",
+                  "num_decks": 30523,
+                  "potential_decks": 9386808
+                },
+                {
+                  "id": "ebe9116e-7b04-4f2a-aa67-89a42c6e1801",
+                  "name": "Elspeth Tirel",
+                  "sanitized": "elspeth-tirel",
+                  "slug": "elspeth-tirel",
+                  "url": "/cards/elspeth-tirel",
+                  "num_decks": 28187,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "0cc13aee-5a74-4dab-a6af-7dc31255981d",
+                  "name": "Viridian Corrupter",
+                  "sanitized": "viridian-corrupter",
+                  "slug": "viridian-corrupter",
+                  "url": "/cards/viridian-corrupter",
+                  "num_decks": 24199,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "46917de3-5e98-4dd6-8950-fc10338515df",
+                  "name": "Titanic Growth",
+                  "sanitized": "titanic-growth",
+                  "slug": "titanic-growth",
+                  "url": "/cards/titanic-growth",
+                  "num_decks": 22713,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "9e58b2ad-0c5e-468e-983a-45d412454a67",
+                  "name": "Hate Mirage",
+                  "sanitized": "hate-mirage",
+                  "slug": "hate-mirage",
+                  "url": "/cards/hate-mirage",
+                  "num_decks": 18637,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "90301f8c-f7af-4179-8faf-9901931bba8d",
+                  "name": "Battle Screech",
+                  "sanitized": "battle-screech",
+                  "slug": "battle-screech",
+                  "url": "/cards/battle-screech",
+                  "num_decks": 18193,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "73d74045-cc9b-4b01-bc5f-0f2eb4b01580",
+                  "name": "Volt Charge",
+                  "sanitized": "volt-charge",
+                  "slug": "volt-charge",
+                  "url": "/cards/volt-charge",
+                  "num_decks": 18028,
+                  "potential_decks": 4675308
+                },
+                {
+                  "id": "cf9b3335-565c-406d-bd94-f36974602552",
+                  "name": "Blight Mamba",
+                  "sanitized": "blight-mamba",
+                  "slug": "blight-mamba",
+                  "url": "/cards/blight-mamba",
+                  "num_decks": 17174,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "6a05e8d5-c2ad-489a-888d-22622886b620",
+                  "name": "Heroic Reinforcements",
+                  "sanitized": "heroic-reinforcements",
+                  "slug": "heroic-reinforcements",
+                  "url": "/cards/heroic-reinforcements",
+                  "num_decks": 16259,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "88a08aff-3a50-4f2e-97a1-f1d79d5c4ade",
+                  "name": "Mace of the Valiant",
+                  "sanitized": "mace-of-the-valiant",
+                  "slug": "mace-of-the-valiant",
+                  "url": "/cards/mace-of-the-valiant",
+                  "num_decks": 13996,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "576d86b5-2541-4ebc-8992-73248af7c805",
+                  "name": "Jor Kadeen, the Prevailer",
+                  "sanitized": "jor-kadeen-the-prevailer",
+                  "slug": "jor-kadeen-the-prevailer",
+                  "url": "/cards/jor-kadeen-the-prevailer",
+                  "num_decks": 13712,
+                  "potential_decks": 2180279
+                },
+                {
+                  "id": "5ef987ad-a3dc-4ef5-90ec-9a8cfa95965b",
+                  "name": "Caress of Phyrexia",
+                  "sanitized": "caress-of-phyrexia",
+                  "slug": "caress-of-phyrexia",
+                  "url": "/cards/caress-of-phyrexia",
+                  "num_decks": 9860,
+                  "potential_decks": 4768424
+                },
+                {
+                  "id": "2bd4af62-ed1e-47be-991b-0ce984a7b321",
+                  "name": "Phantom General",
+                  "sanitized": "phantom-general",
+                  "slug": "phantom-general",
+                  "url": "/cards/phantom-general",
+                  "num_decks": 7219,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "4399dcc7-7684-4345-9f74-318c3ec9af82",
+                  "name": "Midnight Haunting",
+                  "sanitized": "midnight-haunting",
+                  "slug": "midnight-haunting",
+                  "url": "/cards/midnight-haunting",
+                  "num_decks": 6562,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "c7093834-9627-4da2-9322-c03bfd5b3a71",
+                  "name": "Harmonious Archon",
+                  "sanitized": "harmonious-archon",
+                  "slug": "harmonious-archon",
+                  "url": "/cards/harmonious-archon",
+                  "num_decks": 5971,
+                  "potential_decks": 4358440
+                },
+                {
+                  "id": "bc3c1a8e-3bdb-42cf-9442-5de7e4670d66",
+                  "name": "Carrion Call",
+                  "sanitized": "carrion-call",
+                  "slug": "carrion-call",
+                  "url": "/cards/carrion-call",
+                  "num_decks": 3817,
+                  "potential_decks": 4334041
+                },
+                {
+                  "id": "bdcd1b8e-9f1f-48a3-b7a1-43a32cc03bb1",
+                  "name": "Mycosynth Fiend",
+                  "sanitized": "mycosynth-fiend",
+                  "slug": "mycosynth-fiend",
+                  "url": "/cards/mycosynth-fiend",
+                  "num_decks": 2483,
+                  "potential_decks": 4334041
+                }
+              ]
+            }
+          ]
+        },
+        "keywords": "Phyrexia:,All,Will,Be,One",
+        "title": "Phyrexia: All Will Be One"
+      }
+    }
+  }
+}
