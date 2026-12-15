@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A Streamlit web app that estimates whether a sealed Magic: The Gathering product (Play/Draft/Set/Collector booster, bundle, prerelease kit, Secret Lair) is worth its asking price. It pulls EUR prices for every printing in a set from the Scryfall JSON API, builds price pools per rarity and finish, runs a Monte Carlo simulation of thousands of pack openings, and compares the resulting distribution against the price you type in.
+A web app (Streamlit, plus a static GitHub Pages version in `web/`) that estimates whether a sealed Magic: The Gathering product (Play/Draft/Set/Collector booster, bundle, prerelease kit, Secret Lair) is worth its asking price. It pulls EUR prices for every printing in a set from the Scryfall JSON API, builds price pools per rarity and finish, runs a Monte Carlo simulation of thousands of pack openings, and compares the resulting distribution against the price you type in.
 
 UI text is in Italian; code and comments are in English. Keep it that way — don't translate the Italian copy.
 
@@ -19,6 +19,19 @@ python -m streamlit run app.py     # serves on http://localhost:8501
 
 ```bash
 python -m unittest discover -s tests -t .     # ~70 tests, ~5s, no network
+```
+
+## The GitHub Pages version (`web/`)
+
+`web/` is the same app as a static page, published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`. It opens instantly (no server to wake) and calls the Scryfall API straight from the browser, which Scryfall allows (CORS). It is plain HTML, CSS and ES modules: no build step, no dependencies.
+
+- **`web/js/model.js` is a port of `mvc/` and must stay numerically identical to it.** It reimplements Python's Mersenne Twister, `random.choices`, `math.fsum`, compensated `sum()` and `round(x, 4)` so that the same inputs give the same numbers byte for byte. `web/tests/model.test.mjs` checks it against `tests/fixtures/valuation_golden.json`; the workflow runs it and deploys nothing if it fails. **Any change to the model goes into both `mvc/` and `model.js`, in the same commit**, and both suites must pass.
+- `web/js/scryfall.js` mirrors `mvc/scryfall.py`: one request queue, the same per-endpoint rate limits, the same host pinning, plus a 24h `localStorage` cache that is a convenience only.
+- `web/js/app.js` mirrors the Streamlit UI and the same rules apply: escape everything from Scryfall (`esc()` / `safeUrl()`), keep low confidence neutral, and keep every disclosure.
+
+```bash
+node --test web/tests/*.test.mjs                 # the JS model against the golden, ~10s
+python3 -m http.server 8000 --directory web      # then open http://localhost:8000
 ```
 
 ## Read these before you change anything

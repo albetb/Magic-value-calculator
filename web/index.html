@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Value Calculator</title>
+<meta name="description" content="Questa bustina vale il prezzo? Confronta il prezzo di buste e box di Magic: The Gathering con il valore delle carte, simulando migliaia di aperture con i prezzi Scryfall in euro.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234db8e8'/%3E%3Crect x='10' y='7' width='13' height='17' rx='2' fill='%230e1218' transform='rotate(-8 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo"><span></span></div>
+      <span class="wordmark">Magic Value Calculator</span>
+      <span class="pill" id="version">v2.0</span>
+    </div>
+    <div class="status"><span class="dot-live"></span>Prezzi Scryfall · EUR</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Questa bustina vale il prezzo?</h1>
+    <p>Scegli il set e il prodotto, scrivi quanto costa: l’app simula migliaia di aperture
+    e ti dice quanto valgono davvero le carte che troverai.</p>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-buste" aria-controls="buste" aria-selected="true">Buste e box</button>
+    <button role="tab" id="tab-secret-lair" aria-controls="secret-lair" aria-selected="false">Secret Lair</button>
+    <button role="tab" id="tab-come-funziona" aria-controls="come-funziona" aria-selected="false">Come funziona</button>
+  </nav>
+
+  <!-- Boosters and boxes -->
+  <section id="buste" role="tabpanel" aria-labelledby="tab-buste">
+    <div class="field">
+      <label for="b-set">Set</label>
+      <div class="combo" id="b-set-combo">
+        <input type="search" id="b-set" autocomplete="off" placeholder="Caricamento dei set da Scryfall…" disabled
+               role="combobox" aria-expanded="false" aria-controls="b-set-list">
+        <ul id="b-set-list" role="listbox" hidden></ul>
+      </div>
+    </div>
+    <div id="b-status"></div>
+    <div id="b-form" hidden>
+      <div class="row">
+        <div class="field">
+          <label for="b-product">Prodotto</label>
+          <select id="b-product"></select>
+        </div>
+        <div class="field">
+          <label for="b-price">Prezzo per confezione (€)</label>
+          <input type="number" id="b-price" min="0.01" step="0.5" value="5.00" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="b-units">Quante confezioni</label>
+          <input type="number" id="b-units" min="1" max="100" step="1" value="1" inputmode="numeric">
+        </div>
+      </div>
+      <div id="b-custom" class="field" hidden>
+        <span class="label">Buste contenute in ogni confezione</span>
+        <div class="row4">
+          <div class="field"><label for="b-c-play">Play</label><input type="number" id="b-c-play" min="0" max="100" value="0"></div>
+          <div class="field"><label for="b-c-draft">Draft</label><input type="number" id="b-c-draft" min="0" max="100" value="0"></div>
+          <div class="field"><label for="b-c-set">Set</label><input type="number" id="b-c-set" min="0" max="100" value="0"></div>
+          <div class="field"><label for="b-c-collector">Collector</label><input type="number" id="b-c-collector" min="0" max="100" value="0"></div>
+        </div>
+      </div>
+      <details class="box">
+        <summary>Impostazioni avanzate</summary>
+        <div class="box-body">
+          <div class="field">
+            <label for="b-realization">Quanto del prezzo di mercato riesci davvero a incassare: <strong id="b-realization-out">75%</strong></label>
+            <input type="range" id="b-realization" min="40" max="100" step="5" value="75">
+            <span class="hint">Tiene conto di spread, commissioni, spedizione e trattativa.</span>
+          </div>
+          <div class="field">
+            <label for="b-floor">Non contare le carte che valgono meno di (€)</label>
+            <input type="number" id="b-floor" min="0" step="0.25" value="1.00" inputmode="decimal">
+            <span class="hint">Le carte bulk hanno un prezzo teorico ma spesso non sono economicamente vendibili da sole.</span>
+          </div>
+          <div class="field">
+            <label for="b-extra">Valore extra garantito per confezione (€)</label>
+            <input type="number" id="b-extra" min="0" step="0.5" value="0.00" inputmode="decimal">
+            <span class="hint">Promo o altri contenuti con un valore verificabile. Non inserire dadi o box se non pensi di venderli.</span>
+          </div>
+        </div>
+      </details>
+      <button class="primary" id="b-submit" type="button">Calcola se conviene</button>
+      <div id="b-message"></div>
+      <div id="b-result" class="result"></div>
+    </div>
+  </section>
+
+  <!-- Secret Lair and other fixed products -->
+  <section id="secret-lair" role="tabpanel" aria-labelledby="tab-secret-lair" hidden>
+    <p class="hint" style="font-size:14px;color:var(--text-muted);margin:0 0 16px">Per i prodotti con carte già note: scegli il set,
+    seleziona le carte incluse e confronta il loro valore con il prezzo.</p>
+    <div class="field">
+      <label for="sl-set">Set</label>
+      <div class="combo" id="sl-set-combo">
+        <input type="search" id="sl-set" autocomplete="off" placeholder="Scegli un set (es. Secret Lair Drop · SLD)…" disabled
+               role="combobox" aria-expanded="false" aria-controls="sl-set-list">
+        <ul id="sl-set-list" role="listbox" hidden></ul>
+      </div>
+    </div>
+    <div id="sl-status"></div>
+    <div id="sl-form" hidden>
+      <div class="field">
+        <label for="sl-card">Carte nel prodotto</label>
+        <div class="combo" id="sl-card-combo">
+          <input type="search" id="sl-card" autocomplete="off" placeholder="Scrivi il nome di ogni carta del drop…"
+                 role="combobox" aria-expanded="false" aria-controls="sl-card-list">
+          <ul id="sl-card-list" role="listbox" hidden></ul>
+        </div>
+        <div class="chips" id="sl-chips"></div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <span class="label">Finitura</span>
+          <div class="radios">
+            <label><input type="radio" name="sl-finish" value="nonfoil" checked> Non foil</label>
+            <label><input type="radio" name="sl-finish" value="foil"> Foil</label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="sl-price">Prezzo per confezione (€)</label>
+          <input type="number" id="sl-price" min="0.01" step="1" value="30.00" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="sl-units">Quante confezioni</label>
+          <input type="number" id="sl-units" min="1" max="100" step="1" value="1" inputmode="numeric">
+        </div>
+      </div>
+      <details class="box">
+        <summary>Impostazioni avanzate</summary>
+        <div class="box-body">
+          <div class="field">
+            <label for="sl-realization">Quanto del prezzo di mercato riesci davvero a incassare: <strong id="sl-realization-out">75%</strong></label>
+            <input type="range" id="sl-realization" min="40" max="100" step="5" value="75">
+            <span class="hint">Tiene conto di spread, commissioni, spedizione e trattativa.</span>
+          </div>
+          <div class="field">
+            <label for="sl-floor">Non contare le carte che valgono meno di (€)</label>
+            <input type="number" id="sl-floor" min="0" step="0.25" value="1.00" inputmode="decimal">
+          </div>
+        </div>
+      </details>
+      <button class="primary" id="sl-submit" type="button">Calcola se conviene</button>
+      <div id="sl-message"></div>
+      <div id="sl-result" class="result"></div>
+    </div>
+  </section>
+
+  <!-- Methodology -->
+  <section id="come-funziona" class="method" role="tabpanel" aria-labelledby="tab-come-funziona" hidden>
+    <h2>Che cosa misura davvero l’app</h2>
+    <p>L’app usa i prezzi EUR giornalieri delle singole stampe su Scryfall, costruisce i pool per rarità e
+    finitura, quindi simula migliaia di aperture. Confronta il valore delle carte con il prezzo che inserisci.</p>
+    <p>Il <strong>valore di mercato</strong> è la somma dei prezzi indicativi. Il <strong>valore pratico</strong> applica uno sconto per
+    commissioni, spread e difficoltà di vendere le carte economiche. Il verdetto usa il secondo valore.</p>
+    <h2>Limiti inevitabili</h2>
+    <p>Scryfall non possiede un catalogo dei prodotti sigillati e non pubblica prezzi sealed, pack art, SKU o
+    probabilità degli slot. Draft, Set e Play usano profili generici; Collector usa sempre una stima a bassa
+    affidabilità perché cambia per ogni espansione. Per i set più recenti Scryfall a volte non indica quali
+    carte escono in busta: in quel caso l’app le ricava dalla numerazione del set e lo segnala. I Secret Lair
+    richiedono la selezione manuale delle carte del drop.</p>
+    <p>Fonti: <a href="https://scryfall.com/docs/api">Scryfall API</a>,
+    <a href="https://scryfall.com/docs/api/cards">Scryfall Card Objects</a>,
+    <a href="https://magic.wizards.com/en/news/making-magic/what-are-play-boosters">Play Booster</a>,
+    <a href="https://magic.wizards.com/en/product-guide">guida prodotti Magic</a>.</p>
+  </section>
+</main>
+
+<dialog class="help" id="help-dialog" aria-labelledby="help-title">
+  <div class="help-head">
+    <div class="panel-title" id="help-title">Su cosa si basa la stima</div>
+    <button class="close-btn" type="button" id="help-close" aria-label="Chiudi">×</button>
+  </div>
+  <ul id="help-list"></ul>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
