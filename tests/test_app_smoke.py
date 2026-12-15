@@ -195,9 +195,11 @@ class DisclosuresSurvive(VerdictFlow):
     quieter. Each one is a claim the user relies on to judge the number.
     """
 
-    def test_assumptions_are_always_visible(self):
-        self.assertIn('class="mvc-panel mvc-assumptions"', self.page)
+    def test_assumptions_open_from_the_reading_panel(self):
+        self.assertIn('class="mvc-help"', self.page)
         self.assertIn("Su cosa si basa la stima", self.page)
+        reading = self.page[self.page.index('class="mvc-panel mvc-reading"'):]
+        self.assertIn('class="mvc-help"', reading[: reading.index("Rapporto valore/prezzo")])
 
     def test_profile_note_is_kept_in_full(self):
         self.assertIn("Profilo Play generico da 14 carte", self.page)
@@ -268,6 +270,7 @@ class SecretLairFlow(_AppCase):
         self.at.button(key="sl_submit").click().run()
         self.assertIn('class="mvc-verdict"', self.page)
         self.assertIn("Carte selezionate con un prezzo Scryfall", self.page)
+        self.assertIn('class="mvc-help"', self.page)
         # A single deterministic value has no distribution to draw.
         self.assertNotIn("data:image/png;base64,", self.page)
 
