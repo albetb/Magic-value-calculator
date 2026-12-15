@@ -1,6 +1,13 @@
 # Publishes web/ to GitHub Pages on every push to main.
 # The model tests run first: if the JS model drifts from the Python golden
 # snapshot, nothing is deployed.
+#
+# Two jobs on purpose. With upload and deploy in the same job, deploy-pages
+# lists the run's artifacts a fraction of a second after the upload, and that
+# listing is eventually consistent: it can come back empty ("No artifacts
+# named github-pages were found", actions/deploy-pages#451). Re-running the
+# failed job does not help, it just uploads a second artifact. The hand-off
+# between jobs takes seconds, by which time the artifact is always listed.
 name: GitHub Pages
 
 on:
@@ -18,11 +25,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,5 +38,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
