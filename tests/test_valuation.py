@@ -159,6 +159,31 @@ class BoosterInference(unittest.TestCase):
         self.assertEqual(booster_prints_for("commander", None, self.stripped), ([], False))
         self.assertEqual(booster_prints_for("expansion", "blb", self.stripped), ([], False))
 
+    def test_harmless_promo_tags_on_main_cards_do_not_end_the_run(self):
+        """Regression: TMT had 0 inferred prints because a tag on card #1-ish
+        was read as the start of the variants."""
+        tagged = [
+            replace(card, promo_types=("franchisetag",)) if card.collector_number in {"1", "2", "40"} else card
+            for card in self.stripped
+        ]
+        inferred = infer_booster_prints(tagged)
+        self.assertEqual({c.id for c in inferred}, {c.id for c in self.cards if c.booster})
+
+    def test_the_run_stops_at_the_first_variant(self):
+        variant = [
+            replace(card, border_color="borderless") if card.collector_number == "150" else card
+            for card in self.stripped
+        ]
+        self.assertEqual(max(int(c.collector_number) for c in infer_booster_prints(variant)), 149)
+
+    def test_a_large_gap_in_numbering_ends_the_run(self):
+        holed = [c for c in self.stripped if not c.collector_number.isdigit() or not 100 <= int(c.collector_number) <= 110]
+        self.assertEqual(max(int(c.collector_number) for c in infer_booster_prints(holed)), 99)
+
+    def test_a_small_gap_is_tolerated(self):
+        holed = [c for c in self.stripped if c.collector_number != "100"]
+        self.assertEqual(len(infer_booster_prints(holed)), sum(c.booster for c in self.cards) - 1)
+
     def test_too_few_prints_is_a_refusal_not_a_guess(self):
         self.assertEqual(infer_booster_prints(self.stripped[:20]), [])
 

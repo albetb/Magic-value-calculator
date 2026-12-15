@@ -57,6 +57,26 @@ def _imputed_values(cards: Iterable[CardRecord], finish: str) -> list[float]:
 
 
 MIN_INFERRED_BOOSTER_PRINTS = 60
+# Missing numbers tolerated inside the main run (a print Scryfall lacks).
+MAX_NUMBERING_GAP = 3
+
+# Promo types that mark a print as something you do not open in a normal
+# booster. Any *other* promo type is treated as a harmless tag: Scryfall also
+# uses promo types to label ordinary main-set cards (franchise tags on
+# Universes Beyond sets, for example), so "has a promo type" is not a boundary.
+NON_BOOSTER_PROMO_TYPES = frozenset(
+    {
+        "boosterfun", "starterdeck", "promopack", "prerelease", "bundle", "buyabox", "release",
+        "datestamped", "stamped", "serialized", "startercollection", "beginnerbox", "themepack",
+        "planeswalkerdeck", "intropack", "jumpstart", "gameday", "playpromo", "storechampionship",
+        "draftweekend", "convention", "tourney", "judgegift", "wizardsplaynetwork", "league",
+        "openhouse", "instore", "setpromo", "event", "giftbox", "commanderparty", "sldbonus",
+        "playtest", "welcome", "premiereshop", "fnm", "arenaleague", "headliner",
+    }
+)
+# Frame effects of alternate-art variants. Ordinary cards carry others
+# (`legendary`, `enchantment`, ...), so only these count.
+VARIANT_FRAME_EFFECTS = frozenset({"showcase", "extendedart", "inverted", "etched", "shatteredglass"})
 
 
 def _plain_number(card: CardRecord) -> int | None:
@@ -64,30 +84,50 @@ def _plain_number(card: CardRecord) -> int | None:
     return int(card.collector_number) if card.collector_number.isdigit() else None
 
 
+def _is_booster_variant_or_promo(card: CardRecord) -> bool:
+    return bool(
+        NON_BOOSTER_PROMO_TYPES.intersection(card.promo_types)
+        or VARIANT_FRAME_EFFECTS.intersection(card.frame_effects)
+        or card.border_color == "borderless"
+        or (card.full_art and not card.is_basic_land)
+    )
+
+
 def infer_booster_prints(cards: list[CardRecord]) -> list[CardRecord]:
     """Reconstruct the main-set booster prints when Scryfall has not flagged any.
 
-    Scryfall's `booster` flag marks the main-set run (commons through mythics
-    plus basics, numbered from 1) and nothing after it. Every print after that
-    run carries a promo type (`boosterfun`, `starterdeck`, `promopack`, ...).
-    So: take the prints with no promo type and a plain number, and stop before
-    the first numbered print that has one. On the BLB fixture this reproduces
-    Scryfall's own flags exactly (see tests).
+    Scryfall's `booster` flag marks the main-set run: ordinary prints numbered
+    from 1, commons through mythics plus basics, and nothing after it. The run
+    ends where the variants start (borderless, showcase, `boosterfun`, ...).
+    So: walk the plain collector numbers up from 1, keeping ordinary prints,
+    and stop at the first number that is only a variant or promo, or at a gap
+    in the numbering larger than MAX_NUMBERING_GAP. On the BLB fixture this
+    reproduces Scryfall's own flags exactly (see tests).
 
     Returns [] when the result is too small to be a real booster set, so the
     caller refuses to model it rather than guessing.
     """
-    first_special = min(
-        (number for card in cards if card.promo_types and (number := _plain_number(card)) is not None),
-        default=None,
-    )
-    inferred = [
-        replace(card, booster=True)
-        for card in cards
-        if not card.promo_types
-        and (number := _plain_number(card)) is not None
-        and (first_special is None or number < first_special)
-    ]
+    by_number: dict[int, list[CardRecord]] = {}
+    for card in cards:
+        number = _plain_number(card)
+        if number is not None:
+            by_number.setdefault(number, []).append(card)
+
+    inferred: list[CardRecord] = []
+    number, gap = 1, 0
+    while number <= max(by_number, default=0):
+        prints = by_number.get(number)
+        if prints is None:
+            gap += 1
+            if gap > MAX_NUMBERING_GAP:
+                break
+        else:
+            ordinary = [card for card in prints if not _is_booster_variant_or_promo(card)]
+            if not ordinary:
+                break
+            gap = 0
+            inferred.extend(replace(card, booster=True) for card in ordinary)
+        number += 1
     return inferred if len(inferred) >= MIN_INFERRED_BOOSTER_PRINTS else []
 
 
