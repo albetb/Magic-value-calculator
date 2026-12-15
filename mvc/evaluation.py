@@ -12,7 +12,16 @@ import math
 import statistics
 from typing import Any
 
-from .models import APP_VERSION, PRODUCT_LABELS, PROFILE_NOTES, CardRecord, EvaluationResult, SetInfo
+from .models import (
+    APP_VERSION,
+    INFERRED_BOOSTER_NOTE,
+    PRODUCT_LABELS,
+    PROFILE_NOTES,
+    STANDALONE_BOOSTER_TYPES,
+    CardRecord,
+    EvaluationResult,
+    SetInfo,
+)
 from .pools import price_coverage
 from .simulation import practical_card_value, quantile, simulate_product
 
@@ -91,6 +100,7 @@ def evaluate_simulation(
     sale_floor: float,
     pools: dict[str, Any],
     profile_uncertainty_note: str | None = None,
+    booster_inferred: bool = False,
 ) -> EvaluationResult:
     gross, practical = simulate_product(
         pools,
@@ -120,6 +130,8 @@ def evaluate_simulation(
     notes_list = [PROFILE_NOTES[key] for key in components if key in PROFILE_NOTES]
     if profile_uncertainty_note:
         notes_list.append(profile_uncertainty_note)
+    if booster_inferred:
+        notes_list.append(INFERRED_BOOSTER_NOTE)
     notes = tuple(notes_list)
 
     return EvaluationResult(
@@ -227,18 +239,10 @@ def product_options(set_info: SetInfo, has_booster_cards: bool) -> list[str]:
     Deliberately collapses to ``["fixed"]`` rather than inventing a booster
     profile for something that has no reconstructible one.
     """
-    standalone_booster_types = {
-        "core",
-        "expansion",
-        "masters",
-        "eternal",
-        "draft_innovation",
-        "funny",
-    }
     if (
         not has_booster_cards
         or set_info.parent_set_code is not None
-        or set_info.set_type not in standalone_booster_types
+        or set_info.set_type not in STANDALONE_BOOSTER_TYPES
     ):
         return ["fixed"]
 

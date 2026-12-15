@@ -19,7 +19,7 @@ Stdlib `unittest`, so there is **nothing to install** — that keeps `requiremen
 
 - **`tests/test_valuation.py`** — the golden snapshot plus the model's rules. `_stable_seed()` makes results deterministic, so every evaluation path over a frozen fixture must reproduce **byte for byte**. This is the strongest guard in the repo: it makes an accidental change to the maths impossible to merge quietly.
 - **`tests/test_rendering.py`** — the two load-bearing safety rules: low confidence never renders as a buy signal, and everything from Scryfall is escaped or refused. Plus the CommonMark hazard (see UI conventions in `ARCHITECTURE.md`).
-- **`tests/test_app_smoke.py`** — drives the real app end-to-end via `streamlit.testing.v1.AppTest` (ships with Streamlit). Hermetic: both Scryfall fetches are patched to serve fixtures, so it never hits the network or a rate limit.
+- **`tests/test_app_smoke.py`** — drives the real app end-to-end via `streamlit.testing.v1.AppTest` (ships with Streamlit): the booster flow, the inferred-booster flow, the refusal when a set has no usable cards, and the Secret Lair tab. Hermetic: both Scryfall fetches are patched to serve fixtures, so it never hits the network or a rate limit.
 - **`tests/fixtures/`** — a frozen Bloomburrow set + the full set list, slimmed to the fields `normalize_card()` reads. Frozen deliberately: it makes the newest set stable and the tests deterministic.
 
 ## Fixtures and the golden
@@ -30,7 +30,8 @@ Regenerate with `tests/tools/refresh_fixtures.py` (schema changes, **not** price
 
 - **Assert on `at.markdown`, not `at.metric`.** The result surfaces are hand-written HTML (see UI conventions in `ARCHITECTURE.md`), so `at.metric`, `at.title` and the result `at.dataframe` are all empty by design. Only the catalog tab renders a real `st.dataframe`.
 - **Patch fetches where they are *used*.** `app.py` re-executes on each `AppTest` run so it picks up `mvc.scryfall.fetch_all_sets`, but `mvc.ui.pages` is imported once and binds `fetch_set_cards` into its own namespace — patch `mvc.ui.pages.fetch_set_cards`.
-- **Don't test the newest expansion.** Scryfall has not yet marked its cards `booster`, so `product_options()` correctly collapses to `["fixed"]`, and a `fixed` product with more than 20 prints defaults to an empty selection and refuses to produce a verdict. That is the app working, not a bug — there is a test asserting exactly that. Use the fixture set instead.
+- **Find widgets by `key`, not by position.** Both tabs render on every run, so `at.selectbox[1]` shifts whenever a tab changes. Use `at.selectbox(key="b_product")`, `at.button(key="sl_submit")`, and so on.
+- **The newest fixture set is the inference case.** The fake fetch in `test_app_smoke.py` serves the BLB cards with every `booster` flag stripped for `trk`, the newest standalone set and so the default selection. That is deliberate: it exercises `infer_booster_prints()` end to end. Use `blb` when you need Scryfall's own flags.
 
 ## What the suite does not cover
 

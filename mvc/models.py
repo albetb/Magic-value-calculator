@@ -45,6 +45,20 @@ SET_TYPE_LABELS = {
     "minigame": "Minigame",
 }
 
+# Set types that are sold as their own boosters. Anything else (Commander decks,
+# bonus sheets, promos, Secret Lair) has no booster profile to reconstruct.
+STANDALONE_BOOSTER_TYPES = frozenset(
+    {"core", "expansion", "masters", "eternal", "draft_innovation", "funny"}
+)
+
+# Shown wherever booster membership had to be inferred instead of read from
+# Scryfall's `booster` flag. Load-bearing: it is an assumption made for the user.
+INFERRED_BOOSTER_NOTE = (
+    "Scryfall non ha ancora marcato le carte di questo set come disponibili in busta. Le carte da busta sono "
+    "state ricavate dalla numerazione: tutte le stampe normali del set principale, escluse varianti "
+    "speciali, promo e carte da mazzi precostruiti."
+)
+
 PRODUCT_LABELS = {
     "play": "Play Booster",
     "draft": "Draft Booster",

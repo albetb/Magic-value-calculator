@@ -202,11 +202,7 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 }}
 
 /* ---------- Hero ---------- */
-.mvc-hero {{ padding: 40px 0 26px 0; }}
-.mvc-eyebrow {{
-    font-family: var(--mvc-display); font-size: 11px; font-weight: 600;
-    letter-spacing: 0.22em; color: var(--mvc-accent); margin-bottom: 14px;
-}}
+.mvc-hero {{ padding: 32px 0 18px 0; }}
 .mvc-hero h1 {{
     font-family: var(--mvc-display); font-weight: 700; font-size: 42px;
     line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 14px 0;
@@ -235,45 +231,6 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 [data-testid="stTabs"] [data-baseweb="tab-highlight"],
 [data-testid="stTabs"] [data-baseweb="tab-border"] {{ display: none; }}
 
-/* ---------- Section headers ---------- */
-.mvc-section {{
-    display: flex; align-items: center; gap: 12px; margin: 0 0 16px 0;
-}}
-.mvc-section-badge {{
-    font-family: var(--mvc-display); font-weight: 700; font-size: 13px;
-    color: var(--mvc-accent); background: {ACCENT}1a; border-radius: 6px;
-    width: 24px; height: 24px; flex-shrink: 0;
-    display: inline-flex; align-items: center; justify-content: center;
-}}
-.mvc-section h2 {{
-    font-family: var(--mvc-display); font-weight: 700; font-size: 20px;
-    letter-spacing: -0.01em; margin: 0; padding: 0; color: var(--mvc-text);
-}}
-
-/* ---------- Step flow ---------- */
-.mvc-steps {{
-    display: flex; align-items: stretch; margin-bottom: 34px;
-    border: 1px solid var(--mvc-border); border-radius: 14px;
-    overflow: hidden; background: var(--mvc-surface);
-}}
-.mvc-step {{
-    flex: 1; display: flex; gap: 14px; align-items: center; padding: 18px 22px;
-    min-width: 0;
-}}
-.mvc-step + .mvc-step {{ border-left: 1px solid var(--mvc-border); }}
-.mvc-step-num {{
-    flex-shrink: 0; width: 32px; height: 32px; border-radius: 9px;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--mvc-display); font-weight: 700; font-size: 14px;
-    background: {ACCENT}1a; color: var(--mvc-accent);
-    border: 1px solid {ACCENT}40;
-}}
-.mvc-step-title {{
-    font-family: var(--mvc-display); font-weight: 600; font-size: 14px;
-    color: var(--mvc-text); margin-bottom: 2px;
-}}
-.mvc-step-sub {{ font-size: 12px; color: var(--mvc-text-dim); line-height: 1.35; }}
-
 /* ---------- Panels ---------- */
 .mvc-panel {{
     background: var(--mvc-surface); border: 1px solid var(--mvc-border);
@@ -289,50 +246,37 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
     color: var(--mvc-text-dim); margin-bottom: 10px; text-transform: uppercase;
 }}
 
-/* ---------- Set preview ---------- */
-.mvc-setcard {{
-    display: grid; grid-template-columns: auto 1fr 260px; gap: 24px;
-    align-items: center; background: var(--mvc-surface);
-    border: 1px solid var(--mvc-border); border-radius: 14px;
-    padding: 20px 22px; margin-bottom: 22px;
+/* ---------- Set line ---------- */
+.mvc-setline {{
+    display: flex; align-items: center; gap: 14px; margin: 4px 0 22px 0;
+    padding: 12px 16px; background: var(--mvc-surface);
+    border: 1px solid var(--mvc-border); border-radius: 12px;
 }}
-.mvc-symbol {{
-    width: 74px; height: 74px; border-radius: 12px; background: var(--mvc-well);
-    border: 1px solid var(--mvc-border-strong);
+.mvc-setline-symbol {{
+    width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
+    background: var(--mvc-well); border: 1px solid var(--mvc-border-strong);
     display: flex; align-items: center; justify-content: center;
 }}
-.mvc-symbol i {{
-    width: 34px; height: 34px; display: block; background: var(--mvc-text);
+.mvc-setline-symbol i {{
+    width: 22px; height: 22px; display: block; background: var(--mvc-text);
     -webkit-mask-position: center; mask-position: center;
     -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
     -webkit-mask-size: contain; mask-size: contain;
 }}
-.mvc-setname {{
-    font-family: var(--mvc-display); font-weight: 700; font-size: 22px;
-    letter-spacing: -0.01em; margin-bottom: 6px; color: var(--mvc-text);
+.mvc-setline-text {{ flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }}
+.mvc-setline-text strong {{ font-family: var(--mvc-display); font-size: 16px; color: var(--mvc-text); }}
+.mvc-setline-text span {{ font-size: 13px; color: var(--mvc-text-soft); }}
+.mvc-setline-text .mvc-setline-flag {{
+    font-size: 12px; color: var(--mvc-warn); background: {WARN}14;
+    border: 1px solid {WARN}40; border-radius: 6px; padding: 1px 8px;
 }}
-.mvc-tags {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }}
-.mvc-tag {{
-    font-size: 12px; color: var(--mvc-text-soft); background: var(--mvc-inset);
-    border: 1px solid var(--mvc-border-strong); border-radius: 6px; padding: 3px 9px;
-}}
-.mvc-tag-code {{
-    font-family: var(--mvc-display); font-size: 11px; font-weight: 600;
-    letter-spacing: 0.04em; color: var(--mvc-text-secondary);
-}}
-.mvc-caveat {{
-    font-size: 11.5px; color: var(--mvc-text-dimmer); margin: 12px 0 0 0;
-    line-height: 1.5; max-width: 480px;
-}}
-.mvc-artcrop {{
-    height: 118px; width: 100%; object-fit: cover; border-radius: 10px;
-    border: 1px solid var(--mvc-border-strong); display: block;
-}}
-.mvc-artcrop-empty {{
-    height: 118px; border-radius: 10px; border: 1px solid var(--mvc-border-strong);
-    background: var(--mvc-well); display: flex; align-items: center;
-    justify-content: center; font-size: 11.5px; color: var(--mvc-text-dim);
-}}
+.mvc-setline a {{ font-size: 13px; white-space: nowrap; }}
+
+/* ---------- Assumptions ---------- */
+.mvc-assumptions {{ margin: 18px 0; }}
+.mvc-assumptions ul {{ margin: 10px 0 0 0; padding-left: 18px; }}
+.mvc-assumptions li {{ font-size: 13.5px; line-height: 1.55; color: var(--mvc-text-body); margin-bottom: 6px; }}
+.mvc-assumptions strong {{ color: var(--mvc-text); }}
 
 /* ---------- Verdict banner ---------- */
 .mvc-verdict {{
@@ -551,10 +495,6 @@ hr {{ border-color: var(--mvc-border); }}
     .mvc-hero h1 {{ font-size: 32px; }}
     /* The two primary cards keep their accent top-bar, so hierarchy survives. */
     .mvc-metrics {{ grid-template-columns: 1fr 1fr; }}
-    .mvc-setcard {{ grid-template-columns: auto 1fr; }}
-    .mvc-setcard .mvc-artcrop, .mvc-setcard .mvc-artcrop-empty {{ grid-column: 1 / -1; }}
-    .mvc-steps {{ flex-direction: column; }}
-    .mvc-step + .mvc-step {{ border-left: none; border-top: 1px solid var(--mvc-border); }}
     .mvc-cards {{ grid-template-columns: repeat(3, 1fr); }}
     .mvc-grid-3-2 {{ grid-template-columns: 1fr; }}
     .mvc-rarity-head, .mvc-rarity-row {{ grid-template-columns: 1.4fr 0.6fr 1fr 1fr; }}
