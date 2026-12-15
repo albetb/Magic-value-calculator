@@ -2,7 +2,7 @@
 """The display-only pieces: chrome, set preview, and the verdict block.
 
 The read-only surfaces here are hand-written HTML rather than `st.metric` /
-`st.dataframe` / `st.image`, because the design needs accent top-bars, signed
+`st.dataframe` / `st.image`, because the design needs coloured card borders, signed
 deltas, an inline progress bar, per-row rarity dots and hover-lift — none of
 which those widgets expose. Every interactive control stays native.
 
@@ -188,9 +188,7 @@ def _metric_row_html(result: EvaluationResult) -> str:
         <div class="mvc-metric-label">Valore di mercato</div>
         <div class="mvc-metric-value">{esc(format_eur(result.gross_mean))}</div>
       </div>
-      <div class="mvc-metric mvc-metric-primary" style="border-color:{value_bar}44;
-           box-shadow: 0 0 0 1px {value_bar}15, 0 8px 24px -12px #000;">
-        <div class="mvc-metric-topbar" style="background:{value_bar};"></div>
+      <div class="mvc-metric mvc-metric-primary" style="border-color:{value_bar}99;">
         <div class="mvc-metric-label">Valore pratico atteso</div>
         <div class="mvc-metric-row">
           <div class="mvc-metric-value">{esc(format_eur(result.practical_mean))}</div>
@@ -198,9 +196,7 @@ def _metric_row_html(result: EvaluationResult) -> str:
             <span>{arrow}</span> {sign}{esc(format_eur(abs(result.edge)))}</div>
         </div>
       </div>
-      <div class="mvc-metric mvc-metric-primary" style="border-color:{theme.ACCENT}44;
-           box-shadow: 0 0 0 1px {theme.ACCENT}15, 0 8px 24px -12px #000;">
-        <div class="mvc-metric-topbar" style="background:{theme.ACCENT};"></div>
+      <div class="mvc-metric mvc-metric-primary" style="border-color:{theme.ACCENT}99;">
         <div class="mvc-metric-label">Probabilità di rientro</div>
         <div class="mvc-metric-row">
           <div class="mvc-metric-value">{esc(format_pct(result.chance_break_even))}</div>
@@ -269,15 +265,27 @@ def _histogram_html(result: EvaluationResult) -> str:
     """
 
 
-def _reading_html(result: EvaluationResult) -> str:
+def _reading_html(result: EvaluationResult, help_html: str) -> str:
     ratio_color = theme.GOOD if result.ratio >= 1 else theme.TEXT_SECONDARY
     if result.confidence in {"Bassa", "Insufficiente"}:
         ratio_color = theme.TEXT_SECONDARY
+    if len(result.practical_samples) > 1:
+        reading = (
+            "La media può essere alzata da poche chase card. La mediana descrive meglio una busta "
+            "tipica; la probabilità di rientro confronta ogni simulazione con il prezzo pagato."
+        )
+    else:
+        reading = (
+            "Il contenuto è noto, quindi il valore è uno solo: la somma delle carte selezionate, "
+            "scontata per il valore pratico."
+        )
     return f"""
     <div class="mvc-panel mvc-reading">
-      <div class="mvc-panel-title" style="margin-bottom:12px;">Come leggere il risultato</div>
-      <p>La media può essere alzata da poche chase card. La mediana descrive meglio una busta
-      tipica; la probabilità di rientro confronta ogni simulazione con il prezzo pagato.</p>
+      <div class="mvc-reading-head">
+        <div class="mvc-panel-title">Come leggere il risultato</div>
+        {help_html}
+      </div>
+      <p>{esc(reading)}</p>
       <div class="mvc-ratio">
         <span>Rapporto valore/prezzo</span>
         <strong style="color:{ratio_color};">{esc(format_ratio(result.ratio))}</strong>
@@ -329,7 +337,7 @@ def _rarity_table_html(cards: list[CardRecord]) -> str:
 
 
 def _assumptions_html(result: EvaluationResult, extra_notes: tuple[str, ...]) -> str:
-    """What the number rests on. Always visible: these are load-bearing disclosures."""
+    """What the number rests on, opened from the "?" in the reading panel."""
     items: list[str] = []
     if result.components:
         component_text = ", ".join(
@@ -356,11 +364,18 @@ def _assumptions_html(result: EvaluationResult, extra_notes: tuple[str, ...]) ->
         "realizzo impostata. Accessori e valore da collezione del prodotto ancora sigillato non sono inclusi."
     )
     rows = "".join(f"<li>{item}</li>" for item in items)
+    # A <details> styled as a modal: no script, no extra Streamlit widget, and
+    # the text stays in the page. While it is open the summary's ::before
+    # covers the viewport, so a click anywhere outside the dialog closes it.
     return f"""
-    <div class="mvc-panel mvc-assumptions">
-      <div class="mvc-panel-title">Su cosa si basa la stima</div>
-      <ul>{rows}</ul>
-    </div>
+    <details class="mvc-help">
+      <summary aria-label="Su cosa si basa la stima" title="Su cosa si basa la stima">?</summary>
+      <div class="mvc-help-dialog" role="dialog" aria-label="Su cosa si basa la stima">
+        <div class="mvc-panel-title">Su cosa si basa la stima</div>
+        <ul>{rows}</ul>
+        <div class="mvc-help-close">Clicca fuori dal riquadro per chiudere.</div>
+      </div>
+    </details>
     """
 
 
@@ -372,11 +387,13 @@ def render_result(
 ) -> None:
     _html(_verdict_banner_html(result))
     _html(_metric_row_html(result))
+    reading = _reading_html(result, _assumptions_html(result, extra_notes))
     if len(result.practical_samples) > 1:
         _html(_strip_html(result))
-        _html(f'<div class="mvc-grid-3-2">{_histogram_html(result)}{_reading_html(result)}</div>')
-
-    _html(_assumptions_html(result, extra_notes))
+        _html(f'<div class="mvc-grid-3-2">{_histogram_html(result)}{reading}</div>')
+    else:
+        # A fixed product has a single sample, so there is no distribution to draw.
+        _html(reading)
 
     with st.expander("Carte più preziose e prezzi per rarità"):
-        _html(_cards_grid_html(top_cards(cards)) + _rarity_table_html(cards))
+        _html(f'<div class="mvc-topcards">{_cards_grid_html(top_cards(cards))}{_rarity_table_html(cards)}</div>')

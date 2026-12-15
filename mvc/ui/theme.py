@@ -273,15 +273,36 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 .mvc-setline a {{ font-size: 13px; white-space: nowrap; }}
 
 /* ---------- Assumptions ---------- */
-.mvc-assumptions {{ margin: 18px 0; }}
-.mvc-assumptions ul {{ margin: 10px 0 0 0; padding-left: 18px; }}
-.mvc-assumptions li {{ font-size: 13.5px; line-height: 1.55; color: var(--mvc-text-body); margin-bottom: 6px; }}
-.mvc-assumptions strong {{ color: var(--mvc-text); }}
+.mvc-help {{ flex-shrink: 0; }}
+.mvc-help summary {{
+    list-style: none; cursor: pointer; width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--mvc-display); font-weight: 700; font-size: 14px;
+    color: var(--mvc-accent); background: {ACCENT}1a; border: 1px solid {ACCENT}55;
+}}
+.mvc-help summary::-webkit-details-marker {{ display: none; }}
+.mvc-help summary:hover {{ background: {ACCENT}33; }}
+.mvc-help summary:focus-visible {{ outline: 2px solid var(--mvc-accent); outline-offset: 2px; }}
+.mvc-help[open] summary::before {{
+    content: ""; position: fixed; inset: 0; z-index: 999990;
+    background: #000000a6; cursor: default;
+}}
+.mvc-help-dialog {{
+    position: fixed; z-index: 999991; top: 50%; left: 50%;
+    transform: translate(-50%, -50%); width: min(640px, calc(100vw - 32px));
+    max-height: calc(100vh - 64px); overflow-y: auto;
+    background: var(--mvc-surface-raised); border: 1px solid var(--mvc-border-strong);
+    border-radius: 14px; padding: 22px 24px; box-shadow: 0 24px 60px -12px #000;
+}}
+.mvc-help-dialog ul {{ margin: 12px 0 0 0; padding-left: 18px; }}
+.mvc-help-dialog li {{ font-size: 13.5px; line-height: 1.55; color: var(--mvc-text-body); margin-bottom: 8px; }}
+.mvc-help-dialog strong {{ color: var(--mvc-text); }}
+.mvc-help-close {{ font-size: 12px; color: var(--mvc-text-dim); margin-top: 14px; }}
 
 /* ---------- Verdict banner ---------- */
 .mvc-verdict {{
     display: flex; background: var(--mvc-surface); border-radius: 14px;
-    overflow: hidden; margin-bottom: 18px; border: 1px solid var(--mvc-border);
+    overflow: hidden; margin: 0 0 16px 0; border: 1px solid var(--mvc-border);
 }}
 .mvc-verdict-bar {{ width: 6px; flex-shrink: 0; }}
 .mvc-verdict-body {{ padding: 22px 24px; flex: 1; min-width: 0; }}
@@ -311,8 +332,8 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 
 /* ---------- Metric row ---------- */
 .mvc-metrics {{
-    display: grid; grid-template-columns: 1fr 1fr 1.25fr 1.25fr; gap: 14px;
-    margin-bottom: 14px;
+    display: grid; grid-template-columns: 1fr 1fr 1.25fr 1.25fr; gap: 16px;
+    margin: 0 0 16px 0;
 }}
 .mvc-metric {{
     background: var(--mvc-surface); border: 1px solid var(--mvc-border);
@@ -329,15 +350,12 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 }}
 .mvc-metric-primary {{
     background: linear-gradient(180deg, var(--mvc-surface-raised), var(--mvc-surface));
+    border-width: 2px; padding: 15px 17px;
 }}
 .mvc-metric-primary .mvc-metric-label {{ font-weight: 700; color: var(--mvc-text-secondary); }}
 .mvc-metric-primary .mvc-metric-value {{
     font-weight: 700; font-size: 32px; color: var(--mvc-text-bright);
     letter-spacing: -0.02em;
-}}
-.mvc-metric-topbar {{
-    position: absolute; top: 0; left: 18px; right: 18px; height: 2px;
-    border-radius: 2px;
 }}
 .mvc-metric-row {{ display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }}
 .mvc-metric-delta {{
@@ -357,14 +375,14 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 .mvc-strip {{
     font-size: 12.5px; color: var(--mvc-text-soft); line-height: 1.6;
     background: var(--mvc-strip); border: 1px solid var(--mvc-border);
-    border-radius: 10px; padding: 12px 16px; margin-bottom: 30px;
+    border-radius: 10px; padding: 12px 16px; margin: 0 0 16px 0;
 }}
 .mvc-strip strong {{ color: var(--mvc-text-secondary); font-weight: 600; }}
 
 /* ---------- Histogram + reading panel ---------- */
 .mvc-grid-3-2 {{
-    display: grid; grid-template-columns: 3fr 2fr; gap: 20px; margin-bottom: 30px;
-    align-items: start;
+    display: grid; grid-template-columns: 3fr 2fr; gap: 16px; margin: 0 0 16px 0;
+    align-items: stretch;
 }}
 .mvc-legend {{
     display: flex; gap: 20px; margin-top: 4px; font-size: 12px;
@@ -374,12 +392,20 @@ a:hover, [data-testid="stMarkdownContainer"] a:hover {{
 .mvc-legend .k-line {{ width: 14px; height: 3px; background: {BAD}; border-radius: 2px; }}
 .mvc-legend .k-dash {{ width: 14px; height: 0; border-top: 2px dashed {TEXT_SECONDARY}; }}
 .mvc-legend .k-box {{ width: 12px; height: 12px; background: {ACCENT}; border-radius: 2px; }}
+.mvc-reading {{ display: flex; flex-direction: column; }}
+/* Alone (fixed products) it is a block of its own and needs the same gap. */
+.mvc-reading:only-child {{ margin-bottom: 16px; }}
+.mvc-reading-head {{
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 12px;
+}}
+.mvc-reading-head .mvc-panel-title {{ margin: 0; }}
 .mvc-reading p {{
     font-size: 13.5px; line-height: 1.6; color: var(--mvc-text-muted);
     margin: 0 0 16px 0;
 }}
 .mvc-ratio {{
-    border-top: 1px solid var(--mvc-border); padding-top: 14px;
+    margin-top: auto; border-top: 1px solid var(--mvc-border); padding-top: 14px;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
 }}
 .mvc-ratio span {{ font-size: 12.5px; color: var(--mvc-text-soft); }}
@@ -415,7 +441,9 @@ a.mvc-card:hover .mvc-card-name {{ color: var(--mvc-text); }}
 /* ---------- Rarity table ---------- */
 .mvc-rarity {{
     border: 1px solid var(--mvc-border); border-radius: 10px; overflow: hidden;
+    margin-top: 20px;
 }}
+.mvc-topcards {{ padding-bottom: 16px; }}
 .mvc-rarity-head, .mvc-rarity-row {{
     display: grid; grid-template-columns: 1.4fr 0.7fr 1fr 1fr 1fr;
     padding: 10px 14px; align-items: center;
