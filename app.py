@@ -12,7 +12,7 @@ import streamlit as st
 from mvc.scryfall import ScryfallError, fetch_all_sets, parse_set
 from mvc.models import SetInfo
 from mvc.ui.components import render_hero, render_top_bar
-from mvc.ui.pages import render_catalog, render_evaluate_tab, render_methodology
+from mvc.ui.pages import render_booster_tab, render_methodology, render_secret_lair_tab
 from mvc.ui.theme import STATIC_CSS
 
 # Sets a user is most likely to be shopping for come first when two share a
@@ -60,13 +60,13 @@ def main() -> None:
 
     paper_sets = paper_sets_newest_first([parse_set(raw) for raw in raw_sets])
 
-    evaluate_tab, catalog_tab, method_tab = st.tabs(["Valuta un acquisto", "Catalogo set", "Metodo e limiti"])
-    with catalog_tab:
-        render_catalog(paper_sets)
+    booster_tab, secret_lair_tab, method_tab = st.tabs(["Buste e box", "Secret Lair", "Come funziona"])
+    with booster_tab:
+        render_booster_tab(paper_sets)
+    with secret_lair_tab:
+        render_secret_lair_tab(paper_sets)
     with method_tab:
         render_methodology()
-    with evaluate_tab:
-        render_evaluate_tab(paper_sets)
 
 
 if __name__ == "__main__":

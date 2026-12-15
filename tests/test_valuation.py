@@ -15,16 +15,18 @@ from __future__ import annotations
 
 import json
 import unittest
+from dataclasses import replace
 
 from mvc.evaluation import (
     assess_confidence,
     default_components,
+    evaluate_simulation,
     make_verdict,
     product_era,
     product_options,
 )
-from mvc.models import SetInfo
-from mvc.pools import build_price_pools, price_coverage
+from mvc.models import INFERRED_BOOSTER_NOTE, SetInfo
+from mvc.pools import booster_prints_for, build_price_pools, infer_booster_prints, price_coverage
 from mvc.simulation import practical_card_value, quantile
 from mvc.ui.formatting import format_eur, format_pct, format_ratio
 from tests import support
@@ -133,6 +135,41 @@ class Era(unittest.TestCase):
     def test_prerelease_kits_track_the_era(self):
         self.assertEqual(default_components("prerelease", "play"), {"play": 6})
         self.assertEqual(default_components("prerelease", "set"), {"draft": 6})
+
+
+class BoosterInference(unittest.TestCase):
+    """When Scryfall has not flagged a set yet, membership comes from numbering."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.cards = support.load_cards()
+        cls.stripped = [replace(card, booster=False) for card in cls.cards]
+
+    def test_reproduces_scryfall_flags_on_the_fixture(self):
+        inferred = infer_booster_prints(self.stripped)
+        self.assertEqual({c.id for c in inferred}, {c.id for c in self.cards if c.booster})
+        self.assertTrue(all(card.booster for card in inferred))
+
+    def test_scryfall_flags_win_when_present(self):
+        prints, inferred = booster_prints_for("expansion", None, self.cards)
+        self.assertFalse(inferred)
+        self.assertEqual(len(prints), sum(card.booster for card in self.cards))
+
+    def test_only_standalone_booster_sets_are_inferred(self):
+        self.assertEqual(booster_prints_for("commander", None, self.stripped), ([], False))
+        self.assertEqual(booster_prints_for("expansion", "blb", self.stripped), ([], False))
+
+    def test_too_few_prints_is_a_refusal_not_a_guess(self):
+        self.assertEqual(infer_booster_prints(self.stripped[:20]), [])
+
+    def test_inference_is_disclosed_in_the_result(self):
+        set_info = support.load_set_info()
+        pools = build_price_pools(infer_booster_prints(self.stripped))
+        result = evaluate_simulation(
+            set_info=set_info, product_key="play", components={"play": 1}, pools=pools,
+            booster_inferred=True, **support.SNAPSHOT_PARAMS,
+        )
+        self.assertIn(INFERRED_BOOSTER_NOTE, result.profile_notes)
 
 
 class Pools(unittest.TestCase):

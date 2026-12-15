@@ -26,7 +26,6 @@ from ..models import (
     PRODUCT_LABELS,
     RARITIES,
     RARITY_LABELS,
-    SET_TYPE_LABELS,
     CardRecord,
     EvaluationResult,
     SetInfo,
@@ -60,105 +59,41 @@ def render_top_bar() -> None:
 def render_hero() -> None:
     _html("""
         <div class="mvc-hero">
-          <div class="mvc-eyebrow">MAGIC: THE GATHERING · EXPECTED VALUE</div>
           <h1>Questa bustina vale il prezzo?</h1>
-          <p>Scegli il set e il prodotto, inserisci il prezzo visto in negozio e confrontalo
-          con il valore atteso delle carte e con il rischio reale di apertura.</p>
+          <p>Scegli il set e il prodotto, scrivi quanto costa: l’app simula migliaia di aperture
+          e ti dice quanto valgono davvero le carte che troverai.</p>
         </div>
         """)
 
 
-STEPS = (
-    ("1", "Trova l’espansione", "Cerca per nome o codice set"),
-    ("2", "Descrivi quello che hai trovato", "Tipo di prodotto e prezzo"),
-    ("3", "Verdetto", "Valore atteso e rischio reale"),
-)
-
-
-def render_step_flow() -> None:
-    cells = "".join(
-        f'<div class="mvc-step"><div class="mvc-step-num">{esc(number)}</div>'
-        f'<div style="min-width:0"><div class="mvc-step-title">{esc(title)}</div>'
-        f'<div class="mvc-step-sub">{esc(sub)}</div></div></div>'
-        for number, title, sub in STEPS
-    )
-    _html(f'<div class="mvc-steps">{cells}</div>')
-
-
-def section_header(number: str, title: str) -> None:
-    _html(f'<div class="mvc-section"><span class="mvc-section-badge">{esc(number)}</span>'
-        f"<h2>{esc(title)}</h2></div>")
-
-
 # --------------------------------------------------------------------------
-# Set preview
+# Set line
 # --------------------------------------------------------------------------
-def render_set_preview(set_info: SetInfo, cards: list[CardRecord], related_sets: list[SetInfo]) -> None:
+def render_set_line(set_info: SetInfo, booster_count: int, inferred: bool) -> None:
+    """One compact line under the set picker: what was loaded, and from where."""
     symbol_url = safe_url(set_info.icon_svg_uri)
-    if symbol_url:
-        symbol = (
-            f'<div class="mvc-symbol"><i style="-webkit-mask-image:url({symbol_url});'
-            f"mask-image:url({symbol_url})\"></i></div>"
-        )
-    else:
-        symbol = '<div class="mvc-symbol"></div>'
-
-    type_label = SET_TYPE_LABELS.get(set_info.set_type, set_info.set_type)
-    tags = "".join(
-        (
-            f'<span class="mvc-tag mvc-tag-code">{esc(set_info.code.upper())}</span>',
-            f'<span class="mvc-tag">{esc(type_label)}</span>',
-            f'<span class="mvc-tag">{esc(set_info.released_at or "data non disponibile")}</span>',
-            f'<span class="mvc-tag">{esc(set_info.card_count)} stampe</span>',
-        )
+    symbol = (
+        f'<i style="-webkit-mask-image:url({symbol_url});mask-image:url({symbol_url})"></i>'
+        if symbol_url
+        else ""
     )
-
     set_url = safe_url(set_info.scryfall_uri)
-    link = f'<a href="{set_url}" target="_blank">Apri il set su Scryfall →</a>' if set_url else ""
-
-    related_note = ""
-    if related_sets:
-        names = ", ".join(f"{item.name} ({item.code.upper()})" for item in related_sets[:5])
-        related_note = (
-            f'<p class="mvc-caveat">Set collegati rilevati: {esc(names)}. '
-            "Non sono inclusi automaticamente senza probabilità ufficiali.</p>"
-        )
-
-    preview = max(
-        (card for card in cards if card.art_crop_url),
-        key=lambda card: max(card.nonfoil_price or 0.0, card.foil_price or 0.0),
-        default=None,
+    link = f'<a href="{set_url}" target="_blank">Scryfall →</a>' if set_url else ""
+    source = (
+        '<span class="mvc-setline-flag">carte da busta ricavate dalla numerazione</span>'
+        if inferred
+        else ""
     )
-    art_url = safe_url(preview.art_crop_url) if preview else None
-    if art_url:
-        art = f'<img class="mvc-artcrop" src="{art_url}" alt="Anteprima carte del set">'
-    else:
-        art = '<div class="mvc-artcrop-empty">Nessuna anteprima disponibile</div>'
-
     _html(f"""
-        <div class="mvc-setcard">
-          {symbol}
-          <div style="min-width:0">
-            <div class="mvc-setname">{esc(set_info.name)}</div>
-            <div class="mvc-tags">{tags}</div>
-            {link}
-            {related_note}
-            <p class="mvc-caveat">Scryfall non fornisce l’immagine ufficiale della confezione:
-            l’immagine mostrata è un’anteprima del set.</p>
+        <div class="mvc-setline">
+          <div class="mvc-setline-symbol">{symbol}</div>
+          <div class="mvc-setline-text">
+            <strong>{esc(set_info.name)}</strong>
+            <span>{esc(set_info.code.upper())} · {esc(set_info.released_at or "data n/d")} ·
+            {esc(booster_count)} stampe da busta</span>
+            {source}
           </div>
-          {art}
-        </div>
-        """)
-
-
-def render_product_panel(product_label: str, note: str | None) -> None:
-    note_html = f'<div class="mvc-step-sub" style="font-size:12px">{esc(note)}</div>' if note else ""
-    _html(f"""
-        <div class="mvc-panel" style="padding:16px 18px; margin-bottom:14px;">
-          <div class="mvc-label">Prodotto</div>
-          <div style="font-family:{theme.FONT_DISPLAY}; font-weight:600; font-size:16px; margin-bottom:4px;">
-            {esc(product_label)}</div>
-          {note_html}
+          {link}
         </div>
         """)
 
@@ -373,16 +308,6 @@ def _cards_grid_html(cards: list[CardRecord]) -> str:
     return f'<div class="mvc-cards">{"".join(tiles)}</div>'
 
 
-def _coverage_html(result: EvaluationResult) -> str:
-    return f"""
-    <div class="mvc-strip" style="background:transparent; border:none; padding:20px 0;">
-      Copertura prezzi non foil: <strong>{esc(format_pct(result.coverage_nonfoil))}</strong> ·
-      foil: <strong>{esc(format_pct(result.coverage_foil))}</strong>.
-      I prezzi mancanti sono imputati con la mediana dello stesso pool e abbassano l’affidabilità.
-    </div>
-    """
-
-
 def _rarity_table_html(cards: list[CardRecord]) -> str:
     head = (
         '<div class="mvc-rarity-head"><span>RARITÀ</span><span class="mvc-num">CARTE</span>'
@@ -403,34 +328,55 @@ def _rarity_table_html(cards: list[CardRecord]) -> str:
     return f'<div class="mvc-rarity">{head}{"".join(body)}</div>'
 
 
+def _assumptions_html(result: EvaluationResult, extra_notes: tuple[str, ...]) -> str:
+    """What the number rests on. Always visible: these are load-bearing disclosures."""
+    items: list[str] = []
+    if result.components:
+        component_text = ", ".join(
+            f"{count}× {PRODUCT_LABELS[key].replace(' (stima sperimentale)', '')}"
+            for key, count in result.components.items()
+            if count > 0
+        )
+        items.append(f"Composizione per confezione: <strong>{esc(component_text)}</strong>.")
+    items.extend(esc(note) for note in (*result.profile_notes, *extra_notes))
+    if result.product_key == "fixed":
+        coverage = result.coverage_foil if result.coverage_foil else result.coverage_nonfoil
+        items.append(
+            f"Carte selezionate con un prezzo Scryfall: <strong>{esc(format_pct(coverage))}</strong>. "
+            "I prezzi mancanti sono imputati con la mediana delle carte selezionate e abbassano l’affidabilità."
+        )
+    else:
+        items.append(
+            f"Copertura prezzi non foil: <strong>{esc(format_pct(result.coverage_nonfoil))}</strong> · "
+            f"foil: <strong>{esc(format_pct(result.coverage_foil))}</strong>. "
+            "I prezzi mancanti sono imputati con la mediana dello stesso pool e abbassano l’affidabilità."
+        )
+    items.append(
+        "Il valore pratico esclude le carte sotto la soglia di vendita scelta e applica la percentuale di "
+        "realizzo impostata. Accessori e valore da collezione del prodotto ancora sigillato non sono inclusi."
+    )
+    rows = "".join(f"<li>{item}</li>" for item in items)
+    return f"""
+    <div class="mvc-panel mvc-assumptions">
+      <div class="mvc-panel-title">Su cosa si basa la stima</div>
+      <ul>{rows}</ul>
+    </div>
+    """
+
+
 # --------------------------------------------------------------------------
 # Result
 # --------------------------------------------------------------------------
-def render_result(result: EvaluationResult, cards: list[CardRecord]) -> None:
+def render_result(
+    result: EvaluationResult, cards: list[CardRecord], extra_notes: tuple[str, ...] = ()
+) -> None:
     _html(_verdict_banner_html(result))
     _html(_metric_row_html(result))
-    _html(_strip_html(result))
-
-    # A fixed product has a single sample, so there is no distribution to draw.
     if len(result.practical_samples) > 1:
+        _html(_strip_html(result))
         _html(f'<div class="mvc-grid-3-2">{_histogram_html(result)}{_reading_html(result)}</div>')
 
-    with st.expander("Carte più preziose e copertura dei prezzi", expanded=True):
-        _html(_cards_grid_html(top_cards(cards))
-            + _coverage_html(result)
-            + _rarity_table_html(cards))
+    _html(_assumptions_html(result, extra_notes))
 
-    with st.expander("Assunzioni usate in questo calcolo"):
-        if result.components:
-            component_text = ", ".join(
-                f"{count}× {PRODUCT_LABELS[key].replace(' (stima sperimentale)', '')}"
-                for key, count in result.components.items()
-                if count > 0
-            )
-            st.write(f"Composizione per confezione: **{component_text}**.")
-        for note in result.profile_notes:
-            st.write(f"- {note}")
-        st.write(
-            "Il valore pratico esclude le carte sotto la soglia di vendita scelta e applica la percentuale di "
-            "realizzo impostata. Accessori e valore da collezione del prodotto ancora sigillato non sono inclusi."
-        )
+    with st.expander("Carte più preziose e prezzi per rarità"):
+        _html(_cards_grid_html(top_cards(cards)) + _rarity_table_html(cards))

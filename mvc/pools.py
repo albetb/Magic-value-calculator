@@ -10,9 +10,10 @@ from __future__ import annotations
 
 import re
 import statistics
+from dataclasses import replace
 from typing import Any, Iterable
 
-from .models import RARITIES, CardRecord
+from .models import RARITIES, STANDALONE_BOOSTER_TYPES, CardRecord
 
 
 def collector_number_key(value: str) -> tuple[int, str]:
@@ -53,6 +54,56 @@ def _imputed_values(cards: Iterable[CardRecord], finish: str) -> list[float]:
         value = card.foil_price if finish == "foil" else card.nonfoil_price
         values.append(value if value is not None else fallback)
     return values or [0.0]
+
+
+MIN_INFERRED_BOOSTER_PRINTS = 60
+
+
+def _plain_number(card: CardRecord) -> int | None:
+    """The collector number as an int, or None for suffixed numbers like '12a' or '★'."""
+    return int(card.collector_number) if card.collector_number.isdigit() else None
+
+
+def infer_booster_prints(cards: list[CardRecord]) -> list[CardRecord]:
+    """Reconstruct the main-set booster prints when Scryfall has not flagged any.
+
+    Scryfall's `booster` flag marks the main-set run (commons through mythics
+    plus basics, numbered from 1) and nothing after it. Every print after that
+    run carries a promo type (`boosterfun`, `starterdeck`, `promopack`, ...).
+    So: take the prints with no promo type and a plain number, and stop before
+    the first numbered print that has one. On the BLB fixture this reproduces
+    Scryfall's own flags exactly (see tests).
+
+    Returns [] when the result is too small to be a real booster set, so the
+    caller refuses to model it rather than guessing.
+    """
+    first_special = min(
+        (number for card in cards if card.promo_types and (number := _plain_number(card)) is not None),
+        default=None,
+    )
+    inferred = [
+        replace(card, booster=True)
+        for card in cards
+        if not card.promo_types
+        and (number := _plain_number(card)) is not None
+        and (first_special is None or number < first_special)
+    ]
+    return inferred if len(inferred) >= MIN_INFERRED_BOOSTER_PRINTS else []
+
+
+def booster_prints_for(set_type: str, parent_set_code: str | None, cards: list[CardRecord]) -> tuple[list[CardRecord], bool]:
+    """The prints a booster of this set can contain, and whether they were inferred.
+
+    Scryfall's flag wins whenever it is present. Inference only runs for a
+    standalone booster set, never for a child set or a non-booster product.
+    """
+    flagged = [card for card in cards if card.booster]
+    if flagged:
+        return flagged, False
+    if parent_set_code is not None or set_type not in STANDALONE_BOOSTER_TYPES:
+        return [], False
+    inferred = infer_booster_prints(cards)
+    return inferred, bool(inferred)
 
 
 def build_price_pools(cards: list[CardRecord]) -> dict[str, Any]:
