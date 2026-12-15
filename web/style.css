@@ -41,7 +41,11 @@ button, input, select { font: inherit; color: inherit; }
 .hero { padding: 32px 0 18px; }
 .hero h1 { font: 700 42px/1.05 var(--display); letter-spacing: -0.02em; margin: 0 0 14px; max-width: 720px; text-wrap: balance; }
 .hero p { font-size: 15px; color: var(--text-muted); max-width: 640px; margin: 0; text-wrap: pretty; }
-.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 26px; overflow-x: auto; }
+/* Scrolls sideways on narrow screens, never vertically, and shows no scrollbar:
+   the tabs' -1px bottom margin would otherwise overflow and raise one. */
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 26px;
+  overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
 .tabs button {
   font: 600 14px var(--display); background: none; border: 0; padding: 12px 16px; margin-bottom: -1px; cursor: pointer;
   border-bottom: 2px solid transparent; color: var(--text-label); white-space: nowrap; min-height: 44px;
