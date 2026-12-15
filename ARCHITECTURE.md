@@ -12,6 +12,8 @@ Module layout, the valuation model, the Scryfall integration constraints, and th
   - **`simulation.py`** — the slot profiles and the Monte Carlo runs.
   - **`evaluation.py`** — confidence, verdicts, the two evaluation paths, product gating.
   - **`ui/theme.py`** (design tokens + `STATIC_CSS`) · **`ui/markup.py`** (the escaping boundary) · **`ui/formatting.py`** (Italian formatting, option labels) · **`ui/components.py`** (chrome, set preview, verdict block) · **`ui/pages.py`** (the three tabs).
+- **`web/`** — the static GitHub Pages version: `index.html`, `style.css`, and `js/model.js` (the model, ported and held byte-identical to `mvc/` by `web/tests/model.test.mjs`), `js/scryfall.js` (the browser client), `js/app.js` (the UI). See `CLAUDE.md`.
+- **`.github/workflows/pages.yml`** — runs the JS model tests, then deploys `web/` to GitHub Pages.
 - **`tests/`** — the test suite, its frozen fixtures, and the tools that regenerate them. See `TESTING.md`.
 - **`.streamlit/config.toml`** — the dark Streamlit theme. Committed on purpose; only `secrets.toml` is git-ignored.
 - **`requirements.txt`** — `streamlit`, `requests`, `matplotlib`. That's the whole dependency set; keep it that way unless there's a real need. The histogram is embedded as a base64 PNG using stdlib `io`/`base64`, so it costs no dependency of its own.

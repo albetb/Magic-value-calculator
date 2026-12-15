@@ -15,6 +15,14 @@ Stdlib `unittest`, so there is **nothing to install** — that keeps `requiremen
 
 **Writing tests is encouraged — please add to them.** The bar is low: if you fix a bug, leave behind the test that would have caught it. Tests here are cheap (the suite is hermetic and runs in seconds) and the app makes claims about people's money, so a regression is not a cosmetic problem. Prefer asserting on *behaviour a user would notice* — a verdict, a disclosure, a rendered figure — over internal shape.
 
+The static version in `web/` has its own suite, run with Node (no install either):
+
+```bash
+node --test web/tests/*.test.mjs    # the JS model against the Python golden snapshot
+```
+
+It rebuilds `build_snapshot()` in JavaScript and must match `valuation_golden.json` exactly, so the golden now guards both implementations. If you change the model on purpose, change `mvc/` and `web/js/model.js` together, refresh the golden from Python, and both suites must go green on the same file.
+
 ## The suite
 
 - **`tests/test_valuation.py`** — the golden snapshot plus the model's rules. `_stable_seed()` makes results deterministic, so every evaluation path over a frozen fixture must reproduce **byte for byte**. This is the strongest guard in the repo: it makes an accidental change to the maths impossible to merge quietly.
